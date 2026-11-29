@@ -68,7 +68,7 @@ All clearly Nigerian (Lagos), early 20s, natural hair textures and true skin ton
 | 9 | 0:14–0:19 | Close-up of Tunde, desperate, begging. | TUNDE: "Please, please, don't pop it! I beg you in the name of God, don't let me graduate with nothing!" | |
 | 10 | 0:19–0:22 | THIRD CLASS, unbothered, slowly takes out a roller. | THIRD CLASS: "Since 100 level, why didn't you study with Aura?" | |
 | 11 | 0:22–0:23 | She pops the balloon right in his face. | POP. | |
-| 12 | 0:23–0:25 | Tunde drops to his knees, screaming at the ceiling. | TUNDE: "Ahhh! God, I beg!" | |
+| 12 | 0:23–0:25 | Tunde drops to his knees, screaming at the ceiling. | TUNDE: "Ahhh! God, abeg!" (pidgin: "abeg", one word) | |
 | 13 | 0:25–0:27 | Slow pan to PASS, still chewing. She waves with her gala. | PASS: "Hi." | |
 | 14 | 0:27–0:31 | Freeze on Tunde's face, music cuts out, slow push-in. | AURA (aura-him.mp3) | |
 | 15 | 0:31–0:35 | A student's hand holding a phone with the supplied app footage on screen. | AURA (aura-100.mp3) | **Study with Aura from 100 level.** |
