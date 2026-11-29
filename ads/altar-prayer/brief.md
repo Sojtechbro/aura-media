@@ -2,23 +2,29 @@
 
 Owner-approved script, 29 Nov 2026. 9:16 vertical, about 60 seconds. For parents of JAMB candidates, and the candidates themselves.
 
-## The look (most important)
+## Quality (owner, 29 Nov 2026: the first stills were rejected as AI-looking)
 
-- **Photoreal live action that looks filmed, not generated.** A real Nigerian church in the afternoon, shot on a cinema camera. Use a 35mm or 50mm lens look and shallow depth of field. Give the film soft natural window light with warm candle practicals at the altar, real skin texture with pores and natural sheen, and subtle film grain. Grade it warm and gentle, like a quality Nollywood feature.
+- **Use the highest-quality photoreal image and video models and settings in this studio, the same quality as the approved Inside Aura film. Never use cheap or draft settings.** Discard every still made earlier today for this ad and start again.
+- **Real people:** real faces with natural asymmetry, real pores and fine skin texture, natural hair, real fabric with creases. Natural expressions, real eyes with catchlights. It should look like a frame from a real TV production, not a render.
+- **Nigerian:** every person is clearly Nigerian (Lagos), with Nigerian faces, Nigerian features and true skin tones (never lightened), speaking with natural Nigerian accents. They wear modern, everyday, stylish clothes, not traditional attire unless the brief says so.
+
+## The look
+
+- **Photoreal live action that looks filmed, not generated.** A real, modern Lagos church in the bright late morning, shot on a cinema camera. Use a 35mm or 50mm lens look and shallow depth of field. BRIGHT and LIGHT, never dark: white walls, light wood, sunlight pouring through tall clear windows, and a high-key, airy, well-lit room with a few candles at the altar. Real skin texture and subtle film grain. A clean, bright, warm grade.
 - **No AI look.** No plastic skin, no glow, no warped hands or extra fingers, no gibberish text. No one looks into the lens.
-- **The church:** wooden pews, tall windows, a simple wooden altar rail with a white cloth and candles, and a plain cross on the wall. Respectful and beautiful. No real church name or logo.
+- **The church:** bright and modern, with white walls, light wooden pews, tall clear windows, a simple light-wood altar rail with a white cloth and candles, and a plain cross on the wall. Respectful and beautiful. No real church name or logo.
 - **Comedy comes from the acting:** real reactions, timing and small looks (the Chief's one eye opening, his jaw tightening, Mama's huge energy). Natural, never slapstick.
 - **Cutting:** professional and quick. A two-shot to set it up, then singles and reaction close-ups on every line, cut on the beat of each interruption. No dead air between lines.
 
 ## Cast (lock these looks before any footage)
 
-Both are Nigerian, with true skin tones (never lightened), good-looking and well dressed.
+Both are clearly Nigerian (Lagos), with true skin tones (never lightened), Nigerian accents, good-looking and well dressed in modern clothes (no traditional attire).
 
 - **CHIEF (early 50s), very wealthy:**
-  - Looks: embroidered cream agbada, matching fila, gold watch, neat beard.
+  - Looks: a perfectly tailored navy designer suit, crisp white shirt, gold watch, neat beard.
   - Manner: calm, serious, prays softly. Fed up but polite when he stands.
 - **MAMA (late 40s), a Lagos mother:**
-  - Looks: bright ankara wrapper and blouse, tall matching gele, coral beads.
+  - Looks: a smart, modern church dress in a bright colour, simple earrings, neat hair.
   - Manner: loud, passionate prayer with hands raised. Funny but warm. She loves her son. Never mocked.
 - **AURA:** voice only, supplied as a file. Do not generate a new voice.
 
@@ -48,7 +54,7 @@ The Chief shows Mama his phone three times. Composite these supplied clips onto 
 | 5 | 0:13–0:17 | MAMA, louder, rocking. | MAMA: "Five years, Lord! Five years he has been writing JAMB! Not this year again, Father!" | |
 | 6 | 0:17–0:19 | CHIEF, jaw tight. | CHIEF: "Lord, about the contract..." | |
 | 7 | 0:19–0:21 | MAMA slaps the altar rail on each word. | MAMA: "THREE! HUNDRED! LORD!" | |
-| 8 | 0:21–0:24 | CHIEF stands up, adjusting his agbada. | CHIEF: "Madam. Madam, please. Allow God to focus small." | |
+| 8 | 0:21–0:24 | CHIEF stands up, buttoning his suit jacket. | CHIEF: "Madam. Madam, please. Allow God to focus small." | |
 | 9 | 0:24–0:25 | MAMA looks up, offended. | MAMA: "Ehn?" | |
 | 10 | 0:25–0:31 | CHIEF crouches beside her and shows his phone. Over-the-shoulder, then insert on the phone with clip 1. | CHIEF: "Look. This app, Aura. Your son can practise real JAMB past questions on it. Any one he fails, it gives him a lesson on that topic." | |
 | 11 | 0:31–0:32 | MAMA, interested now. | MAMA: "Ehen?" | |
@@ -70,8 +76,8 @@ Captions: burn in subtitles for every line, kept inside the 9:16 safe zone (not 
 - Aura and the Chief never promise a score.
 - Brand name is "Aura". The site is aurabyrevyve.com.
 
-## How to work (keep credits low)
+## How to work (best quality, but check stills before paying for footage)
 
-1. **Step 1 (stills only, cheapest settings):** one cast look sheet (Chief, Mama), one location plate of the church, and the first frame of each of the 19 shots. Fix faces, costumes, light and screen direction in the stills: Chief on the LEFT, Mama on the RIGHT in every two-shot.
+1. **Step 1 (stills only, at the BEST photoreal quality):** one cast look sheet (Chief, Mama), one location plate of the church, and the first frame of each of the 19 shots. Fix faces, costumes, light and screen direction in the stills: Chief on the LEFT, Mama on the RIGHT in every two-shot.
 2. **Then stop.** Send the stills and an exact credit quote for the footage (per shot and total, which model, which settings). Make no footage until the owner says go.
 3. **Step 2 (after approval):** footage from the approved first frames, same cast, the cut, sound and captions, then one final 9:16 MP4.

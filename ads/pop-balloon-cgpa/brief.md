@@ -2,9 +2,15 @@
 
 Owner-approved script, 29 Nov 2026. 9:16 vertical, about 38 seconds. For Nigerian university students.
 
+## Quality (owner, 29 Nov 2026: the first stills were rejected as AI-looking)
+
+- **Use the highest-quality photoreal image and video models and settings in this studio, the same quality as the approved Inside Aura film. Never use cheap or draft settings.** Discard every still made earlier today for this ad and start again.
+- **Real people:** real faces with natural asymmetry, real pores and fine skin texture, natural hair, real fabric with creases. Natural expressions, real eyes with catchlights. It should look like a frame from a real TV production, not a render.
+- **Nigerian:** every person is clearly Nigerian (Lagos), with Nigerian faces, Nigerian features and true skin tones (never lightened), speaking with natural Nigerian accents. They wear modern, everyday, stylish clothes, not traditional attire unless the brief says so.
+
 ## Reuse from "Pop the Balloon" (ad 1), to save credits
 
-- **Same set:** the "POP!" Lagos TV-studio dating show at night, with a glossy dark floor, curved pink and red LED wall, soft-focus live audience, and practical bulbs.
+- **Same set:** the BRIGHT white "POP!" studio from ad 1: a white cyclorama, glossy white floor, soft even high-key light, pastel lilac and lime accents, and a light-pink neon "POP!" sign. Never dark.
 - **Same host:** the man in the burgundy blazer, with the same face, costume and mic.
 - **Same look, lighting and lens:** reuse the approved ad 1 location plate and host references, and do not redesign them.
 - **What's new:** the five ladies and the student, Tunde.
@@ -16,14 +22,14 @@ Owner-approved script, 29 Nov 2026. 9:16 vertical, about 38 seconds. For Nigeria
 
 ## Cast
 
-All Nigerian, early 20s, natural hair textures and true skin tones (never lightened).
+All clearly Nigerian (Lagos), early 20s, natural hair textures and true skin tones (never lightened), with Nigerian accents. Modern clothes, no traditional attire.
 
 **The five ladies** stand in one line left to right. Each holds one large red balloon and wears a white satin pageant sash with bold black lettering. All five are attractive. **The "prize" drops along the line through costume and attitude ONLY. Never through beauty, body shape or bust.** Do not sexualise anyone, and no revealing outfits.
 
 1. **FIRST CLASS:** red-carpet glamour. A sequinned gold gown, a small tiara, flawless make-up, a confident smile.
 2. **2:1:** an elegant emerald evening dress, polished hair.
 3. **2:2:** smart casual: a nice blouse and jeans.
-4. **THIRD CLASS:** house clothes (a loose ankara house dress), hair in rollers, holding her balloon lazily, unbothered.
+4. **THIRD CLASS:** house clothes (a loose, faded house dress), hair in rollers, holding her balloon lazily, unbothered.
 5. **PASS:** an oversized faded T-shirt, bathroom slippers, eating gala and chewing slowly. Deadpan comedy.
 
 **TUNDE (about 18):** an eager, likeable fresher. He wears a backpack, a neat polo shirt and a lanyard badge reading **100 LEVEL**. The badge changes to **200 LEVEL**, **300 LEVEL** and **400 LEVEL** on the jump cuts; it's fine to add it in post.
@@ -70,8 +76,8 @@ Captions: burn in subtitles for every line, kept inside the 9:16 safe zone.
 - Never promise a grade.
 - Brand name is "Aura". The site is aurabyrevyve.com.
 
-## How to work (keep credits low)
+## How to work (best quality, but check stills before paying for footage)
 
-1. **Step 1 (stills only, cheapest settings):** reuse ad 1's set and host. Make a look sheet for the five ladies and Tunde, plus the first frame of each of the 16 shots. Fix faces, sashes, badge text and line-up order in the stills.
+1. **Step 1 (stills only, at the BEST photoreal quality):** reuse ad 1's set and host. Make a look sheet for the five ladies and Tunde, plus the first frame of each of the 16 shots. Fix faces, sashes, badge text and line-up order in the stills.
 2. **Then stop.** Send the stills and an exact credit quote for the footage (per shot and total, model, settings). Make no footage until the owner says go.
 3. **Step 2 (after approval):** footage, the cut, sound and captions, then one final 9:16 MP4.

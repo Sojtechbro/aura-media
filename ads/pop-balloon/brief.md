@@ -2,23 +2,30 @@
 
 Owner-approved script, 29 Nov 2026. 9:16 vertical, about 38 seconds. For undergraduates in Nigerian universities.
 
-## The look (most important)
+## Quality (owner, 29 Nov 2026: the first stills were rejected as AI-looking)
 
-- **Photoreal live action that looks filmed, not generated.** A real Lagos TV-studio dating show at night, shot on a cinema camera. Use a 35mm or 50mm lens look, shallow depth of field and real skin texture with pores and natural sheen. Add subtle film grain and motivated stage lighting: warm key light, magenta and teal rim lights, practical bulbs behind the line-up.
+- **Use the highest-quality photoreal image and video models and settings in this studio, the same quality as the approved Inside Aura film. Never use cheap or draft settings.** Discard every still made earlier today for this ad and start again.
+- **Real people:** real faces with natural asymmetry, real pores and fine skin texture, natural hair, real fabric with creases. Natural expressions, real eyes with catchlights. It should look like a frame from a real TV production, not a render.
+- **Nigerian:** every person is clearly Nigerian (Lagos), with Nigerian faces, Nigerian features and true skin tones (never lightened), speaking with natural Nigerian accents. They wear modern, everyday, stylish clothes, not traditional attire unless the brief says so.
+
+## The look
+
+- **Photoreal live action that looks filmed, not generated.** A real Lagos TV-studio dating show, shot on a cinema camera. Use a 35mm or 50mm lens look, shallow depth of field, real skin texture and subtle film grain.
+- **BRIGHT and LIGHT, never dark:** a white, high-key, well-lit studio. A white cyclorama backdrop, a glossy white floor and soft even lighting with no deep shadows, like a bright daytime TV show. Use soft pastel accents (Aura lilac #EEEAFF and lime #C6F04A) and a light-pink neon "POP!" sign. The red balloons pop against the white.
 - **No AI look.** No plastic skin, no glowing HDR, no warped hands, no extra fingers and no melting balloons. No gibberish text and no stock-photo posing. No one looks into the lens except the host in shot 1.
-- **The set is original.** A glossy dark floor, a curved LED wall in warm pink and red, and a small live audience in soft focus. No real show's name, logo or set design. The only show title, if any, is **"POP!"** in neon.
+- **The set is original.** White and bright, with a small live audience in soft focus on light-coloured seats. No real show's name, logo or set design. The only show title, if any, is **"POP!"** in neon.
 - **Cutting:** hard cuts on every pop and punch-ins on reactions. Fast but readable, and no shot longer than 3 seconds except the end card. Each pop sound lands exactly on the cut.
 
 ## Cast (lock these looks before any footage)
 
-All Nigerian, early 20s, natural hair textures and true skin tones (never lightened). Everyone is attractive, well groomed and tastefully dressed for a TV show. Nothing revealing.
+All clearly Nigerian (Lagos), early 20s, natural hair textures and true skin tones (never lightened), with Nigerian accents. Everyone is attractive, well groomed and dressed in modern, stylish, everyday fashion for a TV show (no traditional attire). Nothing revealing.
 
 - **Host (man, late 20s):** charismatic Lagos MC energy, fitted burgundy blazer, black tee, handheld silver mic.
 - **Six ladies**, standing in one line left to right. Each holds one large red latex balloon on a short string. Each wears a large round white badge on the chest with a bold black letter: **A, B, C, D, E, F**. The letters must be crisp and correctly spelled in every shot.
   - A: braids in a high bun, emerald dress.
   - B: short natural curls, gold top.
   - C: long straight wig, white co-ord.
-  - D: locs, ankara-print dress.
+  - D: locs, lilac midi dress.
   - E: bantu knots, black jumpsuit.
   - F: big afro, red dress, playful attitude. She has the comedy beats.
 - **Three young men, one per course.** Each wears a plain fitted T-shirt with the course printed big across the chest, and the code smaller underneath:
@@ -67,8 +74,8 @@ Captions: burn in subtitles for every line, kept inside the 9:16 safe zone (not 
 - Brand name is "Aura". The site is aurabyrevyve.com.
 - The real show format is only borrowed: no show name, logo or set from it.
 
-## How to work (keep credits low)
+## How to work (best quality, but check stills before paying for footage)
 
-1. **Step 1 (stills only, cheapest settings):** one cast look sheet (host, six ladies, three men) plus the first frame of each of the 15 shots. Fix anything wrong in the stills: faces, badges, shirt text, line-up order, lighting.
+1. **Step 1 (stills only, at the BEST photoreal quality):** one cast look sheet (host, six ladies, three men) plus the first frame of each of the 15 shots. Fix anything wrong in the stills: faces, badges, shirt text, line-up order, lighting.
 2. **Then stop.** Send the stills and an exact credit quote for the footage (per shot and total, which model, which settings). Make no footage until the owner says go.
 3. **Step 2 (after approval):** footage from the approved first frames, same cast, the cut, sound and captions, then one final 9:16 MP4.
