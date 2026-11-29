@@ -2,6 +2,13 @@
 
 Owner-approved script, 29 Nov 2026. 9:16 vertical, about 40 seconds. For Nigerian university students.
 
+## Owner's fixes after the first version (29 Nov 2026), these come first
+
+- **The 100 level car must clearly be a real white STRETCH LIMOUSINE**, long, unmistakable and luxurious, never an ordinary sedan.
+- **Show every vehicle WHOLE in the frame.** In 9:16 that means wide shots from a distance or at a front three-quarter angle, so the whole limousine, SUV, keke and bicycle can be seen and read at a glance. Then cut to a closer shot for Dayo's line. Never a tight crop where the car isn't visible.
+- **No dead air, no silent gaps.** Cut each scene to its line plus a short beat (about 3 seconds a scene). Music runs under every scene from start to finish, with the dialogue on top.
+- The graduation scene uses the same stretch limousine, shown whole.
+
 ## Quality (owner's standard: today's cheap stills were rejected)
 
 - **Use the highest-quality photoreal image and video models and settings in this studio, the same quality as the approved Inside Aura film. Never cheap or draft settings.**
@@ -19,7 +26,7 @@ Owner-approved script, 29 Nov 2026. 9:16 vertical, about 40 seconds. For Nigeria
 
 **No car logos, badges or brand names anywhere:** the cars read by shape and class only.
 
-- **100 level:** a gleaming white luxury limousine-sedan with a sunroof, rolling through a real-looking Nigerian university gate and a leafy campus road.
+- **100 level:** a gleaming white STRETCH LIMOUSINE with a sunroof, shown whole in a wide shot rolling through a real-looking Nigerian university gate and a leafy campus road, then closer as Dayo stands up through the sunroof.
 - **200 level:** a nice silver mid-size SUV at a busy Lagos junction with traffic lights.
 - **300 level:** a yellow Lagos keke (tricycle) in busy Lagos traffic, with a pothole.
 - **400 level:** a rusty old bicycle on a campus road. The chain squeaks, then falls off.
@@ -68,4 +75,4 @@ Best quality from the first frame:
 3. Make the footage, then cut it professionally (cut on action, with no dead air) and add sound, the supplied Aura voice files, the real app footage and captions.
 4. Export one final 9:16 MP4.
 
-**Budget cap:** 40 credits including images and retakes. If the ad would go over, stop and ask first.
+**Budget cap:** 40 credits including images and retakes. If the ad would go over, stop and ask first. About 30 seconds long once the dead air is cut.
