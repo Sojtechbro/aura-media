@@ -16,12 +16,19 @@ Owner-approved script, 29 Nov 2026. 9:16 vertical, about 38 seconds. For undergr
 - **The set is original.** White and bright, with a small live audience in soft focus on light-coloured seats. No real show's name, logo or set design. The only show title, if any, is **"POP!"** in neon.
 - **Cutting:** hard cuts on every pop and punch-ins on reactions. Fast but readable, and no shot longer than 3 seconds except the end card. Each pop sound lands exactly on the cut.
 
+## Staging, like the real balloon dating shows (owner, 29 Nov 2026)
+
+- **The ladies stand in one straight line** facing the entrance. **Each holds her red balloon in both hands, in front of her body at waist-to-chest height,** never up on a string. To pop it, she squeezes it hard between her hands (or presses it against herself) until it bursts.
+- **The host is a WOMAN** (see Cast). She stands at the end of the line, at the side, facing both the ladies and the man, with a handheld mic.
+- **The man walks in and stands on a marked spot in front of the line,** facing the ladies, so we see the ladies over his shoulder and him in reverse shots.
+- **Grade labels are always visible:** each lady stands under a glowing light-box panel above her head showing her grade, large and clean, so the balloon never hides it.
+
 ## Cast (lock these looks before any footage)
 
 All clearly Nigerian (Lagos), early 20s, natural hair textures and true skin tones (never lightened), with Nigerian accents. Everyone is attractive, well groomed and dressed in modern, stylish, everyday fashion for a TV show (no traditional attire). Nothing revealing.
 
-- **Host (man, late 20s):** charismatic Lagos MC energy, fitted burgundy blazer, black tee, handheld silver mic.
-- **Six ladies**, standing in one line left to right. Each holds one large red latex balloon on a short string. Each wears a large round white badge on the chest with a bold black letter: **A, B, C, D, E, F**. The letters must be crisp and correctly spelled in every shot.
+- **Host (woman, late 20s):** a charismatic, glamorous Lagos TV presenter. Modern, stylish outfit: a bright fitted pantsuit and statement earrings. Handheld silver mic. Big warm energy, quick wit.
+- **Six ladies**, standing in one line left to right, each holding one large red latex balloon in both hands in front of her. Above each lady is a glowing light-box panel with her grade letter: **A, B, C, D, E, F**. The letters must be crisp and correct in every shot.
   - A: braids in a high bun, emerald dress.
   - B: short natural curls, gold top.
   - C: long straight wig, white co-ord.
@@ -50,8 +57,8 @@ All clearly Nigerian (Lagos), early 20s, natural hair textures and true skin ton
 
 | # | Time | Shot | Words / sound | On-screen text |
 |---|---|---|---|---|
-| 1 | 0:00–0:02 | Medium close-up of the host, looking into the lens, stage lights flaring behind. | HOST: "Are you struggling to get good grades in university?" | **Are you struggling to get good grades?** |
-| 2 | 0:02–0:04 | Wide shot of the six ladies in a line, balloons up, badges A–F facing the camera. | HOST (off): "Ladies, balloons up! Let's meet our first course!" Audience cheers. | |
+| 1 | 0:00–0:02 | Medium close-up of the female host, looking into the lens, in the bright white studio. | HOST: "Are you struggling to get good grades in university?" | **Are you struggling to get good grades?** |
+| 2 | 0:02–0:04 | Wide shot of the six ladies in a line, balloons held in front of them, grade panels A–F glowing above. The host is at the end of the line. | HOST (off): "Ladies, balloons up! Let's meet our first course!" Audience cheers. | |
 | 3 | 0:04–0:06 | MATHEMATICS walks in through a glowing doorway. Tracking shot, confident smile. | Entrance sting. | MTH 101 |
 | 4 | 0:06–0:09 | Three quick close-ups: A pops, B pops, C pops. Cut on each pop. | POP. POP. POP. "Ooooh!" | |
 | 5 | 0:09 | Close-up of MATHEMATICS; his smile drops. | | |
@@ -60,7 +67,7 @@ All clearly Nigerian (Lagos), early 20s, natural hair textures and true skin ton
 | 8 | 0:14–0:16 | PHYSICS walks in, adjusting his collar. He doesn't even reach his mark. | Sting cut short. | PHY 101 |
 | 9 | 0:16–0:18 | Wide: all six pop at once, including F. | One giant POP. AUDIENCE: "Even F?!" | |
 | 10 | 0:18–0:19 | Close-up of F, shrugging, deadpan. | F: "Even me." | |
-| 11 | 0:19–0:22 | The host spins to face the ladies. | HOST: "Ladies! Why did you pop your balloons?" | |
+| 11 | 0:19–0:22 | The host steps in, turning to the ladies, mic out. | HOST: "Ladies! Why did you pop your balloons?" | |
 | 12 | 0:22–0:25 | Wide: all six ladies, deadpan, in unison. | LADIES: "He didn't study with Aura!" | **He didn't study with Aura.** |
 | 13 | 0:25–0:28 | The three men side by side looking lost. Slow push-in, music drops out. | AURA (aura1.mp3): "Don't be like them." | |
 | 14 | 0:28–0:34 | A student's hand holding a phone, with the supplied app footage composited on the screen. | AURA (aura2.mp3): "Study with Aura, and go for that first class." | **Study with Aura. Go for that first class.** |

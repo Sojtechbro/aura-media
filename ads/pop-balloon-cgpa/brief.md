@@ -11,9 +11,16 @@ Owner-approved script, 29 Nov 2026. 9:16 vertical, about 38 seconds. For Nigeria
 ## Reuse from "Pop the Balloon" (ad 1), to save credits
 
 - **Same set:** the BRIGHT white "POP!" studio from ad 1: a white cyclorama, glossy white floor, soft even high-key light, pastel lilac and lime accents, and a light-pink neon "POP!" sign. Never dark.
-- **Same host:** the man in the burgundy blazer, with the same face, costume and mic.
+- **Same host:** the same FEMALE host as ad 1 (a glamorous Lagos TV presenter in a bright fitted pantsuit, handheld mic), with the same face and outfit.
 - **Same look, lighting and lens:** reuse the approved ad 1 location plate and host references, and do not redesign them.
 - **What's new:** the five ladies and the student, Tunde.
+
+## Staging, like the real balloon dating shows (owner, 29 Nov 2026)
+
+- **The ladies stand in one straight line** facing the entrance. **Each holds her red balloon in both hands, in front of her body at waist-to-chest height,** never up on a string. To pop it, she squeezes it hard between her hands (or presses it against herself) until it bursts.
+- **The host is a WOMAN** (see Cast). She stands at the end of the line, at the side, facing both the ladies and the man, with a handheld mic.
+- **The man walks in and stands on a marked spot in front of the line,** facing the ladies, so we see the ladies over his shoulder and him in reverse shots.
+- **Grade labels are always visible:** each lady stands under a glowing light-box panel above her head showing her grade, large and clean, so the balloon never hides it.
 
 ## The look (most important)
 
@@ -24,7 +31,7 @@ Owner-approved script, 29 Nov 2026. 9:16 vertical, about 38 seconds. For Nigeria
 
 All clearly Nigerian (Lagos), early 20s, natural hair textures and true skin tones (never lightened), with Nigerian accents. Modern clothes, no traditional attire.
 
-**The five ladies** stand in one line left to right. Each holds one large red balloon and wears a white satin pageant sash with bold black lettering. All five are attractive. **The "prize" drops along the line through costume and attitude ONLY. Never through beauty, body shape or bust.** Do not sexualise anyone, and no revealing outfits.
+**The five ladies** stand in one line left to right. Each holds one large red balloon in both hands in front of her, and wears a white satin pageant sash with bold black lettering across the shoulder, readable above the balloon. The same text also glows on the light-box panel above her head. All five are attractive. **The "prize" drops along the line through costume and attitude ONLY. Never through beauty, body shape or bust.** Do not sexualise anyone, and no revealing outfits.
 
 1. **FIRST CLASS:** red-carpet glamour. A sequinned gold gown, a small tiara, flawless make-up, a confident smile.
 2. **2:1:** an elegant emerald evening dress, polished hair.
@@ -50,8 +57,8 @@ All clearly Nigerian (Lagos), early 20s, natural hair textures and true skin ton
 
 | # | Time | Shot | Words / sound | On-screen text |
 |---|---|---|---|---|
-| 1 | 0:00–0:02 | The host to camera, stage lights flaring. | HOST: "Are you struggling to keep your grades up in university?" | **Are you struggling to keep your grades up?** |
-| 2 | 0:02–0:04 | Wide shot: the five ladies in a line, balloons up, sashes readable. | HOST: "Ladies, balloons up! Here comes our fresher!" | |
+| 1 | 0:00–0:02 | The female host to camera, in the bright white studio. | HOST: "Are you struggling to keep your grades up in university?" | **Are you struggling to keep your grades up?** |
+| 2 | 0:02–0:04 | Wide shot: the five ladies in a line, balloons held in front of them, sashes and grade panels readable. The host is at the end of the line. | HOST: "Ladies, balloons up! Here comes our fresher!" | |
 | 3 | 0:04–0:06 | TUNDE bounces in, big smile, waving. | Entrance sting. | **100 LEVEL** |
 | 4 | 0:06–0:07 | FIRST CLASS looks him up and down, then pops. | POP. Audience: "Ooooh!" | |
 | 5 | 0:07–0:08 | Tunde's smile freezes. | TUNDE: "Ah! Already?" | |
