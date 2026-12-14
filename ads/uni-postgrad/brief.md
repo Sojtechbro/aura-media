@@ -31,7 +31,9 @@ It is Aura's own University tour (it has a voiceover; mute it, use the picture o
 
 Show the app full screen (or on a clean floating phone frame over a soft purple Aura background, #6E4BFF / #F1ECFF), 2–4 s per clip, with a gentle zoom on the part being talked about.
 
-## CAST (3 characters, keep each one identical in every scene)
+## CAST (4 characters, keep each one identical in every scene)
+
+- **THE LECTURER** — male, late 40s, shirt and tie, glasses, confident and fast.
 
 - **TOBI** — male, about 20, 200-level engineering student. Neat, friendly, a bit restless. Plain t-shirt and jeans, backpack.
 - **ADA** — female, about 22, final-year (400-level) Economics student. Smart, organised but stretched. Simple blouse, braids.
@@ -42,6 +44,9 @@ Plus the **NARRATOR**: a warm, confident Nigerian voice (off screen).
 ## SCRIPT
 
 ### Part 1 — The problem (0:00–0:20)
+
+**0. Lecture hall, day — THE LECTURER.** A Nigerian man in his late 40s, shirt and tie, glasses, in front of a big whiteboard in a packed lecture hall. He talks fast and writes fast, barely looking back at the class; marker squeaks, he wipes part of the board and keeps going. Board writing is quick scribbled maths and arrows, never readable words. Quick cuts: his hand writing, his mouth talking, students scrambling to copy.
+LECTURER (fast, without pausing): "So when you differentiate this with respect to x, you get this, and that is why this term cancels. You should know this already. Moving on, next slide."
 
 **1. Lecture hall, day.** Tobi writing fast, the lecturer's slides moving on (slides blurred, no readable text). Tobi looks up, frustrated.
 TOBI: "Our lecturer talks so fast. By the time I write one point, he's on the next slide."
