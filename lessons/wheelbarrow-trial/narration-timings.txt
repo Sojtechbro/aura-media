@@ -1,0 +1,9 @@
+1. 0.00s to 8.24s: Chidi tries to lift a fifty kilogram bag of cement. That is five hundred newtons. Omo, it is too heavy!
+2. 8.59s to 12.63s: So he puts it in a wheelbarrow. The wheel is the pivot.
+3. 12.98s to 18.70s: The cement is the load. It sits close to the wheel, just zero point four metres away.
+4. 19.05s to 24.67s: His hands hold the end of the handles, one metre from the wheel. That is where his effort goes.
+5. 25.02s to 29.91s: Now the lever rule: load times its distance equals effort times its distance.
+6. 30.26s to 35.99s: Put in the numbers. Five hundred times zero point four equals effort times one.
+7. 36.34s to 41.52s: So the effort is only two hundred newtons. Less than half the weight of the cement!
+8. 41.87s to 45.33s: That is a machine: a small effort lifts a big load.
+Total 45.68s
