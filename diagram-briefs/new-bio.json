@@ -1,0 +1,973 @@
+[
+ {
+  "id": "biology__living-organisms__0",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Two side-by-side panels on a white background. LEFT: a side view of an adult brown goat facing left, stepping forward with its left front leg raised while biting green leaves on a low mango branch, and a small young goat (kid) standing just behind its mother's hind legs. RIGHT: a potted touch-me-not plant (Mimosa) with feathery leaves; a child's single fingertip touches one leaf from the right, and only that leaf has its small leaflets folded shut while every other leaf stays open and flat. LABELS (exactly these 4): \"Nutrition\" -> line ends on the adult goat's mouth where it bites the mango leaves; \"Movement\" -> line ends on the adult goat's raised left front leg; \"Reproduction\" -> line ends on the body of the small kid behind its mother; \"Irritability\" -> line ends on the folded leaflets of the one touched leaf on the right. FACTS THE PICTURE MUST OBEY: - The adult goat has exactly 4 legs and 2 horns; the kid has exactly 4 legs and no horns. - Only the single leaf touched by the fingertip has folded leaflets; all other leaves of the plant are open. - There are exactly two animals and one plant in a pot; no other animals, people or panels. - Each label word appears exactly once, and no other words, titles or letters appear in the picture. AVOID: The most likely mistake is a wrong leg count on the goats (3 or 5 legs, or the kid's legs merging with its mother's), so each goat must clearly show exactly 4 separate legs. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "Nutrition",
+   "Movement",
+   "Reproduction",
+   "Irritability"
+  ],
+  "facts": [
+   "The adult goat has exactly 4 legs and 2 horns; the kid has exactly 4 legs and no horns.",
+   "Only the single leaf touched by the fingertip has folded leaflets; all other leaves of the plant are open.",
+   "There are exactly two animals and one plant in a pot; no other animals, people or panels.",
+   "Each label word appears exactly once, and no other words, titles or letters appear in the picture."
+  ]
+ },
+ {
+  "id": "biology__living-organisms__3",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Two simple cell drawings side by side on a white background, same size. LEFT: an animal cell with an irregular rounded outline, a round nucleus in the centre, a pair of tiny rod-shaped centrioles just beside the nucleus, and a few small sausage-shaped mitochondria in the cytoplasm. RIGHT: a plant cell shaped like a rectangle with a thick green-grey wall, a thin membrane just inside the wall, one very large clear central vacuole filling most of the cell, the nucleus pressed against the left side wall, and five oval green chloroplasts in the thin layer of cytoplasm around the edge. LABELS (exactly these 6): \"cell membrane\" -> line ends on the outer boundary line of the animal cell on the left; \"nucleus\" -> line ends on the round nucleus in the centre of the animal cell; \"centrioles\" -> line ends on the pair of tiny rods beside the nucleus of the animal cell; \"cell wall\" -> line ends on the thick outer rectangular layer of the plant cell on the right; \"chloroplast\" -> line ends on one oval green body in the plant cell; \"large vacuole\" -> line ends on the big clear central space of the plant cell. FACTS THE PICTURE MUST OBEY: - Chloroplasts and a cell wall appear only in the plant cell; the animal cell has neither. - Centrioles appear only in the animal cell, as two short rods lying at right angles to each other. - The plant cell's nucleus is pushed to the side by the large vacuole; the animal cell has no large vacuole. - Each label appears exactly once, with its leader line ending on the named part, and no other words appear. AVOID: The most likely mistake is a label repeated on both cells (for example 'nucleus' or 'cell membrane' written twice) or a leader line ending on the wrong cell, so every label is used once and points only to the cell named in its line. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "cell membrane",
+   "nucleus",
+   "centrioles",
+   "cell wall",
+   "chloroplast",
+   "large vacuole"
+  ],
+  "facts": [
+   "Chloroplasts and a cell wall appear only in the plant cell; the animal cell has neither.",
+   "Centrioles appear only in the animal cell, as two short rods lying at right angles to each other.",
+   "The plant cell's nucleus is pushed to the side by the large vacuole; the animal cell has no large vacuole.",
+   "Each label appears exactly once, with its leader line ending on the named part, and no other words appear."
+  ]
+ },
+ {
+  "id": "biology__living-organisms__7",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Two single-celled organisms side by side on a white background, each drawn large. LEFT: an Amoeba with an irregular blob outline and three blunt finger-like pseudopodia, one round nucleus, one clear round contractile vacuole, and one round food vacuole containing a tiny swallowed green cell. RIGHT: a Paramecium shaped like a slipper, lying horizontally with its front end to the left, its whole outline fringed with short fine hair-like cilia, a shallow oral groove on one side, one large kidney-shaped macronucleus with a small round micronucleus beside it, and two star-shaped contractile vacuoles, one near each end. LABELS (exactly these 6): \"pseudopodium\" -> line ends on one blunt finger-like projection of the Amoeba; \"food vacuole\" -> line ends on the round vacuole holding the tiny green cell inside the Amoeba; \"nucleus\" -> line ends on the single round nucleus of the Amoeba; \"cilia\" -> line ends on the short hairs along the top edge of the Paramecium; \"macronucleus\" -> line ends on the large kidney-shaped body in the middle of the Paramecium; \"contractile vacuole\" -> line ends on the star-shaped vacuole near the right end of the Paramecium. FACTS THE PICTURE MUST OBEY: - The Amoeba has exactly one nucleus and no cilia or flagella; it moves only by pseudopodia. - The Paramecium has exactly two star-shaped contractile vacuoles, one near each end, and one macronucleus with one small micronucleus. - Cilia cover the whole Paramecium outline as short hairs; there is no long whip-like flagellum on either organism. - Each label appears exactly once; the Amoeba's contractile vacuole is drawn but not labelled. AVOID: The most likely mistake is a wrong count, such as one or three contractile vacuoles in the Paramecium or two nuclei in the Amoeba, so the Paramecium must show exactly two star-shaped contractile vacuoles and the Amoeba exactly one nucleus. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "pseudopodium",
+   "food vacuole",
+   "nucleus",
+   "cilia",
+   "macronucleus",
+   "contractile vacuole"
+  ],
+  "facts": [
+   "The Amoeba has exactly one nucleus and no cilia or flagella; it moves only by pseudopodia.",
+   "The Paramecium has exactly two star-shaped contractile vacuoles, one near each end, and one macronucleus with one small micronucleus.",
+   "Cilia cover the whole Paramecium outline as short hairs; there is no long whip-like flagellum on either organism.",
+   "Each label appears exactly once; the Amoeba's contractile vacuole is drawn but not labelled."
+  ]
+ },
+ {
+  "id": "biology__monera-to-plantae__0",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: One branching tree diagram on a white background, growing upward from a short trunk at the bottom centre. The lowest side branch goes off to the left and ends in a small cluster of rod-shaped bacteria; above it the trunk ends in a node with a small Amoeba, and from that node exactly three branches spread out: one to the upper left ending in a mushroom, one straight up ending in a fern beside a maize plant, and one to the upper right ending in a goat. A long thin arrow runs up the right-hand edge of the picture from bottom to top. LABELS (exactly these 6): \"MONERA\" -> line ends on the cluster of rod-shaped bacteria on the lowest branch; \"PROTISTA\" -> line ends on the Amoeba at the node where the three upper branches start; \"FUNGI\" -> line ends on the mushroom at the end of the upper-left branch; \"PLANTAE\" -> line ends on the fern and maize at the top of the middle branch; \"ANIMALIA\" -> line ends on the goat at the end of the upper-right branch; \"increasing complexity\" -> line ends on the long upward arrow at the right edge. FACTS THE PICTURE MUST OBEY: - There are exactly five kingdom labels, each written once, one per branch. - Monera is the lowest branch; Fungi, Plantae and Animalia all branch from the Protista node, not from Monera. - The arrow points upward, from the simple bacteria at the bottom to the complex plants and animals at the top. - No other words, dates or species names appear in the picture. AVOID: The most likely mistake is the 'increasing complexity' arrow pointing down or extra garbled branch names being added, so the single arrow must point upward and only the five kingdom names plus that arrow label may appear. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "MONERA",
+   "PROTISTA",
+   "FUNGI",
+   "PLANTAE",
+   "ANIMALIA",
+   "increasing complexity"
+  ],
+  "facts": [
+   "There are exactly five kingdom labels, each written once, one per branch.",
+   "Monera is the lowest branch; Fungi, Plantae and Animalia all branch from the Protista node, not from Monera.",
+   "The arrow points upward, from the simple bacteria at the bottom to the complex plants and animals at the top.",
+   "No other words, dates or species names appear in the picture."
+  ]
+ },
+ {
+  "id": "biology__monera-to-plantae__4",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: One Euglena drawn large and vertical on a white background, spindle-shaped with a rounded front end at the top and a pointed tail end at the bottom. At the top is a small flask-shaped opening (reservoir) from which one long wavy flagellum comes out and curves upward; a small red dot (eyespot) sits beside the reservoir, and a clear round contractile vacuole sits next to the reservoir on the other side. The body holds many small oval green chloroplasts, a round nucleus near the middle-lower part, and faint spiral lines on the thin outer covering. LABELS (exactly these 6): \"flagellum\" -> line ends on the long wavy thread coming out of the top end; \"eyespot\" -> line ends on the small red dot beside the reservoir; \"contractile vacuole\" -> line ends on the clear round vacuole next to the reservoir; \"chloroplast\" -> line ends on one small oval green body in the cytoplasm; \"nucleus\" -> line ends on the round nucleus in the lower middle of the body; \"pellicle\" -> line ends on the thin outer covering with faint spiral lines. FACTS THE PICTURE MUST OBEY: - Exactly one flagellum is visible, and it comes out of the front (top) end, not the tail. - The eyespot is red and sits near the front end beside the reservoir, not in the middle of the body. - Euglena has a flexible pellicle, not a thick cellulose cell wall. - Each label appears exactly once and no other words appear. AVOID: The most likely mistake is a wrong count, such as two flagella or a flagellum coming from the tail end, so the picture must show exactly one flagellum leaving the top end from the reservoir. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "flagellum",
+   "eyespot",
+   "contractile vacuole",
+   "chloroplast",
+   "nucleus",
+   "pellicle"
+  ],
+  "facts": [
+   "Exactly one flagellum is visible, and it comes out of the front (top) end, not the tail.",
+   "The eyespot is red and sits near the front end beside the reservoir, not in the middle of the body.",
+   "Euglena has a flexible pellicle, not a thick cellulose cell wall.",
+   "Each label appears exactly once and no other words appear."
+  ]
+ },
+ {
+  "id": "biology__monera-to-plantae__8",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Two side-by-side panels on a white background. LEFT: one magnified cylindrical Spirogyra cell lying horizontally, with a thin clear outer jelly layer, a cell wall, one green ribbon chloroplast winding in a spiral along the inside of the wall with small round dots (pyrenoids) spaced along it, and one nucleus suspended in the centre by thin cytoplasmic strands across the clear vacuole. RIGHT: two horizontal filaments, one above the other, each of exactly four cells, joined by exactly four short vertical tubes like the rungs of a ladder; the four top cells are empty and each of the four bottom cells holds one dark oval thick-walled zygospore, with a small arrow in each tube pointing downward. LABELS (exactly these 6): \"spiral chloroplast\" -> line ends on the green spiral ribbon in the left cell; \"pyrenoid\" -> line ends on one round dot on the spiral ribbon in the left cell; \"nucleus\" -> line ends on the nucleus held in the centre of the left cell by strands; \"mucilage sheath\" -> line ends on the thin clear outer jelly layer of the left cell; \"conjugation tube\" -> line ends on one vertical tube joining the two filaments on the right; \"zygospore\" -> line ends on one dark oval body in a bottom-filament cell on the right. FACTS THE PICTURE MUST OBEY: - On the right, all arrows point from the top (donor) filament through the tubes into the bottom (receiving) filament. - The top filament's four cells are empty; each of the bottom filament's four cells holds exactly one zygospore. - The chloroplast is a spiral ribbon with pyrenoids along it, not separate oval chloroplasts. - Each label appears exactly once and no other words appear. AVOID: The most likely mistake is arrows reversed or drawn in both directions in the conjugation panel, so every arrow must point from the empty top filament down into the bottom filament where the zygospores are. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "spiral chloroplast",
+   "pyrenoid",
+   "nucleus",
+   "mucilage sheath",
+   "conjugation tube",
+   "zygospore"
+  ],
+  "facts": [
+   "On the right, all arrows point from the top (donor) filament through the tubes into the bottom (receiving) filament.",
+   "The top filament's four cells are empty; each of the bottom filament's four cells holds exactly one zygospore.",
+   "The chloroplast is a spiral ribbon with pyrenoids along it, not separate oval chloroplasts.",
+   "Each label appears exactly once and no other words appear."
+  ]
+ },
+ {
+  "id": "biology__monera-to-plantae__12",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Two side-by-side panels on a white background. LEFT: one pine branch with bundles of long thin needle leaves, a cluster of small soft yellowish male cones on one lower shoot, and one larger brown woody female cone hanging from another shoot. RIGHT: one magnified woody female cone scale seen from above, with exactly two pale oval ovules lying uncovered side by side on its upper surface near the base of the scale. LABELS (exactly these 5): \"needle leaves\" -> line ends on one bundle of long thin needles on the pine branch; \"male cones\" -> line ends on the cluster of small soft yellowish cones on the left; \"female cone\" -> line ends on the larger brown woody cone on the left; \"cone scale\" -> line ends on the magnified woody scale on the right; \"naked seeds\" -> line ends on the two uncovered ovules on the upper surface of the scale. FACTS THE PICTURE MUST OBEY: - The seeds lie exposed on the surface of the cone scale; there is no ovary, fruit or covering around them. - Each cone scale carries exactly two ovules, side by side near its base. - The pine branch has cones only: no flowers, petals or fruits anywhere. - The female cone is larger and woody; the male cones are smaller, soft and grouped together. - Each label appears exactly once and no other words appear. AVOID: The most likely mistake is drawing the seeds enclosed inside a pod or fruit-like case, or adding flowers to the pine, so the two seeds must sit uncovered on the open surface of the cone scale and the plant must show cones only. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "needle leaves",
+   "male cones",
+   "female cone",
+   "cone scale",
+   "naked seeds"
+  ],
+  "facts": [
+   "The seeds lie exposed on the surface of the cone scale; there is no ovary, fruit or covering around them.",
+   "Each cone scale carries exactly two ovules, side by side near its base.",
+   "The pine branch has cones only: no flowers, petals or fruits anywhere.",
+   "The female cone is larger and woody; the male cones are smaller, soft and grouped together.",
+   "Each label appears exactly once and no other words appear."
+  ]
+ },
+ {
+  "id": "biology__monera-to-plantae__15",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: One picture of a staircase of five wide steps climbing from left to right on a white background. Step 1 at the bottom left is under the water of a pond and holds a green Spirogyra filament; step 2 at the pond's wet edge holds a small cushion of moss; step 3 on moist shaded soil holds a fern with coiled young fronds; step 4 on drier ground holds a pine tree with cones; step 5 at the top right, on dry sunny land, holds a maize plant with a tassel and a cob. One long arrow runs above the staircase from the pond at the lower left to the top step at the upper right. LABELS (exactly these 6): \"Spirogyra\" -> line ends on the green filament on the underwater step 1; \"moss\" -> line ends on the moss cushion on step 2 at the water's edge; \"fern\" -> line ends on the fern on step 3; \"pine\" -> line ends on the pine tree with cones on step 4; \"maize\" -> line ends on the maize plant on top step 5; \"independence from water\" -> line ends on the long arrow above the staircase. FACTS THE PICTURE MUST OBEY: - The order from the pond upward is exactly: Spirogyra, moss, fern, pine, maize, one plant per step. - The arrow points up and to the right, from the water towards the dry land, never downward. - Only step 1 is under water; each higher step is drier than the one below it. - The pine has cones but no flowers; only the maize has flowering parts (tassel and cob). - Each label appears exactly once and no other words appear. AVOID: The most likely mistake is the plants placed in the wrong order or the arrow reversed, so the steps must run Spirogyra, moss, fern, pine, maize from the pond upward with the single arrow pointing up towards dry land. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "Spirogyra",
+   "moss",
+   "fern",
+   "pine",
+   "maize",
+   "independence from water"
+  ],
+  "facts": [
+   "The order from the pond upward is exactly: Spirogyra, moss, fern, pine, maize, one plant per step.",
+   "The arrow points up and to the right, from the water towards the dry land, never downward.",
+   "Only step 1 is under water; each higher step is drier than the one below it.",
+   "The pine has cones but no flowers; only the maize has flowering parts (tassel and cob).",
+   "Each label appears exactly once and no other words appear."
+  ]
+ },
+ {
+  "id": "biology__animalia__6",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Two side-by-side panels on a white background, each showing a strip of still pond water at the bottom and a pale wall above it. LEFT (Anopheles): one larva lying flat and parallel just under the water surface with no breathing tube, and above the water one adult mosquito resting on the wall with its body and proboscis in one straight line tilted at about 45 degrees, head down and tail end up away from the wall. RIGHT (Culex): one larva hanging head-down at an angle from the water surface by a short breathing tube at its tail end, and above the water one adult mosquito resting with its body parallel to the wall and a humped, bent back. LABELS (exactly these 5): \"Anopheles larva\" -> line ends on the larva lying flat under the water surface on the left; \"Anopheles adult\" -> line ends on the slanted adult mosquito on the left wall; \"Culex larva\" -> line ends on the larva hanging at an angle on the right; \"siphon\" -> line ends on the short breathing tube joining the Culex larva's tail to the surface; \"Culex adult\" -> line ends on the adult mosquito resting parallel to the right wall. FACTS THE PICTURE MUST OBEY: - Each adult mosquito has exactly 6 legs, one pair of wings and one long proboscis. - The Anopheles larva has no siphon and lies parallel to the surface; only the Culex larva has a siphon and hangs at an angle. - The Anopheles adult rests at an angle to the wall; the Culex adult rests parallel to the wall with a humped back. - Each label appears exactly once and no other words appear. AVOID: The most likely mistake is a wrong leg or wing count on the adults (8 legs or two pairs of wings), so each mosquito must show exactly 6 legs and one pair of wings. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "Anopheles larva",
+   "Anopheles adult",
+   "Culex larva",
+   "siphon",
+   "Culex adult"
+  ],
+  "facts": [
+   "Each adult mosquito has exactly 6 legs, one pair of wings and one long proboscis.",
+   "The Anopheles larva has no siphon and lies parallel to the surface; only the Culex larva has a siphon and hangs at an angle.",
+   "The Anopheles adult rests at an angle to the wall; the Culex adult rests parallel to the wall with a humped back.",
+   "Each label appears exactly once and no other words appear."
+  ]
+ },
+ {
+  "id": "biology__animalia__10",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Two fish drawn one above the other on a white background, both in side view facing left. TOP: a grey dogfish (cartilaginous fish) with a long body, a mouth on the underside of the snout, a row of exactly five separate open gill slits behind the head with no gill cover, and a tail whose upper lobe is much longer than the lower lobe. BOTTOM: a tilapia (bony fish) with a deep oval body covered in round overlapping scales, a mouth at the very front tip of the head, one smooth bony gill cover behind the head, a thin dotted lateral line running along the side, and a tail with two equal lobes. LABELS (exactly these 6): \"gill slits\" -> line ends on the row of five open slits behind the dogfish's head; \"ventral mouth\" -> line ends on the mouth on the underside of the dogfish's snout; \"heterocercal tail\" -> line ends on the unequal tail of the dogfish; \"operculum\" -> line ends on the bony gill cover of the tilapia; \"lateral line\" -> line ends on the dotted line along the tilapia's side; \"homocercal tail\" -> line ends on the equal-lobed tail of the tilapia. FACTS THE PICTURE MUST OBEY: - The dogfish shows exactly five separate gill slits on the visible side and has no operculum. - The dogfish tail's upper lobe is clearly longer than its lower lobe; the tilapia tail's two lobes are equal. - The dogfish mouth is on the underside of the head; the tilapia mouth is at the front tip. - Each label appears exactly once and no other words appear. AVOID: The most likely mistake is a wrong count of gill slits on the dogfish (or giving it a gill cover), so the dogfish must show exactly five open gill slits and no operculum, while only the tilapia has an operculum. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "gill slits",
+   "ventral mouth",
+   "heterocercal tail",
+   "operculum",
+   "lateral line",
+   "homocercal tail"
+  ],
+  "facts": [
+   "The dogfish shows exactly five separate gill slits on the visible side and has no operculum.",
+   "The dogfish tail's upper lobe is clearly longer than its lower lobe; the tilapia tail's two lobes are equal.",
+   "The dogfish mouth is on the underside of the head; the tilapia mouth is at the front tip.",
+   "Each label appears exactly once and no other words appear."
+  ]
+ },
+ {
+  "id": "biology__adaptations__1",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: One cross-section view of a pond on a white background: the water is bright pale blue at the top surface and grows darker towards a dark muddy bottom. A kingfisher sits on a branch above the water at the top left, with a dotted line going down from its eye to the back of a fish swimming in mid-water. The mid-water fish is in side view facing right, with a dark green back and a silvery-white belly. A larger dark catfish rests near the bottom, with a dotted line going up from its eye to the fish's pale belly. LABELS (exactly these 6): \"dark back\" -> line ends on the dark green upper surface of the mid-water fish; \"pale belly\" -> line ends on the silvery-white lower surface of the mid-water fish; \"bright surface\" -> line ends on the light water just under the pond surface; \"dark depths\" -> line ends on the dark water and mud at the pond bottom; \"kingfisher\" -> line ends on the bird on the branch above the water; \"catfish\" -> line ends on the larger fish near the pond bottom. FACTS THE PICTURE MUST OBEY: - The mid-water fish is dark on its back (dorsal side) and pale on its belly (ventral side), never the other way round. - The kingfisher's dotted line goes downward to the fish's dark back; the catfish's dotted line goes upward to the fish's pale belly. - There are exactly two fish and one bird in the picture. - Each label appears exactly once and no other words appear. AVOID: The most likely mistake is the sight lines reversed or the fish's colours swapped (pale back, dark belly), so the fish must be dark above and pale below, with the bird's line pointing down at the back and the catfish's line pointing up at the belly. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "dark back",
+   "pale belly",
+   "bright surface",
+   "dark depths",
+   "kingfisher",
+   "catfish"
+  ],
+  "facts": [
+   "The mid-water fish is dark on its back (dorsal side) and pale on its belly (ventral side), never the other way round.",
+   "The kingfisher's dotted line goes downward to the fish's dark back; the catfish's dotted line goes upward to the fish's pale belly.",
+   "There are exactly two fish and one bird in the picture.",
+   "Each label appears exactly once and no other words appear."
+  ]
+ },
+ {
+  "id": "biology__adaptations__4",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Two side-by-side cut-away panels on a white background. LEFT: a dry, cracked mud surface at the top with no water; below it, in hard mud, a flask-shaped burrow holds a lungfish folded into a U-shape with its tail curled over its head, wrapped in a thin shiny layer, and a narrow channel runs from the burrow up to a small hole in the cracked surface. RIGHT: a land snail shell lying on dry ground under a few dry leaves, its round opening turned towards the viewer and closed by a thin flat white sheet, with the snail's whole body hidden inside the shell. LABELS (exactly these 5): \"dry cracked mud\" -> line ends on the cracked surface at the top of the left panel; \"mucus cocoon\" -> line ends on the thin shiny layer wrapped around the lungfish; \"air opening\" -> line ends on the narrow channel leading from the burrow to the surface; \"epiphragm\" -> line ends on the thin white sheet covering the snail shell opening; \"shell\" -> line ends on the coiled snail shell on the right. FACTS THE PICTURE MUST OBEY: - There is no water in either panel: the pond is dried up and the snail is on dry ground. - The snail's body, head and tentacles are all inside the shell; nothing sticks out past the white sheet. - The lungfish is inside the mud, below the surface, and its air channel reaches the surface. - Each label appears exactly once and no other words appear. AVOID: The most likely mistake is extra parts added, such as the snail's head and tentacles sticking out of the shell or water around the lungfish, so the snail's body must be fully withdrawn behind the epiphragm and both panels must be dry. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "dry cracked mud",
+   "mucus cocoon",
+   "air opening",
+   "epiphragm",
+   "shell"
+  ],
+  "facts": [
+   "There is no water in either panel: the pond is dried up and the snail is on dry ground.",
+   "The snail's body, head and tentacles are all inside the shell; nothing sticks out past the white sheet.",
+   "The lungfish is inside the mud, below the surface, and its air channel reaches the surface.",
+   "Each label appears exactly once and no other words appear."
+  ]
+ },
+ {
+  "id": "biology__adaptations__7",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Two side-by-side panels on a white background. LEFT: a brown stick insect lying along a thin brown twig, its long thin body and legs looking like small twigs, with two thin antennae pointing forward. RIGHT: a brown toad seen from directly above, with two bulging eyes at the front of the head and, just behind each eye, one large raised oval swelling; its back is covered in small bumps (warts). LABELS (exactly these 4): \"twig-like body\" -> line ends on the long thin body of the stick insect; \"twig\" -> line ends on the real brown twig the insect lies on; \"parotid gland\" -> line ends on the oval swelling just behind the toad's right eye; \"warty skin\" -> line ends on the bumpy skin in the middle of the toad's back. FACTS THE PICTURE MUST OBEY: - The stick insect has exactly 6 legs, 3 on each side, all attached to the front part of its body (thorax), plus exactly 2 antennae. - The toad has exactly two parotid glands, one directly behind each eye, not on the snout or the back. - The toad has exactly 4 legs. - Each label appears exactly once and no other words appear. AVOID: The most likely mistake is a wrong leg count on the stick insect (its twig-like legs blur with the branch, giving 4 or 8 legs), so the insect must show exactly 6 legs, 3 on each side, clearly separate from the twig. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "twig-like body",
+   "twig",
+   "parotid gland",
+   "warty skin"
+  ],
+  "facts": [
+   "The stick insect has exactly 6 legs, 3 on each side, all attached to the front part of its body (thorax), plus exactly 2 antennae.",
+   "The toad has exactly two parotid glands, one directly behind each eye, not on the snout or the back.",
+   "The toad has exactly 4 legs.",
+   "Each label appears exactly once and no other words appear."
+  ]
+ },
+ {
+  "id": "biology__internal-structure__0",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Two upright long-section drawings side by side on a white background. LEFT: one xylem vessel drawn as a long hollow open tube with no cross walls and no contents, its walls strengthened by brown spiral bands, with one arrow beside it pointing straight up. RIGHT: one phloem sieve tube drawn as a column of three living cells joined end to end by two perforated cross walls (sieve plates), with one narrow companion cell running alongside the sieve tube on its right, and beside them one arrow with a head at both ends (pointing up and down). LABELS (exactly these 6): \"xylem vessel\" -> line ends on the long hollow tube on the left; \"water + mineral salts\" -> line ends on the upward arrow beside the xylem vessel; \"sieve tube\" -> line ends on the column of cells on the right; \"sieve plate\" -> line ends on one perforated cross wall inside the sieve tube; \"companion cell\" -> line ends on the narrow cell alongside the sieve tube; \"food\" -> line ends on the double-headed arrow beside the phloem. FACTS THE PICTURE MUST OBEY: - The xylem arrow points upward only; the phloem arrow has two heads, pointing both up and down. - The xylem vessel is hollow with no cross walls inside; only the sieve tube has cross walls, and they are perforated. - The companion cell is narrower than the sieve tube and has its own nucleus; the sieve tube cells have no nucleus. - Each label appears exactly once and no other words appear. AVOID: The most likely mistake is the arrows drawn wrongly, such as a double-headed arrow on the xylem or a one-way arrow on the phloem, so the xylem must have one upward arrow and the phloem one arrow pointing both up and down. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "xylem vessel",
+   "water + mineral salts",
+   "sieve tube",
+   "sieve plate",
+   "companion cell",
+   "food"
+  ],
+  "facts": [
+   "The xylem arrow points upward only; the phloem arrow has two heads, pointing both up and down.",
+   "The xylem vessel is hollow with no cross walls inside; only the sieve tube has cross walls, and they are perforated.",
+   "The companion cell is narrower than the sieve tube and has its own nucleus; the sieve tube cells have no nucleus.",
+   "Each label appears exactly once and no other words appear."
+  ]
+ },
+ {
+  "id": "biology__internal-structure__4",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Two simple transverse-section circles side by side on a white background, with supporting tissue shaded solid black and everything else white. LEFT, a root: one black star with four arms in the very centre, and nothing else shaded. RIGHT, a dicot stem: a thin black ring just under the outer edge, and inside it a ring of eight small oval vascular bundles evenly spaced, each with a small black cap on its outer side facing the edge. LABELS (exactly these 6): \"root\" -> line ends on the outline of the left circle; \"xylem\" -> line ends on the black four-armed star in the centre of the root; \"stem\" -> line ends on the outline of the right circle; \"collenchyma\" -> line ends on the thin black ring just under the stem's edge; \"sclerenchyma\" -> line ends on the black cap on the outer side of one stem bundle; \"vascular bundle\" -> line ends on one oval bundle in the ring of the stem. FACTS THE PICTURE MUST OBEY: - In the root, support is central: only the four-armed star in the middle is black. - In the stem, support is near the edge: the black ring and the bundle caps lie towards the outside, and the stem centre is white. - The stem has exactly eight bundles in one ring, each with its black cap on the outer side, not the inner side. - There are no arrows in the picture, and each label appears exactly once with no other words. AVOID: The most likely mistake is leader lines ending on the wrong part (for example 'collenchyma' pointing at a bundle cap, or 'xylem' at the root edge), so each line must end exactly on its named black area: the root's central star, the stem's outer ring, or one bundle cap. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "root",
+   "xylem",
+   "stem",
+   "collenchyma",
+   "sclerenchyma",
+   "vascular bundle"
+  ],
+  "facts": [
+   "In the root, support is central: only the four-armed star in the middle is black.",
+   "In the stem, support is near the edge: the black ring and the bundle caps lie towards the outside, and the stem centre is white.",
+   "The stem has exactly eight bundles in one ring, each with its black cap on the outer side, not the inner side.",
+   "There are no arrows in the picture, and each label appears exactly once with no other words."
+  ]
+ },
+ {
+  "id": "biology__internal-structure__7",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: One front-view diagram of the human urinary system on a white background, with a faint grey backbone running down the centre. Two bean-shaped dark red kidneys sit one on each side of the backbone, the kidney on the viewer's left (the person's right) slightly lower than the other. A red artery from a central red vessel enters the inner notch of each kidney, a blue vein leaves the same notch to a central blue vessel, and one thin tube runs down from each kidney's notch into a single rounded bladder at the bottom, with one tube leading down out of the bladder. LABELS (exactly these 6): \"kidney\" -> line ends on the kidney on the viewer's right; \"renal artery\" -> line ends on the red vessel entering the inner notch of the kidney on the viewer's right; \"renal vein\" -> line ends on the blue vessel leaving the inner notch of the kidney on the viewer's left; \"ureter\" -> line ends on the thin tube running from the kidney on the viewer's left down to the bladder; \"urinary bladder\" -> line ends on the rounded sac at the bottom; \"urethra\" -> line ends on the single tube leading down out of the bladder. FACTS THE PICTURE MUST OBEY: - There are exactly two kidneys, exactly two ureters, one bladder and one urethra. - The ureters run from the kidneys down into the bladder; the urethra is the single tube leaving the bottom of the bladder. - Each renal artery, renal vein and ureter joins its kidney at the inner, concave notch facing the backbone. - The kidney on the viewer's left (the person's right) sits slightly lower than the other. - Each label appears exactly once and no other words appear. AVOID: The most likely mistake is a wrong count of tubes (one ureter, or two urethras) or the ureter and urethra labels swapped, so the picture must show two ureters from kidneys to bladder and only one urethra below the bladder. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "kidney",
+   "renal artery",
+   "renal vein",
+   "ureter",
+   "urinary bladder",
+   "urethra"
+  ],
+  "facts": [
+   "There are exactly two kidneys, exactly two ureters, one bladder and one urethra.",
+   "The ureters run from the kidneys down into the bladder; the urethra is the single tube leaving the bottom of the bladder.",
+   "Each renal artery, renal vein and ureter joins its kidney at the inner, concave notch facing the backbone.",
+   "The kidney on the viewer's left (the person's right) sits slightly lower than the other.",
+   "Each label appears exactly once and no other words appear."
+  ]
+ },
+ {
+  "id": "biology__plant-nutrition__2",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: One row of five small pictures on a white background, read left to right, joined by four short arrows all pointing right. Picture 1: a boy's mouth taking in a spoonful of rice. Picture 2: a stomach with large food lumps breaking into tiny dots. Picture 3: one finger-like villus with tiny dots passing into a red blood capillary inside it. Picture 4: one round body cell with tiny dots inside and small sparks around it. Picture 5: the end of the gut (anus) with brown faeces leaving downward. LABELS (exactly these 5): \"Ingestion\" -> line ends on picture 1, the mouth taking in rice; \"Digestion\" -> line ends on picture 2, the stomach; \"Absorption\" -> line ends on picture 3, the villus; \"Assimilation\" -> line ends on picture 4, the body cell; \"Egestion\" -> line ends on picture 5, the anus. FACTS THE PICTURE MUST OBEY: - The order from left to right is exactly: Ingestion, Digestion, Absorption, Assimilation, Egestion. - There are exactly four arrows, one between each pair of neighbouring pictures, all pointing right. - Each stage name appears exactly once, under its own picture, and no other words appear. - Egestion shows undigested food (faeces) leaving the anus, not urine or sweat. AVOID: The most likely mistake is the stages placed out of order or an arrow reversed, so the five pictures must run Ingestion to Egestion from left to right with every arrow pointing right. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "Ingestion",
+   "Digestion",
+   "Absorption",
+   "Assimilation",
+   "Egestion"
+  ],
+  "facts": [
+   "The order from left to right is exactly: Ingestion, Digestion, Absorption, Assimilation, Egestion.",
+   "There are exactly four arrows, one between each pair of neighbouring pictures, all pointing right.",
+   "Each stage name appears exactly once, under its own picture, and no other words appear.",
+   "Egestion shows undigested food (faeces) leaving the anus, not urine or sweat."
+  ]
+ },
+ {
+  "id": "biology__plant-nutrition__5",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Two side-by-side panels on a white background. LEFT: one round, flat sundew leaf seen from above, covered with many short red hairs, each tipped with a shining clear drop; a small fly is stuck in the middle and the hairs around it are bent inward over it. RIGHT: under water, a short floating bladderwort stem with fine feathery leaves and small oval bladders, and one bladder enlarged and cut open, showing a small hinged door at its mouth that opens inward, a few bristles outside the door, and a mosquito larva being swept in with one arrow pointing into the bladder. LABELS (exactly these 6): \"sticky glandular hair\" -> line ends on one red hair with a shining drop on the sundew leaf; \"trapped fly\" -> line ends on the fly stuck in the middle of the sundew leaf; \"bladder\" -> line ends on the enlarged cut-open bladder on the right; \"trapdoor\" -> line ends on the hinged door at the mouth of the enlarged bladder; \"trigger hairs\" -> line ends on the bristles just outside the trapdoor; \"water rushes in\" -> line ends on the arrow pointing into the bladder. FACTS THE PICTURE MUST OBEY: - The arrow points into the bladder, from the outside water through the open trapdoor, never outward. - The trapdoor opens inward, into the bladder. - The bladderwort is fully under water and has no roots; the sundew's hairs bend inward towards the trapped fly. - Each label appears exactly once and no other words appear. AVOID: The most likely mistake is the arrow reversed so water seems to leave the bladder, so the single arrow must point from the outside water through the trapdoor into the bladder. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "sticky glandular hair",
+   "trapped fly",
+   "bladder",
+   "trapdoor",
+   "trigger hairs",
+   "water rushes in"
+  ],
+  "facts": [
+   "The arrow points into the bladder, from the outside water through the open trapdoor, never outward.",
+   "The trapdoor opens inward, into the bladder.",
+   "The bladderwort is fully under water and has no roots; the sundew's hairs bend inward towards the trapped fly.",
+   "Each label appears exactly once and no other words appear."
+  ]
+ },
+ {
+  "id": "biology__living-organisms__1",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Two side-by-side panels on a white background. LEFT: one germinating bean seed lying on damp cotton wool in a small dish; its seed coat is split, one white root (radicle) grows straight down and one small curved green shoot grows up. RIGHT: one cube-shaped white salt crystal sitting in a shallow dish of clear salt solution, with about eight tiny cubes around it, each with a short arrow pointing in toward the crystal's outer faces, some tiny cubes already stuck flat on its surface. LABELS (exactly these 5): \"Living\" -> line ends on the germinating bean seed in the left panel; \"radicle\" -> line ends on the white root growing down from the bean seed; \"growth from within\" -> line ends on the small green shoot growing up from the bean seed; \"Non-living\" -> line ends on the salt crystal in the right panel; \"accretion\" -> line ends on the tiny cubes sticking onto the outer face of the salt crystal. FACTS THE PICTURE MUST OBEY: - Every arrow in the right panel points inward, from a loose tiny cube toward the crystal's outer surface; no arrow points away from the crystal. - The radicle grows downward and the shoot grows upward from the same seed. - The crystal has no roots, shoots, cells or face; it only gets bigger by particles adding to its outside. - There is exactly one bean seed and exactly one salt crystal; no other objects such as animals, generators or flames. - Each label appears exactly once. AVOID: The most likely mistake is reversed arrows on the crystal (particles flying off it) or extra objects crowding the panels; accretion must show particles adding onto the outside surface only. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "Living",
+   "radicle",
+   "growth from within",
+   "Non-living",
+   "accretion"
+  ],
+  "facts": [
+   "Every arrow in the right panel points inward, from a loose tiny cube toward the crystal's outer surface; no arrow points away from the crystal.",
+   "The radicle grows downward and the shoot grows upward from the same seed.",
+   "The crystal has no roots, shoots, cells or face; it only gets bigger by particles adding to its outside.",
+   "There is exactly one bean seed and exactly one salt crystal; no other objects such as animals, generators or flames.",
+   "Each label appears exactly once."
+  ]
+ },
+ {
+  "id": "biology__living-organisms__5",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Two cells side by side on a white background, as seen under a light microscope, drawn the same size. LEFT, a plant cell: a rectangle with a thick green-grey outer wall, a thin membrane line pressed just inside it, one large clear central vacuole filling most of the cell, the nucleus squeezed against one side wall, about six small green oval chloroplasts in the thin layer of cytoplasm around the vacuole. RIGHT, an animal cell: an irregular rounded shape with only a thin outer membrane, a round nucleus in the centre, two or three tiny vacuoles, and a pair of short rods at right angles to each other next to the nucleus. LABELS (exactly these 6): \"cellulose cell wall\" -> line ends on the thick outer wall of the plant cell on the left; \"large central vacuole\" -> line ends on the big clear vacuole in the middle of the plant cell; \"chloroplast\" -> line ends on one green oval chloroplast in the plant cell; \"cell membrane\" -> line ends on the thin outer boundary line of the animal cell on the right; \"nucleus\" -> line ends on the round central nucleus of the animal cell; \"centrioles\" -> line ends on the pair of short rods at right angles beside the animal cell nucleus. FACTS THE PICTURE MUST OBEY: - Only the plant cell has a cell wall, chloroplasts and one large central vacuole; the animal cell has none of these. - Only the animal cell has centrioles; the plant cell has none. - The plant cell nucleus is pushed to the side by the vacuole; the animal cell nucleus is in the centre. - Both cells contain a nucleus and cytoplasm, and each cell has exactly one nucleus. - Each label appears exactly once. AVOID: The most likely mistake is extra organelles in the wrong cell, such as chloroplasts or a cell wall painted into the animal cell, or centrioles in the plant cell. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "cellulose cell wall",
+   "large central vacuole",
+   "chloroplast",
+   "cell membrane",
+   "nucleus",
+   "centrioles"
+  ],
+  "facts": [
+   "Only the plant cell has a cell wall, chloroplasts and one large central vacuole; the animal cell has none of these.",
+   "Only the animal cell has centrioles; the plant cell has none.",
+   "The plant cell nucleus is pushed to the side by the vacuole; the animal cell nucleus is in the centre.",
+   "Both cells contain a nucleus and cytoplasm, and each cell has exactly one nucleus.",
+   "Each label appears exactly once."
+  ]
+ },
+ {
+  "id": "biology__living-organisms__8",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: One longitudinal section of a Hydra standing upright, cut down the middle, on a white background, with its basal disc stuck to a green leaf at the bottom. The body is a tube whose wall is exactly two rows of cells: an outer row of cells and an inner row of cells, with a thin clear non-cellular jelly line between the two rows. The hollow centre is one cavity, open only at the top through the mouth at the tip of a raised cone (hypostome); one tentacle on each side of the cone is cut lengthwise, showing that its hollow centre joins the main cavity. LABELS (exactly these 6): \"ectoderm\" -> line ends on the outer row of cells of the body wall; \"mesogloea\" -> line ends on the thin clear jelly line between the two rows of cells; \"endoderm\" -> line ends on the inner row of cells lining the cavity; \"enteron\" -> line ends on the hollow central body cavity; \"mouth\" -> line ends on the opening at the tip of the cone at the top; \"basal disc\" -> line ends on the flat foot at the bottom stuck to the leaf. FACTS THE PICTURE MUST OBEY: - The body wall has exactly two layers of cells (diploblastic); the mesogloea is a thin layer with no cells drawn in it. - The enteron has only one opening, the mouth at the top; there is no anus or opening at the basal disc. - The tentacles are hollow and their cavity is continuous with the enteron. - No organs such as a brain, heart, gut tube, gills or eyes are drawn. - Each label appears exactly once. AVOID: The most likely mistake is a wrong count of layers (three cell layers, with the mesogloea drawn as cells) or an extra opening at the bottom; Hydra has two cell layers and one opening. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "ectoderm",
+   "mesogloea",
+   "endoderm",
+   "enteron",
+   "mouth",
+   "basal disc"
+  ],
+  "facts": [
+   "The body wall has exactly two layers of cells (diploblastic); the mesogloea is a thin layer with no cells drawn in it.",
+   "The enteron has only one opening, the mouth at the top; there is no anus or opening at the basal disc.",
+   "The tentacles are hollow and their cavity is continuous with the enteron.",
+   "No organs such as a brain, heart, gut tube, gills or eyes are drawn.",
+   "Each label appears exactly once."
+  ]
+ },
+ {
+  "id": "biology__monera-to-plantae__1",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: One large rod-shaped bacterium lying horizontally on a white background, cut open to show its inside. From outside in: a thick pale slimy outer coat, then a firm wall, then a thin membrane line, then granular cytoplasm dotted with tiny ribosome dots. In the middle, a loose tangle of one thread of DNA with no membrane around it; nearby, separate, one small closed ring of DNA. One long wavy whip-like flagellum comes out of the right end only. LABELS (exactly these 6): \"capsule\" -> line ends on the thick pale slimy outermost coat; \"cell wall\" -> line ends on the firm layer just inside the capsule; \"cell membrane\" -> line ends on the thin line just inside the cell wall; \"nucleoid\" -> line ends on the loose tangle of DNA in the middle of the cell; \"plasmid\" -> line ends on the small separate closed ring of DNA; \"flagellum\" -> line ends on the long wavy whip at the right end. FACTS THE PICTURE MUST OBEY: - There is no nuclear membrane: the nucleoid DNA lies free in the cytoplasm with no outline around it. - There are no mitochondria, chloroplasts or endoplasmic reticulum inside the cell. - The layers from outside in are capsule, cell wall, cell membrane, in that order. - There is exactly one flagellum, at one end only. - Each label appears exactly once. AVOID: The most likely mistake is an extra organelle that makes the cell look eukaryotic, such as a round nucleus with its own membrane or mitochondria; a bacterium has neither. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "capsule",
+   "cell wall",
+   "cell membrane",
+   "nucleoid",
+   "plasmid",
+   "flagellum"
+  ],
+  "facts": [
+   "There is no nuclear membrane: the nucleoid DNA lies free in the cytoplasm with no outline around it.",
+   "There are no mitochondria, chloroplasts or endoplasmic reticulum inside the cell.",
+   "The layers from outside in are capsule, cell wall, cell membrane, in that order.",
+   "There is exactly one flagellum, at one end only.",
+   "Each label appears exactly once."
+  ]
+ },
+ {
+  "id": "biology__monera-to-plantae__5",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: One Paramecium lying horizontally on a white background, shaped like a slipper: the blunt rounded front end on the left, the slightly narrower back end on the right. Short hair-like cilia fringe the whole outline. A shallow groove runs diagonally along the lower edge from the front end to the middle, ending in a short tube (gullet). Inside: one large bean-shaped nucleus in the middle with one small dot-like nucleus touching it; one star-shaped vacuole with radiating canals near the front end and one near the back end; five or six small round food vacuoles in the cytoplasm. LABELS (exactly these 6): \"cilia\" -> line ends on the hair-like fringe on the upper outline; \"oral groove\" -> line ends on the diagonal groove on the lower edge; \"macronucleus\" -> line ends on the large bean-shaped nucleus in the middle; \"micronucleus\" -> line ends on the small dot-like nucleus beside the macronucleus; \"contractile vacuole\" -> line ends on the star-shaped vacuole near the left (front) end; \"food vacuole\" -> line ends on one small round food vacuole in the cytoplasm. FACTS THE PICTURE MUST OBEY: - There are exactly two contractile vacuoles, one near each end, and each is star-shaped with radiating canals. - There are exactly two nuclei: one large macronucleus and one much smaller micronucleus. - Cilia cover the whole body outline, not just one end. - There are no pseudopodia, no flagellum and no chloroplasts. - Each label appears exactly once. AVOID: The most likely mistake is a wrong count: one or three contractile vacuoles, or two equal-sized nuclei; Paramecium has two star-shaped contractile vacuoles and one large plus one small nucleus. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "cilia",
+   "oral groove",
+   "macronucleus",
+   "micronucleus",
+   "contractile vacuole",
+   "food vacuole"
+  ],
+  "facts": [
+   "There are exactly two contractile vacuoles, one near each end, and each is star-shaped with radiating canals.",
+   "There are exactly two nuclei: one large macronucleus and one much smaller micronucleus.",
+   "Cilia cover the whole body outline, not just one end.",
+   "There are no pseudopodia, no flagellum and no chloroplasts.",
+   "Each label appears exactly once."
+  ]
+ },
+ {
+  "id": "biology__monera-to-plantae__9",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: One moss plant growing on damp brown soil, side view, on a white background. The lower part is a short upright green stem covered with many small thin pointed leaves arranged spirally, with thin brown hair-like threads at its base going into the soil. From the tip of this leafy shoot rises one long thin leafless reddish-brown stalk, carrying at its top one small oval capsule that ends in a small pointed lid. LABELS (exactly these 6): \"gametophyte (n)\" -> line ends on the green leafy shoot; \"rhizoids\" -> line ends on the thin brown hair-like threads at the base going into the soil; \"sporophyte (2n)\" -> line ends on a bracket beside the whole stalk and capsule; \"seta\" -> line ends on the long thin reddish-brown stalk; \"capsule\" -> line ends on the small oval swelling at the top of the stalk; \"operculum\" -> line ends on the small pointed lid at the tip of the capsule. FACTS THE PICTURE MUST OBEY: - The sporophyte grows out of the tip of the leafy gametophyte and stays attached to it; it does not grow from the soil. - The seta and capsule have no leaves. - The base has thin rhizoids, not true roots: no thick main root and no root system. - There is exactly one sporophyte and one capsule on the plant. - Each label appears exactly once. AVOID: The most likely mistake is extra parts: true roots instead of rhizoids, leaves on the seta, or the sporophyte drawn as a separate plant in the soil; it must sit on top of the leafy gametophyte. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "gametophyte (n)",
+   "rhizoids",
+   "sporophyte (2n)",
+   "seta",
+   "capsule",
+   "operculum"
+  ],
+  "facts": [
+   "The sporophyte grows out of the tip of the leafy gametophyte and stays attached to it; it does not grow from the soil.",
+   "The seta and capsule have no leaves.",
+   "The base has thin rhizoids, not true roots: no thick main root and no root system.",
+   "There is exactly one sporophyte and one capsule on the plant.",
+   "Each label appears exactly once."
+  ]
+ },
+ {
+  "id": "biology__monera-to-plantae__13",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Two young plants side by side on a white background, each shown whole with its roots washed free of soil. LEFT, a maize seedling: long narrow strap-shaped leaves with a sheathing base and many fine veins running side by side from base to tip; at the bottom, a tuft of many thin roots of similar size all arising from the base of the stem. RIGHT, a bean seedling: broad oval leaves on short stalks, each leaf with a central midrib and a branching net of smaller veins; at the bottom, one thick main root going straight down with thinner side roots branching from it. LABELS (exactly these 6): \"monocot\" -> line ends on the maize seedling on the left; \"parallel veins\" -> line ends on the side-by-side veins on one maize leaf; \"fibrous roots\" -> line ends on the tuft of thin roots of the maize seedling; \"dicot\" -> line ends on the bean seedling on the right; \"net veins\" -> line ends on the branching vein network on one bean leaf; \"tap root\" -> line ends on the thick main root of the bean seedling. FACTS THE PICTURE MUST OBEY: - The maize roots have no main root: all roots are thin and about equal in size. - The bean has exactly one thick main root, with thinner lateral roots branching off it. - Maize leaf veins run parallel from base to tip and never form a net; bean leaf veins branch into a net from a midrib. - Every monocot label points to the left plant and every dicot label points to the right plant. - Each label appears exactly once. AVOID: The most likely mistake is leader lines ending on the wrong plant (for example 'tap root' on the maize) or the features mixed up, such as a net-veined maize leaf. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "monocot",
+   "parallel veins",
+   "fibrous roots",
+   "dicot",
+   "net veins",
+   "tap root"
+  ],
+  "facts": [
+   "The maize roots have no main root: all roots are thin and about equal in size.",
+   "The bean has exactly one thick main root, with thinner lateral roots branching off it.",
+   "Maize leaf veins run parallel from base to tip and never form a net; bean leaf veins branch into a net from a midrib.",
+   "Every monocot label points to the left plant and every dicot label points to the right plant.",
+   "Each label appears exactly once."
+  ]
+ },
+ {
+  "id": "biology__animalia__1",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: One whole Hydra seen from the side on a white background, standing upright with its flat basal disc stuck to a green water-weed leaf at the bottom. Its soft pale tube-shaped body narrows at the top into a small cone with the mouth at its tip, surrounded by a ring of exactly 6 long thin tentacles. On the upper body are two small cone-shaped swellings; lower down on the body is one larger rounded swelling; on the other side, half-way down, a small bud grows out sideways with its own tiny tentacles. LABELS (exactly these 6): \"tentacles\" -> line ends on one of the long thin tentacles at the top; \"hypostome\" -> line ends on the small cone at the top with the mouth at its tip; \"testis\" -> line ends on one small cone-shaped swelling on the upper body; \"bud\" -> line ends on the small young Hydra growing out of the side; \"ovary\" -> line ends on the larger rounded swelling on the lower body; \"basal disc\" -> line ends on the flat foot stuck to the leaf. FACTS THE PICTURE MUST OBEY: - There are exactly 6 tentacles around the hypostome, all at the top end. - The testes are on the upper part of the body and the ovary is lower down, nearer the basal disc. - The bud is attached to the side of the body column and has its own small tentacles. - Hydra has no eyes, legs, head or segments. - Each label appears exactly once. AVOID: The most likely mistake is wrong placement or counts: testis and ovary swapped (ovary near the top) or tentacles growing from places other than the ring around the mouth. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "tentacles",
+   "hypostome",
+   "testis",
+   "bud",
+   "ovary",
+   "basal disc"
+  ],
+  "facts": [
+   "There are exactly 6 tentacles around the hypostome, all at the top end.",
+   "The testes are on the upper part of the body and the ovary is lower down, nearer the basal disc.",
+   "The bud is attached to the side of the body column and has its own small tentacles.",
+   "Hydra has no eyes, legs, head or segments.",
+   "Each label appears exactly once."
+  ]
+ },
+ {
+  "id": "biology__animalia__7",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Two rows on a white background, each read left to right with plain arrows pointing right. TOP ROW (cockroach): a brown purse-shaped egg case, arrow, a small pale wingless nymph that looks like a tiny adult, arrow, a reddish-brown adult cockroach with long thread-like antennae, two pairs of wings lying flat over the back and two short cerci at the tail. BOTTOM ROW (butterfly): a few tiny round eggs on a green leaf, arrow, a green caterpillar on a leaf, arrow, a chrysalis hanging from a twig, arrow, an adult butterfly with spread scaly wings. LABELS (exactly these 6): \"ootheca\" -> line ends on the brown purse-shaped egg case at the start of the top row; \"nymph\" -> line ends on the small wingless young cockroach; \"incomplete metamorphosis\" -> line ends on a bracket beside the whole top row; \"caterpillar\" -> line ends on the green caterpillar in the bottom row; \"chrysalis\" -> line ends on the chrysalis hanging from the twig; \"complete metamorphosis\" -> line ends on a bracket beside the whole bottom row. FACTS THE PICTURE MUST OBEY: - The cockroach row has exactly 3 stages (egg case, nymph, adult) and no pupa or caterpillar. - The butterfly row has exactly 4 stages: egg, caterpillar (larva), chrysalis (pupa), adult. - The nymph has no wings; only the adult cockroach has wings. - Every adult insect has exactly 6 legs, and all arrows point to the right; no arrow loops back. - Each label appears exactly once. AVOID: The most likely mistake is a wrong count of stages or legs, such as a pupa added to the cockroach row, wings on the nymph, or adults with more or fewer than 6 legs. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "ootheca",
+   "nymph",
+   "incomplete metamorphosis",
+   "caterpillar",
+   "chrysalis",
+   "complete metamorphosis"
+  ],
+  "facts": [
+   "The cockroach row has exactly 3 stages (egg case, nymph, adult) and no pupa or caterpillar.",
+   "The butterfly row has exactly 4 stages: egg, caterpillar (larva), chrysalis (pupa), adult.",
+   "The nymph has no wings; only the adult cockroach has wings.",
+   "Every adult insect has exactly 6 legs, and all arrows point to the right; no arrow loops back.",
+   "Each label appears exactly once."
+  ]
+ },
+ {
+  "id": "biology__animalia__15",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: A staircase of five steps rising from left to right on a white background, one animal standing on each step. Step 1 (lowest, left) is a pool of water with a tilapia fish swimming in it; step 2 a toad with smooth moist skin at the water's edge; step 3 an agama lizard with dry scaly skin on a dry rock; step 4 a chicken with feathers; step 5 (highest, right) a goat with hair. LABELS (exactly these 6): \"fish\" -> line ends on the tilapia on step 1; \"amphibian\" -> line ends on the toad on step 2; \"reptile\" -> line ends on the agama lizard on step 3; \"bird\" -> line ends on the chicken on step 4; \"mammal\" -> line ends on the goat on step 5; \"warm-blooded\" -> line ends on a bracket over the chicken and the goat only. FACTS THE PICTURE MUST OBEY: - The order from lowest left to highest right is exactly fish, amphibian, reptile, bird, mammal; each animal appears once. - The toad, agama lizard and goat each have exactly 4 legs; the chicken has exactly 2 legs and 2 wings; the fish has fins and no legs. - Only the fish is in water; the toad has smooth skin with no scales, and the lizard has dry scales. - The 'warm-blooded' bracket covers only the bird and the mammal, not the fish, toad or lizard. - Each label appears exactly once. AVOID: The most likely mistake is a wrong count or order, such as a chicken with four legs, a lizard with two, or the classes out of sequence on the steps. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "fish",
+   "amphibian",
+   "reptile",
+   "bird",
+   "mammal",
+   "warm-blooded"
+  ],
+  "facts": [
+   "The order from lowest left to highest right is exactly fish, amphibian, reptile, bird, mammal; each animal appears once.",
+   "The toad, agama lizard and goat each have exactly 4 legs; the chicken has exactly 2 legs and 2 wings; the fish has fins and no legs.",
+   "Only the fish is in water; the toad has smooth skin with no scales, and the lizard has dry scales.",
+   "The 'warm-blooded' bracket covers only the bird and the mammal, not the fish, toad or lizard.",
+   "Each label appears exactly once."
+  ]
+ },
+ {
+  "id": "biology__adaptations__2",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Five termites in one row on a white background, drawn side view and not to scale, each with a thick waist (no narrow ant waist) and straight beaded antennae. From left: a queen with a huge pale swollen sausage-shaped abdomen and a tiny head and thorax at one end; a small wingless king; a small pale soft wingless worker with no eyes; a soldier with a large hard dark-brown head and long curved jaws; a winged reproductive with two pairs of long, equal-sized wings longer than its body. LABELS (exactly these 5): \"queen\" -> line ends on the swollen abdomen of the first termite; \"king\" -> line ends on the second, small wingless termite; \"worker\" -> line ends on the third, small pale termite; \"soldier\" -> line ends on the large dark head of the fourth termite; \"winged reproductive\" -> line ends on the wings of the fifth termite. FACTS THE PICTURE MUST OBEY: - Every termite has exactly 6 legs, all attached to the thorax; the queen's 6 small legs are near her tiny head end. - Only the fifth termite has wings; the queen, king, worker and soldier are all wingless. - The winged reproductive's four wings are about equal in size and lie longer than its body. - The soldier's jaws are much larger than any other termite's, and the queen is by far the largest termite. - Each label appears exactly once. AVOID: The most likely mistake is a wrong count of legs or wings, such as wings on the worker, soldier or queen, or termites drawn as narrow-waisted ants. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "queen",
+   "king",
+   "worker",
+   "soldier",
+   "winged reproductive"
+  ],
+  "facts": [
+   "Every termite has exactly 6 legs, all attached to the thorax; the queen's 6 small legs are near her tiny head end.",
+   "Only the fifth termite has wings; the queen, king, worker and soldier are all wingless.",
+   "The winged reproductive's four wings are about equal in size and lie longer than its body.",
+   "The soldier's jaws are much larger than any other termite's, and the queen is by far the largest termite.",
+   "Each label appears exactly once."
+  ]
+ },
+ {
+  "id": "biology__adaptations__5",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Three columns on a white background, one bird per column: hawk (left), weaver bird (middle), duck (right). TOP ROW: the side view of each bird's head. Hawk: a short strong beak whose upper part curves down over the lower part into a sharp hook. Weaver bird: a short thick cone-shaped beak. Duck: a broad flat beak with comb-like edges. BOTTOM ROW: the matching foot directly below each head. Hawk: four toes, three forward and one back, each ending in a long curved sharp claw. Weaver bird: a slender foot gripping a twig, three toes forward and one back. Duck: three front toes joined by a web of skin, with a small free hind toe. LABELS (exactly these 6): \"hooked beak\" -> line ends on the curved hook of the hawk's beak; \"conical beak\" -> line ends on the weaver bird's beak; \"flat straining beak\" -> line ends on the comb-like edge of the duck's beak; \"talons\" -> line ends on the long curved claws of the hawk's foot; \"perching foot\" -> line ends on the weaver bird's foot gripping the twig; \"webbed foot\" -> line ends on the skin web between the duck's toes. FACTS THE PICTURE MUST OBEY: - Each foot is directly below the head of the same bird: hawk left, weaver bird middle, duck right. - The hawk and weaver bird feet each have exactly 4 toes, 3 pointing forward and 1 pointing back; neither has a web. - Only the duck's foot is webbed, with the web joining its 3 front toes. - Only the hawk has a hooked beak; the weaver bird's beak is short and cone-shaped, not hooked. - Each label appears exactly once. AVOID: The most likely mistake is a wrong toe count or a feature on the wrong bird, such as a web on the hawk's foot or a foot placed under the wrong head. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "hooked beak",
+   "conical beak",
+   "flat straining beak",
+   "talons",
+   "perching foot",
+   "webbed foot"
+  ],
+  "facts": [
+   "Each foot is directly below the head of the same bird: hawk left, weaver bird middle, duck right.",
+   "The hawk and weaver bird feet each have exactly 4 toes, 3 pointing forward and 1 pointing back; neither has a web.",
+   "Only the duck's foot is webbed, with the web joining its 3 front toes.",
+   "Only the hawk has a hooked beak; the weaver bird's beak is short and cone-shaped, not hooked.",
+   "Each label appears exactly once."
+  ]
+ },
+ {
+  "id": "biology__adaptations__9",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Two side-by-side vertical sections of mammalian skin on a white background, the same size, surface at the top. LEFT (hot skin): one hair lying almost flat on the surface, its small slanting muscle long and relaxed; a coiled sweat gland deep in the skin with a duct rising to the surface and many sweat droplets on the surface; a wide red blood vessel running just under the surface; three wavy red arrows rising away from the surface. RIGHT (cold skin): one hair standing upright, its small slanting muscle short and thick (contracted), a layer of air held between the hair and the surface; a narrow red blood vessel under the surface; a sweat gland with no droplets on the surface. Both sections have a yellow fat layer at the bottom. LABELS (exactly these 6): \"vasodilation\" -> line ends on the wide blood vessel under the surface in the left section; \"sweat gland\" -> line ends on the coiled sweat gland in the left section; \"vasoconstriction\" -> line ends on the narrow blood vessel under the surface in the right section; \"erector muscle\" -> line ends on the short contracted muscle attached to the upright hair in the right section; \"trapped air\" -> line ends on the layer of air around the upright hair in the right section; \"subcutaneous fat\" -> line ends on the yellow fat layer at the bottom of the right section. FACTS THE PICTURE MUST OBEY: - The blood vessel under the surface is clearly wider in the left (hot) section than in the right (cold) section. - The hair lies flat in the left section and stands upright in the right section; the erector muscle runs from the side of the hair follicle up to the underside of the epidermis. - Sweat droplets appear only on the left section's surface. - The wavy heat arrows appear only in the left section and point upward, away from the skin. - Each label appears exactly once. AVOID: The most likely mistake is hot and cold features on the wrong side, such as the wide vessel or the raised hair in the cold section, or a label's leader line ending on the wrong section. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "vasodilation",
+   "sweat gland",
+   "vasoconstriction",
+   "erector muscle",
+   "trapped air",
+   "subcutaneous fat"
+  ],
+  "facts": [
+   "The blood vessel under the surface is clearly wider in the left (hot) section than in the right (cold) section.",
+   "The hair lies flat in the left section and stands upright in the right section; the erector muscle runs from the side of the hair follicle up to the underside of the epidermis.",
+   "Sweat droplets appear only on the left section's surface.",
+   "The wavy heat arrows appear only in the left section and point upward, away from the skin.",
+   "Each label appears exactly once."
+  ]
+ },
+ {
+  "id": "biology__internal-structure__1",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Two round transverse sections of young roots side by side on a white background, the same size. LEFT (dicot root): an outer single layer of small cells with several long hairs growing out of single cells; a wide band of round loosely packed cells; a thin one-cell ring; just inside it another thin ring; in the centre a solid star of thick-walled xylem with exactly 4 arms, with exactly 4 small oval phloem patches, one in each gap between two arms; no pith. RIGHT (monocot root): the same outer layers, but in the centre a ring of about 12 small xylem groups alternating with about 12 phloem groups, around a large central area of round cells. LABELS (exactly these 6): \"root hair\" -> line ends on one long hair growing from the outer layer of the left section; \"cortex\" -> line ends on the wide band of round cells in the left section; \"endodermis\" -> line ends on the thin one-cell ring at the inner edge of the cortex in the left section; \"xylem\" -> line ends on one arm of the 4-armed star in the left section; \"phloem\" -> line ends on one oval patch between two xylem arms in the left section; \"pith\" -> line ends on the large central area of round cells in the right section. FACTS THE PICTURE MUST OBEY: - In the dicot root the phloem patches lie between the xylem arms, on different radii, never outside the tips of the arms (radial arrangement). - The dicot root has exactly 4 xylem arms and exactly 4 phloem patches, and no pith. - The monocot root has many xylem and phloem groups alternating in one ring around a large pith. - Root hairs are outgrowths of single outer cells; there are no leaves, stomata or vascular bundles in the cortex. - Each label appears exactly once. AVOID: The most likely mistake is drawing stem-like bundles, with phloem sitting outside the xylem on the same radius, instead of phloem alternating between the xylem arms. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "root hair",
+   "cortex",
+   "endodermis",
+   "xylem",
+   "phloem",
+   "pith"
+  ],
+  "facts": [
+   "In the dicot root the phloem patches lie between the xylem arms, on different radii, never outside the tips of the arms (radial arrangement).",
+   "The dicot root has exactly 4 xylem arms and exactly 4 phloem patches, and no pith.",
+   "The monocot root has many xylem and phloem groups alternating in one ring around a large pith.",
+   "Root hairs are outgrowths of single outer cells; there are no leaves, stomata or vascular bundles in the cortex.",
+   "Each label appears exactly once."
+  ]
+ },
+ {
+  "id": "biology__internal-structure__5",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: A dissected rat lying on its back on a dissecting board, seen from above (ventral view), head at the top, skin and muscle pinned back at the sides. Upper part: the cut rib cage with two pink spongy lungs, one on each side, and a small dark-red heart between them. Across the body below them: a thin curved sheet. Lower part: a large dark-brown lobed liver directly below the curved sheet; the stomach, a curved sac, partly under the liver on the viewer's right; below them coiled small intestine and one large curved blind-ended sac (caecum). LABELS (exactly these 6): \"lung\" -> line ends on the pink lung on the viewer's left; \"heart\" -> line ends on the dark-red heart between the lungs; \"diaphragm\" -> line ends on the thin curved sheet across the body below the heart and lungs; \"liver\" -> line ends on the dark-brown lobed organ just below the diaphragm; \"stomach\" -> line ends on the curved sac partly under the liver on the viewer's right; \"caecum\" -> line ends on the large curved blind-ended sac among the intestines. FACTS THE PICTURE MUST OBEY: - Only the heart, lungs and trachea lie above the diaphragm; the liver, stomach and intestines all lie below it. - There are exactly two lungs and one heart, with the heart between the lungs. - The liver lies immediately below the diaphragm. - In this belly-up view the animal's left is on the viewer's right, so the stomach is on the viewer's right. - Each label appears exactly once. AVOID: The most likely mistake is organs on the wrong side of the diaphragm (for example the liver or stomach drawn in the chest) or the stomach mirrored to the viewer's left. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "lung",
+   "heart",
+   "diaphragm",
+   "liver",
+   "stomach",
+   "caecum"
+  ],
+  "facts": [
+   "Only the heart, lungs and trachea lie above the diaphragm; the liver, stomach and intestines all lie below it.",
+   "There are exactly two lungs and one heart, with the heart between the lungs.",
+   "The liver lies immediately below the diaphragm.",
+   "In this belly-up view the animal's left is on the viewer's right, so the stomach is on the viewer's right.",
+   "Each label appears exactly once."
+  ]
+ },
+ {
+  "id": "biology__internal-structure__8",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: A simple side view of the human male lower body, facing left (front of the body on the left), drawn as a clean textbook diagram on a white background. A rounded urinary bladder sits at the front of the pelvis; one ureter comes down from above and enters the back of the bladder. One testis hangs below the body in a skin bag (scrotum), with a coiled tube along its back. From that coiled tube, one sperm duct rises up into the pelvis, loops over the top of the ureter from front to back, then runs down behind the bladder, past a sac-like gland lying behind the bladder, to join the urethra. A rounded gland wraps around the urethra just below the bladder; the urethra then runs through the penis to its tip. LABELS (exactly these 6): \"urinary bladder\" -> line ends on the rounded sac at the front of the pelvis; \"testis\" -> line ends on the oval organ inside the scrotum; \"vas deferens\" -> line ends on the sperm duct where it loops over the ureter; \"seminal vesicle\" -> line ends on the sac-like gland behind the bladder; \"prostate gland\" -> line ends on the rounded gland around the urethra just below the bladder; \"urethra\" -> line ends on the tube running through the penis. FACTS THE PICTURE MUST OBEY: - The vas deferens passes over the top of the ureter, not under it, and does not open into the bladder. - The prostate gland surrounds the urethra directly below the bladder; the seminal vesicle lies behind the bladder. - The testis is outside the abdominal cavity, in the scrotum. - There is one urethra, carrying both urine and semen, from the bladder through the penis. - Each label appears exactly once. AVOID: The most likely mistake is a leader line on the wrong part or wrong routing, such as the vas deferens passing under the ureter or entering the bladder, or the prostate drawn above the bladder. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "urinary bladder",
+   "testis",
+   "vas deferens",
+   "seminal vesicle",
+   "prostate gland",
+   "urethra"
+  ],
+  "facts": [
+   "The vas deferens passes over the top of the ureter, not under it, and does not open into the bladder.",
+   "The prostate gland surrounds the urethra directly below the bladder; the seminal vesicle lies behind the bladder.",
+   "The testis is outside the abdominal cavity, in the scrotum.",
+   "There is one urethra, carrying both urine and semen, from the bladder through the penis.",
+   "Each label appears exactly once."
+  ]
+ },
+ {
+  "id": "biology__plant-nutrition__3",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Two side-by-side panels on a white background. LEFT: a pork tapeworm (Taenia solium) drawn vertically, head at the top; the head is enlarged in a circle showing a ring of small curved hooks at the very top and exactly four round suckers below them, then a thin neck, then a long ribbon of flat segments that get larger further from the head. RIGHT: a branch of an orange tree cut open lengthwise, with a bushy green-leaved Loranthus plant growing on top of it; a pale root-like sucker from the Loranthus base pushes through the bark into the pale inner wood (xylem) of the branch; one arrow points from the branch's xylem into the sucker. LABELS (exactly these 6): \"hooks\" -> line ends on the ring of small curved hooks at the top of the enlarged head; \"suckers\" -> line ends on one of the four round suckers on the enlarged head; \"proglottids\" -> line ends on the flat segments of the tapeworm's body; \"haustorium\" -> line ends on the root-like sucker pushing into the branch; \"host xylem\" -> line ends on the pale inner wood of the orange branch where the haustorium ends; \"water and mineral salts\" -> line ends on the arrow from the host xylem into the haustorium. FACTS THE PICTURE MUST OBEY: - The tapeworm head has exactly four suckers and one ring of hooks; no mouth, eyes or gut are drawn anywhere on the tapeworm. - The single arrow points from the host's xylem into the Loranthus, never from the Loranthus into the host. - The haustorium reaches the xylem (inner wood), not only the bark. - The Loranthus leaves are green, because it photosynthesises its own food. - Each label appears exactly once. AVOID: The most likely mistake is a reversed arrow (Loranthus feeding the host) or a wrong sucker count on the tapeworm head; it has four suckers and takes water and salts from the host. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "hooks",
+   "suckers",
+   "proglottids",
+   "haustorium",
+   "host xylem",
+   "water and mineral salts"
+  ],
+  "facts": [
+   "The tapeworm head has exactly four suckers and one ring of hooks; no mouth, eyes or gut are drawn anywhere on the tapeworm.",
+   "The single arrow points from the host's xylem into the Loranthus, never from the Loranthus into the host.",
+   "The haustorium reaches the xylem (inner wood), not only the bark.",
+   "The Loranthus leaves are green, because it photosynthesises its own food.",
+   "Each label appears exactly once."
+  ]
+ },
+ {
+  "id": "biology__animal-nutrition__0",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Five small pictures in one left-to-right row on a white background, joined by four plain arrows that all point right. 1: a spoonful of rice entering an open mouth. 2: a long chain of beads being cut into single separate beads. 3: a finger-like villus with single beads passing through its thin wall into a red blood vessel inside it. 4: a muscle cell taking in a bead and giving off a small yellow burst of energy. 5: the end of the gut with brown undigested fibre leaving it. LABELS (exactly these 5): \"Ingestion\" -> line ends on the spoonful of rice entering the mouth; \"Digestion\" -> line ends on the bead chain being cut into single beads; \"Absorption\" -> line ends on the beads passing through the villus wall into the blood vessel; \"Assimilation\" -> line ends on the muscle cell taking in a bead; \"Egestion\" -> line ends on the undigested fibre leaving the end of the gut. FACTS THE PICTURE MUST OBEY: - There are exactly 5 pictures and exactly 4 arrows, all pointing right, in the order ingestion, digestion, absorption, assimilation, egestion. - Only single small beads, never the long chain, pass through the villus wall. - The last picture shows only undigested fibre (faeces) leaving the gut, not urine, sweat or breath, because egestion is not excretion. - Each label appears exactly once and no other words are written. AVOID: The most likely mistake is arrows reversed or an extra stage added, or egestion shown as urine; there are five stages in one direction and egestion removes undigested food only. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "Ingestion",
+   "Digestion",
+   "Absorption",
+   "Assimilation",
+   "Egestion"
+  ],
+  "facts": [
+   "There are exactly 5 pictures and exactly 4 arrows, all pointing right, in the order ingestion, digestion, absorption, assimilation, egestion.",
+   "Only single small beads, never the long chain, pass through the villus wall.",
+   "The last picture shows only undigested fibre (faeces) leaving the gut, not urine, sweat or breath, because egestion is not excretion.",
+   "Each label appears exactly once and no other words are written."
+  ]
+ },
+ {
+  "id": "biology__living-organisms__2",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: One side view of a school compound light microscope standing upright on a white background, facing right, with the curved arm on the left and the stage and lenses on the right. From top to bottom on the right: a single eyepiece at the top of a straight body tube, a revolving nosepiece under the tube holding three objective lenses pointing straight down, a flat stage with two clips holding a glass slide, and a round tilting mirror under the hole in the stage, all resting on a horseshoe-shaped base. Two knobs sit on the side of the arm: a large coarse adjustment knob above a smaller fine adjustment knob. LABELS (exactly these 6): \"eyepiece lens\" -> line ends on the single eyepiece at the very top of the body tube; \"objective lens\" -> line ends on the objective lens pointing down at the slide, directly above the stage hole; \"stage\" -> line ends on the flat platform holding the glass slide; \"coarse adjustment knob\" -> line ends on the larger, upper knob on the side of the arm; \"fine adjustment knob\" -> line ends on the smaller, lower knob on the side of the arm; \"mirror\" -> line ends on the round mirror below the stage. FACTS THE PICTURE MUST OBEY: - There is exactly one eyepiece (monocular) and exactly three objective lenses on the nosepiece. - The eyepiece, body tube, the lowered objective, the stage hole and the mirror all lie on one straight vertical line. - The coarse adjustment knob is clearly bigger than the fine adjustment knob, and each leader line ends on its own knob. - The mirror is below the stage, never above it; no lamp, camera, inset box or second microscope is drawn. - Each label appears exactly once, and no magnification numbers are written anywhere. AVOID: The most likely mistake is leader lines ending on the wrong part, especially 'coarse' and 'fine' adjustment swapped or both pointing at one knob; the coarse knob is the larger one and each label has its own knob. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "eyepiece lens",
+   "objective lens",
+   "stage",
+   "coarse adjustment knob",
+   "fine adjustment knob",
+   "mirror"
+  ],
+  "facts": [
+   "There is exactly one eyepiece (monocular) and exactly three objective lenses on the nosepiece.",
+   "The eyepiece, body tube, the lowered objective, the stage hole and the mirror all lie on one straight vertical line.",
+   "The coarse adjustment knob is clearly bigger than the fine adjustment knob, and each leader line ends on its own knob.",
+   "The mirror is below the stage, never above it; no lamp, camera, inset box or second microscope is drawn.",
+   "Each label appears exactly once, and no magnification numbers are written anywhere."
+  ]
+ },
+ {
+  "id": "biology__living-organisms__6",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: A staircase of five equal steps rising from bottom-left to top-right on a white background, with one simple drawing standing on each step. Step 1 (lowest, left): one tall column-shaped epithelial cell with one nucleus. Step 2: a short row of the same column-shaped cells side by side forming a sheet. Step 3: a J-shaped human stomach. Step 4: an outline of the human digestive system from mouth to anus. Step 5 (highest, right): a whole standing human figure. A long thin arrow runs alongside the staircase from step 1 up to step 5. LABELS (exactly these 6): \"Cell\" -> line ends on the single column-shaped cell on step 1; \"Tissue\" -> line ends on the sheet of column-shaped cells on step 2; \"Organ\" -> line ends on the stomach on step 3; \"System\" -> line ends on the digestive system outline on step 4; \"Organism\" -> line ends on the whole human figure on step 5; \"increasing complexity\" -> line ends on the long arrow running up beside the staircase. FACTS THE PICTURE MUST OBEY: - There are exactly five steps, in this order from lowest to highest: Cell, Tissue, Organ, System, Organism. - The arrow points upward toward step 5 (Organism), never down toward the cell. - The tissue on step 2 is made of the same column-shaped cells shown alone on step 1. - The stomach on step 3 is the same J shape that appears inside the digestive system on step 4. - Each level name appears exactly once; no house drawing, side box or extra step is added. AVOID: The most likely mistake is a wrong count or order of steps (for example 'Organ' placed before 'Tissue', a sixth step, or a level name written twice); there are exactly five steps, Cell lowest and Organism highest. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "Cell",
+   "Tissue",
+   "Organ",
+   "System",
+   "Organism",
+   "increasing complexity"
+  ],
+  "facts": [
+   "There are exactly five steps, in this order from lowest to highest: Cell, Tissue, Organ, System, Organism.",
+   "The arrow points upward toward step 5 (Organism), never down toward the cell.",
+   "The tissue on step 2 is made of the same column-shaped cells shown alone on step 1.",
+   "The stomach on step 3 is the same J shape that appears inside the digestive system on step 4.",
+   "Each level name appears exactly once; no house drawing, side box or extra step is added."
+  ]
+ },
+ {
+  "id": "biology__living-organisms__9",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: One large longitudinal section of an onion bulb, cut straight down through its centre from neck to roots, on a white background. At the base is a short, flat, cream-coloured disc (the stem); a bunch of thin white roots hangs down from the underside of the disc. Thick white fleshy scale leaves rise from the edge of the disc as nested curved layers that meet at the narrow neck on top; two thin brown papery scale leaves wrap the outside. In the centre, on top of the disc, is a small pointed terminal bud, and one tiny axillary bud sits in the angle where an inner fleshy scale leaf joins the disc. LABELS (exactly these 6): \"dry scale leaf\" -> line ends on the thin brown papery outer layer; \"fleshy scale leaf\" -> line ends on one thick white curved layer inside the dry scales; \"terminal bud\" -> line ends on the small pointed bud in the centre on top of the disc; \"axillary bud\" -> line ends on the tiny bud in the angle between a fleshy scale leaf and the disc; \"disc (stem)\" -> line ends on the short flat plate at the base of the bulb; \"adventitious roots\" -> line ends on the thin roots hanging from the underside of the disc. FACTS THE PICTURE MUST OBEY: - This is a lengthwise (vertical) cut, so the scale leaves appear as nested upright curves arising from the disc, not as concentric rings. - All roots grow only from the underside of the disc; none grow from the sides of the scale leaves. - The dry papery scale leaves are outermost and the fleshy scale leaves are inside them. - There is exactly one terminal bud, in the centre, and it sits on the disc. - Each label appears exactly once; no human bodies, Chlamydomonas or extra panels are drawn. AVOID: The most likely mistake is drawing a crosswise slice of onion (concentric rings) with no disc or buds, or leader lines landing on the wrong layer; the cut is lengthwise through the centre so the flat disc, central terminal bud and roots under the disc all show. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "dry scale leaf",
+   "fleshy scale leaf",
+   "terminal bud",
+   "axillary bud",
+   "disc (stem)",
+   "adventitious roots"
+  ],
+  "facts": [
+   "This is a lengthwise (vertical) cut, so the scale leaves appear as nested upright curves arising from the disc, not as concentric rings.",
+   "All roots grow only from the underside of the disc; none grow from the sides of the scale leaves.",
+   "The dry papery scale leaves are outermost and the fleshy scale leaves are inside them.",
+   "There is exactly one terminal bud, in the centre, and it sits on the disc.",
+   "Each label appears exactly once; no human bodies, Chlamydomonas or extra panels are drawn."
+  ]
+ },
+ {
+  "id": "biology__monera-to-plantae__3",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: One large Amoeba seen from above on a pale blue background, an irregular blob with three blunt rounded pseudopodia, the longest one pointing to the right. Just inside the thin outer membrane is a narrow clear band, and the rest of the inside is grey and granular. Inside the granular part are one oval nucleus near the centre, one clear empty bubble near the left edge, and two small round vacuoles each holding a dark food particle. LABELS (exactly these 6): \"plasma membrane\" -> line ends on the thin outer boundary line of the cell; \"ectoplasm\" -> line ends on the narrow clear band just inside the membrane; \"endoplasm\" -> line ends on the grey granular inner region; \"nucleus\" -> line ends on the single oval nucleus near the centre; \"contractile vacuole\" -> line ends on the clear empty bubble near the left edge; \"food vacuole\" -> line ends on one of the small vacuoles holding a dark food particle. FACTS THE PICTURE MUST OBEY: - There is exactly one nucleus and exactly one contractile vacuole. - The contractile vacuole is clear and empty; only the food vacuoles contain food particles. - Amoeba has no cell wall, no cilia, no flagellum, no chloroplasts and no fixed mouth. - The ectoplasm is a thin clear layer that follows the outline, including into each pseudopodium. - Each label appears exactly once; no binary fission or cyst drawings are added. AVOID: The most likely mistake is a wrong count (two nuclei or several contractile vacuoles) or the 'contractile vacuole' leader landing on a food vacuole; Amoeba has one nucleus and one clear, empty contractile vacuole. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "plasma membrane",
+   "ectoplasm",
+   "endoplasm",
+   "nucleus",
+   "contractile vacuole",
+   "food vacuole"
+  ],
+  "facts": [
+   "There is exactly one nucleus and exactly one contractile vacuole.",
+   "The contractile vacuole is clear and empty; only the food vacuoles contain food particles.",
+   "Amoeba has no cell wall, no cilia, no flagellum, no chloroplasts and no fixed mouth.",
+   "The ectoplasm is a thin clear layer that follows the outline, including into each pseudopodium.",
+   "Each label appears exactly once; no binary fission or cyst drawings are added."
+  ]
+ },
+ {
+  "id": "biology__monera-to-plantae__7",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: One vertical section of a mushroom (Agaricus) cut down the middle, standing on a strip of brown soil, white background. At the top is a dome-shaped cap; on its underside, thin vertical plates hang downward and radiate out from the stalk to the cap edge. A single straight stalk runs down from the centre of the cap to the soil, with a thin skirt-like ring around the upper part of the stalk, just below the gills. In the soil below the stalk base, fine white branching threads spread out sideways. LABELS (exactly these 5): \"pileus (cap)\" -> line ends on the dome-shaped cap on top; \"gills (lamellae)\" -> line ends on the thin plates hanging under the cap; \"annulus (ring)\" -> line ends on the skirt-like ring around the upper stalk; \"stipe (stalk)\" -> line ends on the straight stalk below the ring; \"mycelium\" -> line ends on the white branching threads in the soil. FACTS THE PICTURE MUST OBEY: - The gills are only on the underside of the cap, never on top. - The annulus is on the upper part of the stalk just below the cap; there is no cup (volva) at the base of the stalk. - The mycelium is below ground, in the soil, not above it. - There is exactly one cap and one stalk; no insets of basidia or growth stages are added. - Each label appears exactly once. AVOID: The most likely mistake is putting the ring at the bottom of the stalk like a cup (that is a volva, found in Amanita) or the annulus leader ending on the gills; in Agaricus the annulus sits high on the stalk just under the cap. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "pileus (cap)",
+   "gills (lamellae)",
+   "annulus (ring)",
+   "stipe (stalk)",
+   "mycelium"
+  ],
+  "facts": [
+   "The gills are only on the underside of the cap, never on top.",
+   "The annulus is on the upper part of the stalk just below the cap; there is no cup (volva) at the base of the stalk.",
+   "The mycelium is below ground, in the soil, not above it.",
+   "There is exactly one cap and one stalk; no insets of basidia or growth stages are added.",
+   "Each label appears exactly once."
+  ]
+ },
+ {
+  "id": "biology__monera-to-plantae__11",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Two side-by-side panels on a white background. LEFT (larger): a fern (Dryopteris) plant: a short, thick, brown underground stem lying slanted just under a soil line, with thin roots growing down from it; from its upper end rise four tall green feather-like fronds in a tuft, each divided into many paired leaflets along a central stalk, plus one young frond still tightly coiled at its tip like a watch spring and covered with brown scales. RIGHT: one leaflet enlarged and turned over to show its underside, with two neat rows of small brown kidney-shaped dots, one row on each side of the central vein. LABELS (exactly these 6): \"frond\" -> line ends on one tall feather-like leaf on the left; \"young coiled frond\" -> line ends on the tightly coiled young frond on the left; \"rhizome\" -> line ends on the short, thick brown underground stem; \"adventitious roots\" -> line ends on the thin roots growing down from the rhizome; \"pinna\" -> line ends on the enlarged leaflet in the right panel; \"sorus\" -> line ends on one brown kidney-shaped dot on the underside of the leaflet. FACTS THE PICTURE MUST OBEY: - The sori are on the underside of the leaflet only; the upper surface of the fronds is plain green. - The rhizome is below the soil line, and the roots grow from the rhizome, not from the fronds. - The young frond is coiled from its tip inward (circinate), not drooping or folded. - There are no flowers, seeds, fruits or cones anywhere on the fern. - Each label appears exactly once; no prothallus or life-cycle circle is drawn. AVOID: The most likely mistake is drawing sori on the upper surface or as seeds or flowers; sori are brown kidney-shaped spore clusters on the underside of the pinna, and ferns never have flowers or seeds. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "frond",
+   "young coiled frond",
+   "rhizome",
+   "adventitious roots",
+   "pinna",
+   "sorus"
+  ],
+  "facts": [
+   "The sori are on the underside of the leaflet only; the upper surface of the fronds is plain green.",
+   "The rhizome is below the soil line, and the roots grow from the rhizome, not from the fronds.",
+   "The young frond is coiled from its tip inward (circinate), not drooping or folded.",
+   "There are no flowers, seeds, fruits or cones anywhere on the fern.",
+   "Each label appears exactly once; no prothallus or life-cycle circle is drawn."
+  ]
+ },
+ {
+  "id": "biology__monera-to-plantae__14",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: One simple timeline chart on a white background: two wide columns side by side, headed on top by a 'Year 1' box (left) and a 'Year 2' box (right), and three horizontal rows. Top row: maize in the Year 1 column only, drawn as three small stages left to right (seedling, tall plant with tassel and cob, dry brown dead plant); the Year 2 column of this row is empty. Middle row: carrot; in Year 1 a leafy carrot with a big swollen orange root and no flowers; in Year 2 the same carrot with a tall stalk of white flower heads, followed by a small wilted brown dead carrot. Bottom row: a mango tree in both columns, bigger in Year 2, with flowers and fruits in each year, and a small arrow after Year 2 pointing right to show it keeps living. LABELS (exactly these 6): \"Annual (maize)\" -> line ends on the start of the top row, to the left of the maize seedling; \"Biennial (carrot)\" -> line ends on the start of the middle row, to the left of the Year 1 carrot; \"Perennial (mango)\" -> line ends on the start of the bottom row, to the left of the Year 1 mango tree; \"food storage root\" -> line ends on the swollen orange root of the Year 1 carrot; \"Year 1\" -> line ends on the header box above the left column; \"Year 2\" -> line ends on the header box above the right column. FACTS THE PICTURE MUST OBEY: - The maize germinates, flowers, makes cobs and dies entirely inside the Year 1 column; nothing of the maize appears in Year 2. - The carrot has no flowers in Year 1; it flowers and sets seed only in Year 2 and then dies. - The mango tree is alive in both years, flowers and fruits each year, and is still alive at the end. - Each label, including 'Year 1' and 'Year 2', appears exactly once (the year headers are not repeated on each row). AVOID: The most likely mistake is the carrot flowering in Year 1 (making it look like an annual) or the year headers repeated on every row; a biennial carrot only stores food in Year 1 and flowers, seeds and dies in Year 2. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "Annual (maize)",
+   "Biennial (carrot)",
+   "Perennial (mango)",
+   "food storage root",
+   "Year 1",
+   "Year 2"
+  ],
+  "facts": [
+   "The maize germinates, flowers, makes cobs and dies entirely inside the Year 1 column; nothing of the maize appears in Year 2.",
+   "The carrot has no flowers in Year 1; it flowers and sets seed only in Year 2 and then dies.",
+   "The mango tree is alive in both years, flowers and fruits each year, and is still alive at the end.",
+   "Each label, including 'Year 1' and 'Year 2', appears exactly once (the year headers are not repeated on each row)."
+  ]
+ },
+ {
+  "id": "biology__animalia__2",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Two side-by-side panels on a white background. LEFT (small): the head (scolex) of the pork tapeworm enlarged, a rounded knob with four round cup-shaped suckers arranged evenly around it and, on the very tip, a small dome (rostellum) crowned by a ring of small curved hooks. RIGHT (large): the whole adult tapeworm as one long flat cream ribbon in gentle S-curves, starting top-left with the tiny scolex, then a short thin unsegmented neck, then a chain of segments that grow larger toward the far end: small short-and-wide segments near the neck, square segments in the middle each showing branched reproductive organs, and long rectangular segments at the end packed with tiny eggs. LABELS (exactly these 6): \"scolex\" -> line ends on the enlarged head knob in the left panel; \"sucker\" -> line ends on one round cup-shaped sucker on the enlarged scolex; \"hooks\" -> line ends on the ring of curved hooks on the tip of the enlarged scolex; \"neck\" -> line ends on the short thin unsegmented part just behind the scolex in the right panel; \"mature proglottid\" -> line ends on one square middle segment with reproductive organs; \"gravid proglottid\" -> line ends on one long rectangular segment full of eggs at the far end. FACTS THE PICTURE MUST OBEY: - The scolex has exactly four suckers and one ring of hooks on its tip. - Segments get larger with distance from the neck: the egg-filled gravid proglottids are at the far end, never next to the head. - The neck has no segments. - The tapeworm has no mouth, no gut and no legs. - Each label appears exactly once; no pig, human or life-cycle arrows are drawn. AVOID: The most likely mistake is a wrong sucker count (two or six instead of four) or the segment order reversed with egg-filled gravid segments next to the head; the scolex has four suckers plus hooks, and gravid segments are at the far end. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "scolex",
+   "sucker",
+   "hooks",
+   "neck",
+   "mature proglottid",
+   "gravid proglottid"
+  ],
+  "facts": [
+   "The scolex has exactly four suckers and one ring of hooks on its tip.",
+   "Segments get larger with distance from the neck: the egg-filled gravid proglottids are at the far end, never next to the head.",
+   "The neck has no segments.",
+   "The tapeworm has no mouth, no gut and no legs.",
+   "Each label appears exactly once; no pig, human or life-cycle arrows are drawn."
+  ]
+ },
+ {
+  "id": "biology__animalia__9",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: One side view of a giant African land snail crawling to the right along a green leaf, on a white background, seen from its right side. A large brown coiled shell with darker stripes sits on top of the back. The soft grey body stretches forward out of the shell opening as a long flat muscular foot; the head at the right end carries four tentacles: two long upper tentacles with a dark eye dot at each tip and two short lower tentacles below them. A small round breathing hole shows on the side of the body just under the edge of the shell, and a shiny wet slime trail lies on the leaf behind the snail, to the left. LABELS (exactly these 6): \"coiled shell\" -> line ends on the brown spiral shell on the back; \"long tentacle with eye\" -> line ends on one of the two long upper tentacles, at its eye-tipped end; \"short tentacle\" -> line ends on one of the two short lower tentacles; \"muscular foot\" -> line ends on the long flat underside of the body gliding on the leaf; \"pneumostome\" -> line ends on the small round breathing hole just under the shell edge; \"slime trail\" -> line ends on the shiny wet track on the leaf behind the snail. FACTS THE PICTURE MUST OBEY: - The snail has exactly four tentacles: two long and two short. - Eyes are only at the tips of the two long tentacles; the short tentacles have no eyes. - The slime trail is behind the snail (left), opposite to the direction it is crawling (right). - The pneumostome is on the body just under the shell rim, not on the head or the shell itself. - Each label appears exactly once; no water snail or withdrawn-snail inset is drawn. AVOID: The most likely mistake is wrong tentacle details (eyes on the short tentacles, or only two or six tentacles) or the slime trail drawn in front of the snail; a land snail has four tentacles with eyes only on the two long ones, and the trail lies behind it. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "coiled shell",
+   "long tentacle with eye",
+   "short tentacle",
+   "muscular foot",
+   "pneumostome",
+   "slime trail"
+  ],
+  "facts": [
+   "The snail has exactly four tentacles: two long and two short.",
+   "Eyes are only at the tips of the two long tentacles; the short tentacles have no eyes.",
+   "The slime trail is behind the snail (left), opposite to the direction it is crawling (right).",
+   "The pneumostome is on the body just under the shell rim, not on the head or the shell itself.",
+   "Each label appears exactly once; no water snail or withdrawn-snail inset is drawn."
+  ]
+ },
+ {
+  "id": "biology__adaptations__0",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: One wide picture on a plain white background with three simple drawings spaced evenly in a single row, no boxes or panel borders. LEFT: a duck's foot seen from above, three long front toes joined by an orange web of skin and a small free hind toe. CENTRE: a human forearm with clear drops of sweat on the skin. RIGHT: an Agama lizard lying flat on top of a wall in bright sunshine, with the sun in the upper right corner shining on it. LABELS (exactly these 3): \"structural: webbed foot\" -> line ends on the web of skin between the duck's front toes; \"functional: sweating\" -> line ends on the drops of sweat on the forearm; \"behavioural: basking\" -> line ends on the Agama lizard lying in the sunshine on the wall. FACTS THE PICTURE MUST OBEY: - The web of skin joins only the three front toes; the small hind toe is free. - The lizard is in direct sunlight, not in shade. - There are exactly three drawings, one for each type of adaptation, in this left-to-right order: structural, functional, behavioural. - Each label appears exactly once and there are no panel headings or a title, so no type word is written twice. AVOID: The most likely mistake is a crowded multi-panel layout with headings plus labels, so the type names appear twice or extra examples creep in; there are exactly three drawings with one label each and no headings. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "structural: webbed foot",
+   "functional: sweating",
+   "behavioural: basking"
+  ],
+  "facts": [
+   "The web of skin joins only the three front toes; the small hind toe is free.",
+   "The lizard is in direct sunlight, not in shade.",
+   "There are exactly three drawings, one for each type of adaptation, in this left-to-right order: structural, functional, behavioural.",
+   "Each label appears exactly once and there are no panel headings or a title, so no type word is written twice."
+  ]
+ },
+ {
+  "id": "biology__adaptations__3",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Two side-by-side panels showing the same low brick wall. LEFT (morning): the sun sits low near the horizon at the left; the top of the wall is sunlit, and a male Agama lizard (orange-red head, blue-grey body) lies flat on the sunlit top with its side turned toward the sun; three wavy arrows go from the sun to the lizard. RIGHT (midday): the sun is high, directly overhead; the same lizard is half hidden inside a dark crack in the shaded side of the wall, with only its head and front legs showing. LABELS (exactly these 4): \"low morning sun\" -> line ends on the sun near the horizon in the left panel; \"basking: absorbs heat\" -> line ends on the lizard lying flat on the sunlit wall top in the left panel; \"overhead midday sun\" -> line ends on the sun high overhead in the right panel; \"retreats to shade\" -> line ends on the lizard half hidden in the shaded crack in the right panel. FACTS THE PICTURE MUST OBEY: - The heat arrows point from the sun to the lizard, not from the lizard outward. - In the left panel the lizard is in full sunlight; in the right panel it is in shade, with no part of its body in direct sun. - The sun is low on the left in the morning panel and high overhead in the midday panel. - There is exactly one lizard in each panel; no rival male or extra inset is drawn. - Each label appears exactly once. AVOID: The most likely mistake is arrows reversed (heat drawn leaving the lizard) or the lizard left in the sun at midday; heat arrows run from the sun to the lizard in the morning, and at midday the lizard is in the shade. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "low morning sun",
+   "basking: absorbs heat",
+   "overhead midday sun",
+   "retreats to shade"
+  ],
+  "facts": [
+   "The heat arrows point from the sun to the lizard, not from the lizard outward.",
+   "In the left panel the lizard is in full sunlight; in the right panel it is in shade, with no part of its body in direct sun.",
+   "The sun is low on the left in the morning panel and high overhead in the midday panel.",
+   "There is exactly one lizard in each panel; no rival male or extra inset is drawn.",
+   "Each label appears exactly once."
+  ]
+ },
+ {
+  "id": "biology__adaptations__6",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Two side-by-side panels on a white background. LEFT: side view of the head of a female mosquito feeding on a patch of human skin shown in section; a bundle of fine needle-like stylets goes straight down into the skin to a small red blood vessel, while the thicker outer sheath (labium) does not enter the skin but bends back into a loop under the head. RIGHT: a magnified cross-section of the proboscis: a U-shaped outer sheath open at the top, holding six separate stylets inside: a large curved gutter at the top, one small tube with a tiny duct just under it, one thin blade on each side of these, and one slightly thicker blade on each side below those. LABELS (exactly these 6): \"labium (sheath)\" -> line ends on the bent-back loop of the sheath in the left panel; \"stylets\" -> line ends on the fine needle bundle entering the skin in the left panel; \"labrum (food channel)\" -> line ends on the large curved gutter at the top of the cross-section; \"hypopharynx (salivary duct)\" -> line ends on the small tube with a tiny duct just under the labrum; \"mandible\" -> line ends on one of the two upper, thin side blades in the cross-section; \"maxilla\" -> line ends on one of the two lower, thicker side blades in the cross-section. FACTS THE PICTURE MUST OBEY: - The cross-section shows exactly six stylets inside the labium: one labrum, two mandibles, two maxillae and one hypopharynx. - Only the stylets pierce the skin; the labium stays outside and bends back. - The labium in the cross-section is a U-shaped gutter that wraps around the stylets. - The mosquito is female, with thin, sparsely haired antennae (not bushy feathery male antennae). - Each label appears exactly once; no butterfly, housefly or cockroach is drawn. AVOID: The most likely mistake is a wrong stylet count or the labium shown piercing the skin; there are exactly six stylets inside the sheath, and the labium bends back while only the stylets enter the skin. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "labium (sheath)",
+   "stylets",
+   "labrum (food channel)",
+   "hypopharynx (salivary duct)",
+   "mandible",
+   "maxilla"
+  ],
+  "facts": [
+   "The cross-section shows exactly six stylets inside the labium: one labrum, two mandibles, two maxillae and one hypopharynx.",
+   "Only the stylets pierce the skin; the labium stays outside and bends back.",
+   "The labium in the cross-section is a U-shaped gutter that wraps around the stylets.",
+   "The mosquito is female, with thin, sparsely haired antennae (not bushy feathery male antennae).",
+   "Each label appears exactly once; no butterfly, housefly or cockroach is drawn."
+  ]
+ },
+ {
+  "id": "biology__adaptations__10",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Two side-by-side panels on a white background. LEFT (larger): a green barrel-shaped cactus standing in dry, cracked brown soil under a hot sun, with no leaves, only small clusters of sharp spines spaced over its ribbed stem, and a glossy shine on the stem surface; the soil is cut away below to show one long tap root going straight down deep and a few thin shallow roots spreading sideways just under the surface. RIGHT: a lizard's side with a round magnified circle showing its skin as dry, overlapping scales arranged like roof tiles. LABELS (exactly these 6): \"leaves reduced to spines\" -> line ends on one cluster of spines on the cactus stem; \"succulent stem\" -> line ends on the thick green body of the cactus; \"thick waxy cuticle\" -> line ends on the glossy outer surface of the cactus stem; \"long tap root\" -> line ends on the single root going straight down deep into the soil; \"shallow roots\" -> line ends on the thin roots spreading sideways just under the soil surface; \"keratin scales\" -> line ends on the overlapping scales inside the magnified circle. FACTS THE PICTURE MUST OBEY: - The cactus has no ordinary green leaves at all; its leaves are the spines, which grow in small clusters. - The stem is green, because it carries out photosynthesis in place of the leaves. - The tap root goes straight down below the shallow roots; the shallow roots stay close to the soil surface. - The lizard scales overlap like roof tiles, with their free edges pointing back toward the tail. - Each label appears exactly once; no camel, flowers or extra plants are drawn. AVOID: The most likely mistake is extra parts, such as green leaves added to the cactus beside the spines, or the 'waxy cuticle' leader ending on a spine; the cactus has no leaves (they are the spines), and the cuticle leader ends on the shiny stem surface. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "leaves reduced to spines",
+   "succulent stem",
+   "thick waxy cuticle",
+   "long tap root",
+   "shallow roots",
+   "keratin scales"
+  ],
+  "facts": [
+   "The cactus has no ordinary green leaves at all; its leaves are the spines, which grow in small clusters.",
+   "The stem is green, because it carries out photosynthesis in place of the leaves.",
+   "The tap root goes straight down below the shallow roots; the shallow roots stay close to the soil surface.",
+   "The lizard scales overlap like roof tiles, with their free edges pointing back toward the tail.",
+   "Each label appears exactly once; no camel, flowers or extra plants are drawn."
+  ]
+ },
+ {
+  "id": "biology__internal-structure__3",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: One rectangular block of a transverse section through a dicot leaf blade, seen from the front, on a white background (no midrib). From top to bottom: a thin dark waxy line along the top; one row of flat, clear, box-shaped cells; one row of tall column-shaped cells standing upright, tightly packed and full of green chloroplast dots; several layers of irregular, loosely packed round cells with fewer green dots and large white air spaces between them; one bottom row of flat clear cells with two small gaps, each gap between a pair of bean-shaped green guard cells. LABELS (exactly these 6): \"waxy cuticle\" -> line ends on the thin dark line along the very top; \"upper epidermis\" -> line ends on the top row of flat clear cells; \"palisade mesophyll\" -> line ends on the row of tall column-shaped green cells; \"spongy mesophyll\" -> line ends on the loose irregular cells with air spaces; \"lower epidermis\" -> line ends on the bottom row of flat clear cells; \"stoma\" -> line ends on one gap between a pair of guard cells in the bottom row. FACTS THE PICTURE MUST OBEY: - The layer order from top to bottom is: cuticle, upper epidermis, palisade mesophyll, spongy mesophyll, lower epidermis. - Stomata are only in the lower epidermis; the upper epidermis has no gaps. - Each stoma lies between exactly two bean-shaped guard cells. - The epidermis cells are clear with no chloroplasts, except the guard cells, which are green; the palisade cells have the most chloroplasts. - Each label appears exactly once. AVOID: The most likely mistake is leader lines landing on the wrong layer (palisade and spongy swapped) or stomata drawn in the upper epidermis; the tall column cells are palisade at the top and the stomata are only in the lower epidermis. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "waxy cuticle",
+   "upper epidermis",
+   "palisade mesophyll",
+   "spongy mesophyll",
+   "lower epidermis",
+   "stoma"
+  ],
+  "facts": [
+   "The layer order from top to bottom is: cuticle, upper epidermis, palisade mesophyll, spongy mesophyll, lower epidermis.",
+   "Stomata are only in the lower epidermis; the upper epidermis has no gaps.",
+   "Each stoma lies between exactly two bean-shaped guard cells.",
+   "The epidermis cells are clear with no chloroplasts, except the guard cells, which are green; the palisade cells have the most chloroplasts.",
+   "Each label appears exactly once."
+  ]
+ },
+ {
+  "id": "biology__internal-structure__6",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: One front view of the human digestive system inside a pale outline of a person's trunk, the person facing the viewer, so the person's right side is on the viewer's LEFT. A narrow oesophagus runs down the middle and through a dome-shaped diaphragm line into a J-shaped stomach on the viewer's right. A large dark reddish-brown lobed liver lies under the diaphragm, mostly on the viewer's left, with a small greenish sac under it. A C-shaped duodenum curves from the stomach with a pale pink leaf-shaped gland lying in its curve; a mass of coiled small intestine fills the middle; a small pouch with a finger-like appendix sits at the lower viewer's-left corner, and a wide colon runs up the viewer's left, across under the stomach, and down the viewer's right to the rectum and anus. LABELS (exactly these 6): \"liver\" -> line ends on the large dark reddish-brown lobed organ under the diaphragm; \"gall bladder\" -> line ends on the small greenish sac under the liver; \"stomach\" -> line ends on the J-shaped bag on the viewer's right; \"pancreas\" -> line ends on the pale pink gland lying in the curve of the duodenum; \"ileum\" -> line ends on the coiled small intestine in the middle; \"appendix\" -> line ends on the finger-like tube at the lower viewer's-left corner. FACTS THE PICTURE MUST OBEY: - Because this is a front view, the liver and the appendix are on the viewer's left (the person's right), and the stomach is on the viewer's right (the person's left). - The oesophagus passes through the diaphragm before joining the stomach. - The pancreas lies in the curve of the duodenum, below the stomach, not on top of the liver. - There is exactly one liver, one stomach and one appendix; no spleen, kidneys, lungs or heart are drawn. - Each label appears exactly once. AVOID: The most likely mistake is a mirror-image body with the liver and appendix on the viewer's right; in a front view the person's right is the viewer's left, so the liver and appendix are on the viewer's left and the stomach on the viewer's right. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "liver",
+   "gall bladder",
+   "stomach",
+   "pancreas",
+   "ileum",
+   "appendix"
+  ],
+  "facts": [
+   "Because this is a front view, the liver and the appendix are on the viewer's left (the person's right), and the stomach is on the viewer's right (the person's left).",
+   "The oesophagus passes through the diaphragm before joining the stomach.",
+   "The pancreas lies in the curve of the duodenum, below the stomach, not on top of the liver.",
+   "There is exactly one liver, one stomach and one appendix; no spleen, kidneys, lungs or heart are drawn.",
+   "Each label appears exactly once."
+  ]
+ },
+ {
+  "id": "biology__plant-nutrition__1",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: Two side-by-side panels. LEFT (bright, sky blue background): a single green leaf with a yellow sun above it and straight rays falling onto the leaf. RIGHT (dark brown soil background, no sun): a cut-away of dark soil holding two small groups of colourless rod-shaped bacteria, the first group on the left and the second group on the right, with a short arrow from the first group to the second. LABELS (exactly these 5): \"light energy\" -> line ends on the sun's rays falling on the leaf; \"chlorophyll (green leaf)\" -> line ends on the green leaf blade; \"Nitrosomonas: ammonia → nitrite\" -> line ends on the first group of rod-shaped bacteria on the left of the soil panel; \"Nitrobacter: nitrite → nitrate\" -> line ends on the second group of rod-shaped bacteria on the right of the soil panel; \"no light needed\" -> line ends on the dark soil background of the right panel. FACTS THE PICTURE MUST OBEY: - Nitrosomonas changes ammonia to nitrite and comes first; Nitrobacter changes nitrite to nitrate and comes second; the arrow between the groups points from Nitrosomonas to Nitrobacter. - The bacteria are colourless or pale rods with no green colour, because they have no chlorophyll. - There is no sun, light ray or leaf in the right panel. - These are free-living soil bacteria, not root nodules; no plant roots or nodules are drawn. - Each label appears exactly once and no other chemical formulas or words are written. AVOID: The most likely mistake is swapping the two bacteria or reversing the arrow; Nitrosomonas changes ammonia to nitrite first, then Nitrobacter changes nitrite to nitrate. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "light energy",
+   "chlorophyll (green leaf)",
+   "Nitrosomonas: ammonia → nitrite",
+   "Nitrobacter: nitrite → nitrate",
+   "no light needed"
+  ],
+  "facts": [
+   "Nitrosomonas changes ammonia to nitrite and comes first; Nitrobacter changes nitrite to nitrate and comes second; the arrow between the groups points from Nitrosomonas to Nitrobacter.",
+   "The bacteria are colourless or pale rods with no green colour, because they have no chlorophyll.",
+   "There is no sun, light ray or leaf in the right panel.",
+   "These are free-living soil bacteria, not root nodules; no plant roots or nodules are drawn.",
+   "Each label appears exactly once and no other chemical formulas or words are written."
+  ]
+ },
+ {
+  "id": "biology__plant-nutrition__4",
+  "prompt": "Textbook diagram for a Nigerian JAMB biology lesson. PICTURE: One side view of bread mould (Rhizopus) on a slice of bread cut in section, white background. Fine white horizontal threads arch across the bread surface from left to right; at each point where a thread touches the bread, a tuft of short branching root-like threads grows down into the bread, and directly above that point a few upright threads rise, each ending in one round black spore case. Beside one tuft of root-like threads, small arrows point outward from the threads into the bread, and other small arrows point from the bread into the threads. LABELS (exactly these 6): \"stolon (hypha)\" -> line ends on one horizontal white thread arching over the bread; \"rhizoids\" -> line ends on one tuft of root-like threads growing down into the bread; \"sporangiophore\" -> line ends on one upright thread rising from the surface; \"sporangium\" -> line ends on one round black spore case on top of an upright thread; \"enzymes secreted out\" -> line ends on the arrows pointing from the rhizoids out into the bread; \"soluble food absorbed\" -> line ends on the arrows pointing from the bread into the rhizoids. FACTS THE PICTURE MUST OBEY: - Rhizoids grow downward into the bread, and sporangiophores grow upward, both from the same point where the stolon touches the bread. - Each sporangiophore carries exactly one round sporangium at its tip. - Enzyme arrows point out of the rhizoids into the food; absorption arrows point from the food into the rhizoids. - The hyphae are plain tubes with no cross-walls, and no mushroom is drawn. - Each label appears exactly once. AVOID: The most likely mistake is reversed arrows (enzymes drawn going into the mould or food going out); enzymes are secreted out of the rhizoids onto the bread and the digested soluble food is absorbed back in. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "stolon (hypha)",
+   "rhizoids",
+   "sporangiophore",
+   "sporangium",
+   "enzymes secreted out",
+   "soluble food absorbed"
+  ],
+  "facts": [
+   "Rhizoids grow downward into the bread, and sporangiophores grow upward, both from the same point where the stolon touches the bread.",
+   "Each sporangiophore carries exactly one round sporangium at its tip.",
+   "Enzyme arrows point out of the rhizoids into the food; absorption arrows point from the food into the rhizoids.",
+   "The hyphae are plain tubes with no cross-walls, and no mushroom is drawn.",
+   "Each label appears exactly once."
+  ]
+ }
+]
