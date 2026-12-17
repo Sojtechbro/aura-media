@@ -1,0 +1,420 @@
+[
+ {
+  "id": "chemistry__chemical-combination__4",
+  "prompt": "Textbook diagram for a Nigerian JAMB chemistry lesson. PICTURE: Two space-filling molecule models side by side on a white background, made only of round balls pressed together with NO sticks or rods anywhere. LEFT: one carbon(II) oxide molecule, one black ball fused to one red ball. RIGHT: one carbon(IV) oxide molecule, three balls fused in a straight horizontal line: red, black, red, with the black ball in the middle. LABELS (exactly these 5): \"CO: 12 g C, 16 g O\" -> line ends on the two-ball molecule on the left; \"CO₂: 12 g C, 32 g O\" -> line ends on the three-ball molecule on the right; \"carbon atom\" -> line ends on the black ball of the left molecule; \"oxygen atom\" -> line ends on the red ball of the left molecule; \"O ratio 1 : 2\" -> line ends on the empty space centred below both molecules. FACTS THE PICTURE MUST OBEY: - The balls touch and overlap directly; there are no sticks, rods, lines or bond marks between any balls, so no bond order is shown. - CO is exactly one black ball and one red ball; CO₂ is exactly one black ball between two red balls. - CO₂ is straight (linear), not bent. - Black is used only for carbon and red only for oxygen. AVOID: The earlier painting joined CO with a double stick (C=O), which wrongly shows a double bond (CO has a triple bond), so this version uses touching balls with no sticks at all. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "CO: 12 g C, 16 g O",
+   "CO₂: 12 g C, 32 g O",
+   "carbon atom",
+   "oxygen atom",
+   "O ratio 1 : 2"
+  ],
+  "facts": [
+   "The balls touch and overlap directly; there are no sticks, rods, lines or bond marks between any balls, so no bond order is shown.",
+   "CO is exactly one black ball and one red ball; CO₂ is exactly one black ball between two red balls.",
+   "CO₂ is straight (linear), not bent.",
+   "Black is used only for carbon and red only for oxygen."
+  ]
+ },
+ {
+  "id": "chemistry__chemical-combination__7",
+  "prompt": "Textbook diagram for a Nigerian JAMB chemistry lesson. PICTURE: Three identical transparent cube-shaped boxes in a row on a white background, same size, evenly spaced. Each box holds exactly 3 molecules placed in the same three positions: one top-left, one in the centre, one bottom-right. LEFT box: 3 hydrogen molecules, each two small white balls fused together. MIDDLE box: 3 oxygen molecules, each two larger red balls fused together. RIGHT box: 3 carbon dioxide molecules, each three balls fused in a straight line, red-black-red. LABELS (exactly these 5): \"H₂\" -> line ends on the left box; \"O₂\" -> line ends on the middle box; \"CO₂\" -> line ends on the right box; \"22.4 dm³ at s.t.p.\" -> line ends on the top edge of the middle box; \"same number of molecules\" -> line ends on the empty space centred below the three boxes. FACTS THE PICTURE MUST OBEY: - Every box holds exactly 3 molecules, no more and no fewer, in the same top-left, centre, bottom-right positions. - The three boxes are exactly the same size. - Balls are fused directly with no sticks; CO₂ molecules are straight, not bent. - There are no arrows and no brackets in the picture. AVOID: The earlier version asked for 6 molecules per box and failed the science check twice, most likely on molecule counts, so each box now holds only 3 in fixed matching positions. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "H₂",
+   "O₂",
+   "CO₂",
+   "22.4 dm³ at s.t.p.",
+   "same number of molecules"
+  ],
+  "facts": [
+   "Every box holds exactly 3 molecules, no more and no fewer, in the same top-left, centre, bottom-right positions.",
+   "The three boxes are exactly the same size.",
+   "Balls are fused directly with no sticks; CO₂ molecules are straight, not bent.",
+   "There are no arrows and no brackets in the picture."
+  ]
+ },
+ {
+  "id": "chemistry__kinetic-theory-gas-l__3",
+  "prompt": "Textbook diagram for a Nigerian JAMB chemistry lesson. PICTURE: One closed rectangular box seen from the front with thick dark walls on a white background. Inside are exactly 4 identical small blue circles spread far apart, one in each quarter of the box. Each circle has exactly one straight arrow showing its direction; only the arrow of the circle in the lower-right quarter reaches a wall, ending at the right wall with one small star-shaped mark. LABELS (exactly these 4): \"gas molecule\" -> line ends on the blue circle in the upper-left quarter; \"straight-line motion\" -> line ends on the arrow of the upper-right circle; \"collision causes pressure\" -> line ends on the star-shaped mark on the right wall; \"container wall\" -> line ends on the thick top wall of the box. FACTS THE PICTURE MUST OBEY: - There are exactly 4 blue circles and exactly 4 arrows, one arrow per circle. - There is exactly one star-shaped bounce mark, on the right wall. - All arrows are straight lines, not curved, and point in different directions. - The box is fully closed on all four sides. AVOID: The earlier painting drew 7 molecules instead of 8, left two without arrows and drew 4 wall bounces instead of 3, so this version uses only 4 molecules, 4 arrows and a single bounce. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "gas molecule",
+   "straight-line motion",
+   "collision causes pressure",
+   "container wall"
+  ],
+  "facts": [
+   "There are exactly 4 blue circles and exactly 4 arrows, one arrow per circle.",
+   "There is exactly one star-shaped bounce mark, on the right wall.",
+   "All arrows are straight lines, not curved, and point in different directions.",
+   "The box is fully closed on all four sides."
+  ]
+ },
+ {
+  "id": "chemistry__kinetic-theory-gas-l__6",
+  "prompt": "Textbook diagram for a Nigerian JAMB chemistry lesson. PICTURE: Two side-by-side panels of the same plain white weather balloon with no cut-away and no particles drawn. LEFT: the balloon held on the ground on a warm sunny day, small and round. RIGHT: the same balloon high in a cold dark-blue sky above white clouds, clearly about twice as wide. One curved arrow goes from the left balloon to the right balloon. LABELS (exactly these 4): \"ground: P₁, V₁, T₁\" -> line ends on the small balloon on the left; \"high up: P₂, V₂, T₂\" -> line ends on the large balloon on the right; \"same mass of gas\" -> line ends on the curved arrow between the panels; \"P₁V₁/T₁ = P₂V₂/T₂\" -> line ends on the empty space centred below both panels. FACTS THE PICTURE MUST OBEY: - The right (high, cold) balloon is larger than the left (ground, warm) balloon, because the pressure falls much more than the temperature. - There is exactly one arrow, pointing from left to right. - No gas particles, dots or windows are drawn inside either balloon. - Both balloons are the same colour and shape, only the size differs. AVOID: The earlier version with cut-away particle windows failed the science check twice, so this version shows only the outside of the balloon and puts the gas-law quantities in the labels. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "ground: P₁, V₁, T₁",
+   "high up: P₂, V₂, T₂",
+   "same mass of gas",
+   "P₁V₁/T₁ = P₂V₂/T₂"
+  ],
+  "facts": [
+   "The right (high, cold) balloon is larger than the left (ground, warm) balloon, because the pressure falls much more than the temperature.",
+   "There is exactly one arrow, pointing from left to right.",
+   "No gas particles, dots or windows are drawn inside either balloon.",
+   "Both balloons are the same colour and shape, only the size differs."
+  ]
+ },
+ {
+  "id": "chemistry__kinetic-theory-gas-l__7",
+  "prompt": "Textbook diagram for a Nigerian JAMB chemistry lesson. PICTURE: A side view of a glass trough of water on a white background, with a beehive shelf on its floor. An upside-down gas jar stands on the shelf: its closed rounded base is at the TOP and its open mouth is at the BOTTOM, under the water. A delivery tube enters from the left edge of the picture, runs under the water and ends inside the shelf hole beneath the jar mouth. The upper half of the jar holds gas with exactly 3 large blue dots and exactly 1 small white dot; the lower half of the jar is water. LABELS (exactly these 5): \"oxygen molecule\" -> line ends on one large blue dot inside the jar; \"water vapour molecule\" -> line ends on the single small white dot inside the jar; \"inverted gas jar\" -> line ends on the closed base at the top of the jar; \"beehive shelf\" -> line ends on the shelf under the jar mouth; \"P(atm) = P(O₂) + s.v.p.\" -> line ends on the gas space at the top of the jar. FACTS THE PICTURE MUST OBEY: - The gas jar is upside down: closed end up, open mouth down, and the mouth is below the water surface of the trough. - There are exactly 3 large blue dots and exactly 1 small white dot, all in the gas space above the water inside the jar. - No generating flask is drawn; the delivery tube simply enters from the left edge. - The delivery tube ends under the jar mouth, inside the shelf hole, not above the water. AVOID: The earlier painting drew 7 oxygen and 3 water-vapour dots instead of 6 and 2 and showed the jar open at the top, so this version uses 3 and 1 dots and states the closed end is at the top. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "oxygen molecule",
+   "water vapour molecule",
+   "inverted gas jar",
+   "beehive shelf",
+   "P(atm) = P(O₂) + s.v.p."
+  ],
+  "facts": [
+   "The gas jar is upside down: closed end up, open mouth down, and the mouth is below the water surface of the trough.",
+   "There are exactly 3 large blue dots and exactly 1 small white dot, all in the gas space above the water inside the jar.",
+   "No generating flask is drawn; the delivery tube simply enters from the left edge.",
+   "The delivery tube ends under the jar mouth, inside the shelf hole, not above the water."
+  ]
+ },
+ {
+  "id": "chemistry__kinetic-theory-gas-l__10",
+  "prompt": "Textbook diagram for a Nigerian JAMB chemistry lesson. PICTURE: A side view of one closed glass cylinder lying horizontally on a white background, closed at its left end, with a movable piston near its right end. Between the left end and the piston are exactly 4 small blue gas particles, spaced far apart in a loose diamond, with no motion lines. A round pressure gauge with a needle and a blank face sits on top of the cylinder, and a thermometer passes down through the top with its bulb in the gas. LABELS (exactly these 6): \"P: pressure gauge\" -> line ends on the round gauge on top; \"V: gas volume\" -> line ends on the empty space between the particles; \"n: moles of gas\" -> line ends on one blue particle; \"T: temperature (K)\" -> line ends on the thermometer bulb; \"movable piston\" -> line ends on the piston near the right end; \"PV = nRT\" -> line ends on the empty space centred below the cylinder. FACTS THE PICTURE MUST OBEY: - There are exactly 4 blue particles inside the cylinder, no more and no fewer. - The particles have no motion lines or arrows. - The gauge face has no numbers; only the needle is drawn. - Gauge and thermometer both sit on the top side of the cylinder, gauge left of thermometer. AVOID: The earlier painting drew 9 gas particles instead of 8, so this version uses only 4 and states the count. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "P: pressure gauge",
+   "V: gas volume",
+   "n: moles of gas",
+   "T: temperature (K)",
+   "movable piston",
+   "PV = nRT"
+  ],
+  "facts": [
+   "There are exactly 4 blue particles inside the cylinder, no more and no fewer.",
+   "The particles have no motion lines or arrows.",
+   "The gauge face has no numbers; only the needle is drawn.",
+   "Gauge and thermometer both sit on the top side of the cylinder, gauge left of thermometer."
+  ]
+ },
+ {
+  "id": "chemistry__kinetic-theory-gas-l__11",
+  "prompt": "Textbook diagram for a Nigerian JAMB chemistry lesson. PICTURE: A two-pan beam balance on a white background. On each pan sits one sealed round glass bulb of exactly the same size. The LEFT bulb holds exactly 3 large purple balls; the RIGHT bulb holds exactly 3 small white hydrogen molecules, each two tiny white balls fused together. The beam tilts down to the left, so the left pan hangs lower and the right pan is higher. LABELS (exactly these 4): \"gas X\" -> line ends on the left bulb; \"hydrogen, H₂\" -> line ends on the right bulb; \"same volume, T, P\" -> line ends on the centre pillar of the balance; \"V.D. = M_r ÷ 2\" -> line ends on the empty space centred below the balance. FACTS THE PICTURE MUST OBEY: - Each bulb holds exactly 3 molecules: equal numbers in equal volumes. - The left pan (gas X) is lower; the right pan (hydrogen) is higher. - The two bulbs are identical in size and shape. - There are no weights, arrows or extra objects on the pans. AVOID: The earlier version with 5 molecules per bulb failed the science check twice, most likely on counts or the tilt, so this version uses 3 per bulb and states which pan is lower. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "gas X",
+   "hydrogen, H₂",
+   "same volume, T, P",
+   "V.D. = M_r ÷ 2"
+  ],
+  "facts": [
+   "Each bulb holds exactly 3 molecules: equal numbers in equal volumes.",
+   "The left pan (gas X) is lower; the right pan (hydrogen) is higher.",
+   "The two bulbs are identical in size and shape.",
+   "There are no weights, arrows or extra objects on the pans."
+  ]
+ },
+ {
+  "id": "chemistry__atomic-structure__1",
+  "prompt": "Textbook diagram for a Nigerian JAMB chemistry lesson. PICTURE: A flat diagram of a lithium atom on a white background. At the centre is ONE plain solid red ball, the nucleus, with nothing drawn inside it. Around it are two thin concentric circles: the inner circle carries exactly 2 small blue dots, one at the top and one at the bottom; the outer circle carries exactly 1 small blue dot on its right side. LABELS (exactly these 5): \"nucleus: 3p, 4n\" -> line ends on the solid red ball at the centre; \"electron (−)\" -> line ends on the single blue dot on the outer circle; \"K shell\" -> line ends on the inner circle; \"L shell\" -> line ends on the outer circle; \"mostly empty space\" -> line ends on the white space between the two circles. FACTS THE PICTURE MUST OBEY: - The nucleus is a single plain ball; no separate proton or neutron balls are drawn. - There are exactly 3 blue electron dots in total: 2 on the inner circle and 1 on the outer circle. - Electron dots sit on the circle lines, never inside the nucleus. - The label 'electron (−)' points only to a blue dot, never to the nucleus. AVOID: The earlier painting put 4 protons and 3 neutrons in the nucleus instead of 3 and 4 and labelled a proton as an electron, so the nucleus is now one labelled ball with the numbers in its label. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "nucleus: 3p, 4n",
+   "electron (−)",
+   "K shell",
+   "L shell",
+   "mostly empty space"
+  ],
+  "facts": [
+   "The nucleus is a single plain ball; no separate proton or neutron balls are drawn.",
+   "There are exactly 3 blue electron dots in total: 2 on the inner circle and 1 on the outer circle.",
+   "Electron dots sit on the circle lines, never inside the nucleus.",
+   "The label 'electron (−)' points only to a blue dot, never to the nucleus."
+  ]
+ },
+ {
+  "id": "chemistry__atomic-structure__2",
+  "prompt": "Textbook diagram for a Nigerian JAMB chemistry lesson. PICTURE: Two side-by-side panels on a white background. LEFT: one solid, smooth, evenly shaded grey ball with nothing inside or on it. RIGHT: a helium atom drawn as ONE tiny plain red ball at the centre (the nucleus) and one thin circle well outside it carrying exactly 2 small blue dots, one on the left and one on the right. LABELS (exactly these 4): \"Dalton: indivisible atom\" -> line ends on the solid grey ball on the left; \"modern: divisible atom\" -> line ends on the circle of the right-hand atom; \"nucleus: 2p, 2n\" -> line ends on the tiny red ball at the centre of the right panel; \"electron\" -> line ends on the blue dot on the right side of the circle. FACTS THE PICTURE MUST OBEY: - The left ball is plain with no dots, rings, sections or shine spots that could look like particles. - The right nucleus is a single plain ball; no proton or neutron balls are painted. - The right atom has exactly 2 electron dots, both on the one circle. - The two panels are separated by empty space, with no arrow between them. AVOID: The earlier version with a painted 2-proton, 2-neutron nucleus failed the science check twice, most likely on particle counts, so the nucleus is now one ball with the numbers in its label. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "Dalton: indivisible atom",
+   "modern: divisible atom",
+   "nucleus: 2p, 2n",
+   "electron"
+  ],
+  "facts": [
+   "The left ball is plain with no dots, rings, sections or shine spots that could look like particles.",
+   "The right nucleus is a single plain ball; no proton or neutron balls are painted.",
+   "The right atom has exactly 2 electron dots, both on the one circle.",
+   "The two panels are separated by empty space, with no arrow between them."
+  ]
+ },
+ {
+  "id": "chemistry__atomic-structure__4",
+  "prompt": "Textbook diagram for a Nigerian JAMB chemistry lesson. PICTURE: Two items side by side on a white background. LEFT: one large square white tile with a thin black border, like a periodic-table card, showing the symbol 'Na' in large bold letters in the middle, a small '23' at its upper-left and a small '11' at its lower-left. RIGHT: one plain solid orange ball (a nucleus) with nothing drawn inside it. LABELS (exactly these 5): \"mass number (A)\" -> line ends on the small '23' at the upper-left of the tile; \"atomic number (Z)\" -> line ends on the small '11' at the lower-left of the tile; \"element symbol\" -> line ends on the large 'Na' letters; \"nucleus: 11p, 12n\" -> line ends on the orange ball on the right; \"neutrons = A − Z\" -> line ends on the empty space centred below both items. FACTS THE PICTURE MUST OBEY: - The larger number 23 is on top (upper-left) and the smaller number 11 is at the bottom (lower-left) of the symbol. - Nothing is written to the right of 'Na' on the tile: no charge sign and no extra numbers. - The nucleus is one plain ball; no protons, neutrons or electrons are painted. - The only numbers on the tile are 23 and 11. AVOID: The earlier version with a painted lithium nucleus and shells failed the science check twice, most likely on particle counts, so this version shows the nuclide symbol and puts particle numbers in labels. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "mass number (A)",
+   "atomic number (Z)",
+   "element symbol",
+   "nucleus: 11p, 12n",
+   "neutrons = A − Z"
+  ],
+  "facts": [
+   "The larger number 23 is on top (upper-left) and the smaller number 11 is at the bottom (lower-left) of the symbol.",
+   "Nothing is written to the right of 'Na' on the tile: no charge sign and no extra numbers.",
+   "The nucleus is one plain ball; no protons, neutrons or electrons are painted.",
+   "The only numbers on the tile are 23 and 11."
+  ]
+ },
+ {
+  "id": "chemistry__atomic-structure__7",
+  "prompt": "Textbook diagram for a Nigerian JAMB chemistry lesson. PICTURE: A flat Bohr-style diagram of ONE carbon atom on a white background. A small plain central circle is the nucleus. Around it are exactly two thin concentric circles: the inner circle carries exactly 2 electron dots, one at the top and one at the bottom; the outer circle carries exactly 4 electron dots at the four diagonal positions (upper-left, upper-right, lower-left, lower-right). One straight arrow starts at the nucleus and points horizontally to the right, out past the outer circle. LABELS (exactly these 5): \"nucleus: 6p, 6n\" -> line ends on the central circle; \"K shell: 2 electrons\" -> line ends on the inner circle; \"L shell: 4 electrons\" -> line ends on the outer circle; \"energy increases outward\" -> line ends on the arrow pointing right; \"carbon = 2, 4\" -> line ends on the empty space below the atom. FACTS THE PICTURE MUST OBEY: - There are exactly 2 dots on the inner circle and exactly 4 dots on the outer circle (6 in total). - The inner circle is the K shell and the outer circle is the L shell; no label gives a shell number n. - There is exactly one arrow, starting at the nucleus and pointing outward to the right. - Each label appears exactly once and contains no repeated words. AVOID: The earlier painting garbled the outer-shell label to 'L shell (n=1) (n=2)', wrongly calling L n = 1, so labels now give electron counts instead of n values. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "nucleus: 6p, 6n",
+   "K shell: 2 electrons",
+   "L shell: 4 electrons",
+   "energy increases outward",
+   "carbon = 2, 4"
+  ],
+  "facts": [
+   "There are exactly 2 dots on the inner circle and exactly 4 dots on the outer circle (6 in total).",
+   "The inner circle is the K shell and the outer circle is the L shell; no label gives a shell number n.",
+   "There is exactly one arrow, starting at the nucleus and pointing outward to the right.",
+   "Each label appears exactly once and contains no repeated words."
+  ]
+ },
+ {
+  "id": "chemistry__periodic-table__6",
+  "prompt": "Textbook diagram for a Nigerian JAMB chemistry lesson. PICTURE: Two side-by-side panels on a white background, each showing two atoms as balls just touching. The shared electron pair is shown as ONE small yellow oval cloud, not as dots. LEFT: two equal-sized green chlorine balls, with the yellow oval exactly at the point where they touch. RIGHT: a small white hydrogen ball on the left and a larger green chlorine ball on the right, with the yellow oval sitting on the chlorine side, overlapping the chlorine ball. LABELS (exactly these 5): \"non-polar bond: Cl–Cl\" -> line ends on the two green balls in the left panel; \"polar bond: H–Cl\" -> line ends on the hydrogen and chlorine pair in the right panel; \"shared electron pair\" -> line ends on the yellow oval in the right panel; \"δ+\" -> line ends on the small white hydrogen ball; \"δ−\" -> line ends on the green chlorine ball in the right panel. FACTS THE PICTURE MUST OBEY: - δ+ is on hydrogen (the small white ball) and δ− is on chlorine; never the other way round. - In the left panel the oval is exactly centred; in the right panel it is clearly shifted towards chlorine. - No individual electron dots are drawn anywhere. - Each panel contains exactly two balls. AVOID: The earlier version with separate electron dots failed the science check twice, most likely on dot counts or δ signs, so the pair is now one oval and δ+ is fixed on hydrogen. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "non-polar bond: Cl–Cl",
+   "polar bond: H–Cl",
+   "shared electron pair",
+   "δ+",
+   "δ−"
+  ],
+  "facts": [
+   "δ+ is on hydrogen (the small white ball) and δ− is on chlorine; never the other way round.",
+   "In the left panel the oval is exactly centred; in the right panel it is clearly shifted towards chlorine.",
+   "No individual electron dots are drawn anywhere.",
+   "Each panel contains exactly two balls."
+  ]
+ },
+ {
+  "id": "chemistry__chemical-bonding__5",
+  "prompt": "Textbook diagram for a Nigerian JAMB chemistry lesson. PICTURE: Exactly two bent water molecules side by side on a white background, each one large red oxygen ball joined by two short solid grey sticks to two small white hydrogen balls. LEFT molecule: one of its hydrogen balls points straight to the right. RIGHT molecule: its oxygen ball sits directly to the right of that hydrogen, facing it, and both of its own hydrogen balls point away to the right (one up-right, one down-right). One longer dotted line joins the left molecule's right-pointing hydrogen to the right molecule's oxygen. LABELS (exactly these 4): \"hydrogen bond\" -> line ends on the dotted line between the molecules; \"covalent bond\" -> line ends on a solid grey stick in the left molecule; \"O (δ−)\" -> line ends on the red oxygen ball of the right molecule; \"H (δ+)\" -> line ends on the white hydrogen ball at the left end of the dotted line. FACTS THE PICTURE MUST OBEY: - The dotted line has a white hydrogen ball at one end (belonging to the LEFT molecule) and a red oxygen ball at the other end (the RIGHT molecule). - The dotted line never joins oxygen to oxygen or hydrogen to hydrogen. - There is exactly one dotted line and exactly four solid sticks (two per molecule). - The right molecule's two hydrogens point away from the left molecule. AVOID: The earlier painting drew the hydrogen bonds the wrong way round between molecules, so this version uses only two molecules and fixes which hydrogen meets which oxygen. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "hydrogen bond",
+   "covalent bond",
+   "O (δ−)",
+   "H (δ+)"
+  ],
+  "facts": [
+   "The dotted line has a white hydrogen ball at one end (belonging to the LEFT molecule) and a red oxygen ball at the other end (the RIGHT molecule).",
+   "The dotted line never joins oxygen to oxygen or hydrogen to hydrogen.",
+   "There is exactly one dotted line and exactly four solid sticks (two per molecule).",
+   "The right molecule's two hydrogens point away from the left molecule."
+  ]
+ },
+ {
+  "id": "chemistry__nuclear-chemistry__6",
+  "prompt": "Textbook diagram for a Nigerian JAMB chemistry lesson. PICTURE: Three identical square boxes in a row on a white background, joined by two arrows pointing right (one between each pair of boxes). Each box holds exactly 4 equal-sized round dots in a neat 2-by-2 grid. LEFT box: all 4 dots bright yellow. MIDDLE box: top 2 dots bright yellow, bottom 2 dots grey. RIGHT box: only the top-left dot bright yellow, the other 3 grey. LABELS (exactly these 5): \"undecayed nucleus\" -> line ends on a yellow dot in the left box; \"decayed nucleus\" -> line ends on a grey dot in the right box; \"one half-life\" -> line ends on the first arrow; \"another half-life\" -> line ends on the second arrow; \"half remains each time\" -> line ends on the empty space centred below the three boxes. FACTS THE PICTURE MUST OBEY: - Every box holds exactly 4 dots in a 2-by-2 grid. - Yellow dots: 4, then 2, then 1, from left to right. - There are exactly two arrows, both pointing right. - No dot moves between boxes and no dots are missing. AVOID: The earlier version with 8 dots per box failed the science check twice, most likely on dot counts, so each box now holds 4 dots in a 2-by-2 grid. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "undecayed nucleus",
+   "decayed nucleus",
+   "one half-life",
+   "another half-life",
+   "half remains each time"
+  ],
+  "facts": [
+   "Every box holds exactly 4 dots in a 2-by-2 grid.",
+   "Yellow dots: 4, then 2, then 1, from left to right.",
+   "There are exactly two arrows, both pointing right.",
+   "No dot moves between boxes and no dots are missing."
+  ]
+ },
+ {
+  "id": "chemistry__air__1",
+  "prompt": "Textbook diagram for a Nigerian JAMB chemistry lesson. PICTURE: A side view of laboratory apparatus laid out horizontally on a white background. LEFT: a glass gas syringe with its plunger pulled out, barrel full of air. RIGHT: an identical gas syringe with its plunger pushed fully in. Between them, one straight horizontal hard-glass tube packed with reddish-brown copper turnings joins the two syringe nozzles with tight rubber connectors; one Bunsen burner flame below heats the middle of the tube. One double-headed arrow floats above the tube. LABELS (exactly these 5): \"100 cm³ air\" -> line ends on the barrel of the left syringe; \"copper turnings\" -> line ends on the turnings inside the tube; \"heat strongly\" -> line ends on the Bunsen flame; \"push air both ways\" -> line ends on the double-headed arrow above the tube; \"decrease = oxygen\" -> line ends on the plunger of the left syringe. FACTS THE PICTURE MUST OBEY: - The apparatus is closed: the only connections are syringe to tube to syringe, with no other openings, taps or side tubes. - There are exactly two syringes and exactly one Bunsen burner, under the middle of the tube. - The copper turnings are reddish-brown with a few black patches; there is no liquid anywhere. - There is exactly one arrow and it has a head at both ends. AVOID: The earlier version failed the science check twice, most likely on the apparatus details or the black-ends colour pattern, so this version fixes one closed tube, one burner and one double-headed arrow. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "100 cm³ air",
+   "copper turnings",
+   "heat strongly",
+   "push air both ways",
+   "decrease = oxygen"
+  ],
+  "facts": [
+   "The apparatus is closed: the only connections are syringe to tube to syringe, with no other openings, taps or side tubes.",
+   "There are exactly two syringes and exactly one Bunsen burner, under the middle of the tube.",
+   "The copper turnings are reddish-brown with a few black patches; there is no liquid anywhere.",
+   "There is exactly one arrow and it has a head at both ends."
+  ]
+ },
+ {
+  "id": "chemistry__air__2",
+  "prompt": "Textbook diagram for a Nigerian JAMB chemistry lesson. PICTURE: Two side-by-side square boxes on a white background, each a particle picture. LEFT box: exactly 4 pairs of joined blue balls and exactly 1 pair of joined red balls, scattered with space between them and no links between different pairs. RIGHT box: exactly 3 identical bent molecules, each one red ball joined to two smaller white balls, scattered. LABELS (exactly these 5): \"air: a mixture\" -> line ends on the top edge of the left box; \"nitrogen, N₂\" -> line ends on one blue pair in the left box; \"oxygen, O₂\" -> line ends on the only red pair in the left box; \"water: a compound\" -> line ends on the top edge of the right box; \"water molecule, H₂O\" -> line ends on one bent molecule in the right box. FACTS THE PICTURE MUST OBEY: - The left box has exactly 4 blue pairs and exactly 1 red pair, nothing else. - The 'nitrogen, N₂' leader line ends on a blue pair; the 'oxygen, O₂' leader line ends on the single red pair. - The right box has exactly 3 bent molecules, each with one red and two white balls. - No particle in the left box is joined to a different-coloured particle. AVOID: The earlier painting drew 3 oxygen pairs instead of 2 and pointed the nitrogen label at oxygen, so this version has only 1 red oxygen pair among 4 blue nitrogen pairs and fixes where each label ends. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "air: a mixture",
+   "nitrogen, N₂",
+   "oxygen, O₂",
+   "water: a compound",
+   "water molecule, H₂O"
+  ],
+  "facts": [
+   "The left box has exactly 4 blue pairs and exactly 1 red pair, nothing else.",
+   "The 'nitrogen, N₂' leader line ends on a blue pair; the 'oxygen, O₂' leader line ends on the single red pair.",
+   "The right box has exactly 3 bent molecules, each with one red and two white balls.",
+   "No particle in the left box is joined to a different-coloured particle."
+  ]
+ },
+ {
+  "id": "chemistry__water__5",
+  "prompt": "Textbook diagram for a Nigerian JAMB chemistry lesson. PICTURE: A simplified side-view cutaway of a town waterworks in ONE straight horizontal row at the same ground level, joined by straight horizontal pipes, reading left to right: a river with an intake pipe covered by a metal grid; a large open settling tank with brown sludge on its floor; a sand filter tank cut open to show layers; a small chlorine cylinder feeding into the pipe after the filter; a covered ground-level storage reservoir with a pipe going on to houses at the far right. One long arrow runs underneath the whole row, pointing right. LABELS (exactly these 6): \"screening\" -> line ends on the metal grid on the intake pipe; \"alum: coagulation, sedimentation\" -> line ends on the settling tank; \"sand filtration\" -> line ends on the sand filter tank; \"chlorination\" -> line ends on the chlorine cylinder; \"storage and distribution\" -> line ends on the ground-level reservoir; \"water flow\" -> line ends on the long arrow under the row. FACTS THE PICTURE MUST OBEY: - There is exactly one arrow in the picture, under the row, pointing right. - No arrows are drawn on pipes and no arrow points up or down. - The five stages are in this order from left to right: screening, settling tank, sand filter, chlorine, storage. - All tanks stand at the same ground level; there is no tower or stilts. AVOID: The earlier painting had one flow arrow pointing up instead of along the treatment line, so this version has a single horizontal arrow under the whole row and no overhead tank. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "screening",
+   "alum: coagulation, sedimentation",
+   "sand filtration",
+   "chlorination",
+   "storage and distribution",
+   "water flow"
+  ],
+  "facts": [
+   "There is exactly one arrow in the picture, under the row, pointing right.",
+   "No arrows are drawn on pipes and no arrow points up or down.",
+   "The five stages are in this order from left to right: screening, settling tank, sand filter, chlorine, storage.",
+   "All tanks stand at the same ground level; there is no tower or stilts."
+  ]
+ },
+ {
+  "id": "chemistry__energy-changes__5",
+  "prompt": "Textbook diagram for a Nigerian JAMB chemistry lesson. PICTURE: Three square boxes in a row on a white background, with one long arrow underneath all three pointing right. Each box holds exactly 4 identical blue circles. LEFT box: the 4 circles packed in a neat touching 2-by-2 square in the centre. MIDDLE box: the 4 circles touching but jumbled in a loose heap at the bottom. RIGHT box: the 4 circles far apart, one near each corner, with no arrows. LABELS (exactly these 4): \"solid: lowest entropy\" -> line ends on the left box; \"liquid\" -> line ends on the middle box; \"gas: highest entropy\" -> line ends on the right box; \"entropy increases\" -> line ends on the long arrow under the boxes. FACTS THE PICTURE MUST OBEY: - Every box holds exactly 4 circles of the same size and colour. - There is exactly one arrow, under the boxes, pointing from left to right. - The gas circles have no arrows or motion lines. - The liquid circles touch each other; the gas circles do not. AVOID: The earlier painting drew 7 liquid and 9 gas particles instead of 8 each, so each box now holds only 4. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "solid: lowest entropy",
+   "liquid",
+   "gas: highest entropy",
+   "entropy increases"
+  ],
+  "facts": [
+   "Every box holds exactly 4 circles of the same size and colour.",
+   "There is exactly one arrow, under the boxes, pointing from left to right.",
+   "The gas circles have no arrows or motion lines.",
+   "The liquid circles touch each other; the gas circles do not."
+  ]
+ },
+ {
+  "id": "chemistry__energy-changes__6",
+  "prompt": "Textbook diagram for a Nigerian JAMB chemistry lesson. PICTURE: Two side-by-side panels on a white background showing the same small white saucer on a table. LEFT: one solid ice cube sits on the saucer. RIGHT: the ice cube is gone and the saucer holds a flat puddle of water; a wall thermometer behind it shows a warm room. One thick arrow points right from the left panel to the right panel. LABELS (exactly these 4): \"ice: ordered\" -> line ends on the ice cube; \"water: disordered (ΔS +)\" -> line ends on the puddle of water; \"heat absorbed (ΔH +)\" -> line ends on the thick arrow; \"spontaneous above 0 °C\" -> line ends on the wall thermometer. FACTS THE PICTURE MUST OBEY: - The left panel has exactly one ice cube; the right panel has no ice. - There is exactly one arrow, pointing from left to right. - No sun, flames or wavy heat arrows are drawn. - The thermometer column is high (warm room), well above its middle. AVOID: The earlier version with a 9-ball grid and a sun arrow failed the science check twice, most likely on ball counts or the extra arrow, so this version uses a real ice cube and puddle with one arrow. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "ice: ordered",
+   "water: disordered (ΔS +)",
+   "heat absorbed (ΔH +)",
+   "spontaneous above 0 °C"
+  ],
+  "facts": [
+   "The left panel has exactly one ice cube; the right panel has no ice.",
+   "There is exactly one arrow, pointing from left to right.",
+   "No sun, flames or wavy heat arrows are drawn.",
+   "The thermometer column is high (warm room), well above its middle."
+  ]
+ },
+ {
+  "id": "chemistry__rates-of-reaction__3",
+  "prompt": "Textbook diagram for a Nigerian JAMB chemistry lesson. PICTURE: Two side-by-side panels on a white bench. Each shows one identical conical flask standing on a sheet of white paper marked with one bold black X directly under the flask, both flasks holding the same volume of liquid. LEFT: the liquid is only faintly cloudy and the black X is clearly seen through it. RIGHT: the liquid is thick, opaque pale yellow and the X is completely hidden. LABELS (exactly these 4): \"20 °C: X visible\" -> line ends on the left flask; \"40 °C: X hidden\" -> line ends on the right flask; \"sulphur precipitate\" -> line ends on the opaque yellow liquid in the right flask; \"cross on paper\" -> line ends on the black X under the left flask. FACTS THE PICTURE MUST OBEY: - Both flasks are the same size with the same liquid level; only the cloudiness differs. - The X is visible only on the left; on the right it is fully hidden. - There are no thermometers, burners, stopwatches or stoppers in the picture. - Each flask stands directly on its own paper with the X centred under it. AVOID: The earlier version with thermometers in the flasks failed the science check twice, most likely on the thermometer or cloudiness details, so temperatures now go in the labels and no thermometers are drawn. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "20 °C: X visible",
+   "40 °C: X hidden",
+   "sulphur precipitate",
+   "cross on paper"
+  ],
+  "facts": [
+   "Both flasks are the same size with the same liquid level; only the cloudiness differs.",
+   "The X is visible only on the left; on the right it is fully hidden.",
+   "There are no thermometers, burners, stopwatches or stoppers in the picture.",
+   "Each flask stands directly on its own paper with the X centred under it."
+  ]
+ },
+ {
+  "id": "chemistry__chemical-equilibria__1",
+  "prompt": "Textbook diagram for a Nigerian JAMB chemistry lesson. PICTURE: One simple line graph on a white background with a vertical axis and a horizontal axis and no numbers. A curve starts high on the left and falls; a second curve starts at zero on the left and rises. They meet at a vertical dashed line and from there continue to the right as ONE flat horizontal line, well above the horizontal axis. LABELS (exactly these 6): \"rate\" -> line ends on the vertical axis; \"time\" -> line ends on the horizontal axis; \"forward rate\" -> line ends on the falling curve; \"backward rate\" -> line ends on the rising curve; \"equilibrium reached\" -> line ends on the vertical dashed line; \"rates equal, not zero\" -> line ends on the flat line after the dashed line. FACTS THE PICTURE MUST OBEY: - The forward rate starts high and falls; the backward rate starts at zero and rises. - After the dashed line both rates are the same flat line, above zero, never touching the time axis. - There are no particles, molecules or arrows in the picture. - There is exactly one dashed line. AVOID: The earlier particle picture with breaking and joining arrows failed the science check twice, most likely on particle or arrow counts, so this version shows the rate graph instead. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "rate",
+   "time",
+   "forward rate",
+   "backward rate",
+   "equilibrium reached",
+   "rates equal, not zero"
+  ],
+  "facts": [
+   "The forward rate starts high and falls; the backward rate starts at zero and rises.",
+   "After the dashed line both rates are the same flat line, above zero, never touching the time axis.",
+   "There are no particles, molecules or arrows in the picture.",
+   "There is exactly one dashed line."
+  ]
+ },
+ {
+  "id": "chemistry__chemical-equilibria__2",
+  "prompt": "Textbook diagram for a Nigerian JAMB chemistry lesson. PICTURE: Two identical square boxes side by side on a white background, each a particle picture of a mixture at equilibrium. Reactant particles are green circles; product particles are red squares. LEFT box: exactly 3 red squares and exactly 1 green circle. RIGHT box: exactly 1 red square and exactly 3 green circles. Particles are spread apart and do not touch. LABELS (exactly these 4): \"K ≫ 1: lies right\" -> line ends on the top edge of the left box; \"K ≪ 1: lies left\" -> line ends on the top edge of the right box; \"product\" -> line ends on a red square in the left box; \"reactant\" -> line ends on a green circle in the right box. FACTS THE PICTURE MUST OBEY: - Each box holds exactly 4 particles. - Left box: 3 red squares and 1 green circle. Right box: 1 red square and 3 green circles. - Products are always red squares and reactants always green circles. - There are no arrows in the picture. AVOID: The earlier painting drew 11 product particles instead of 8, so each box now holds only 4 particles, made easy to tell apart by shape. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "K ≫ 1: lies right",
+   "K ≪ 1: lies left",
+   "product",
+   "reactant"
+  ],
+  "facts": [
+   "Each box holds exactly 4 particles.",
+   "Left box: 3 red squares and 1 green circle. Right box: 1 red square and 3 green circles.",
+   "Products are always red squares and reactants always green circles.",
+   "There are no arrows in the picture."
+  ]
+ },
+ {
+  "id": "chemistry__carbon__3",
+  "prompt": "Textbook diagram for a Nigerian JAMB chemistry lesson. PICTURE: A side view on a white background. LEFT: a hard-glass test tube held near its mouth by a clamp, lying almost horizontally, with its closed end on the LEFT slightly raised and its stoppered mouth on the RIGHT slightly lower. White powder lies along the bottom near the closed end, heated from below by one Bunsen flame; a few clear water droplets cling to the inside wall near the mouth. A bent delivery tube runs from the stopper to the right and down into one upright, open test tube of milky lime water in a rack, its end dipping below the liquid. LABELS (exactly these 4): \"sodium hydrogentrioxocarbonate(IV)\" -> line ends on the white powder near the closed end; \"water droplets\" -> line ends on the droplets near the mouth; \"heat\" -> line ends on the Bunsen flame; \"lime water turns milky\" -> line ends on the milky liquid in the upright test tube. FACTS THE PICTURE MUST OBEY: - The heated tube's mouth is slightly LOWER than its closed end, so water runs away from the hot part. - The flame is under the powder, not under the mouth. - The delivery tube end dips below the lime water surface; the lime water tube has no stopper. - There is exactly one heated tube and exactly one lime water tube. AVOID: The earlier version failed the science check twice, most likely on the tilt of the heated tube or the delivery tube position, so this version states which end is lower and where every tube end sits. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "sodium hydrogentrioxocarbonate(IV)",
+   "water droplets",
+   "heat",
+   "lime water turns milky"
+  ],
+  "facts": [
+   "The heated tube's mouth is slightly LOWER than its closed end, so water runs away from the hot part.",
+   "The flame is under the powder, not under the mouth.",
+   "The delivery tube end dips below the lime water surface; the lime water tube has no stopper.",
+   "There is exactly one heated tube and exactly one lime water tube."
+  ]
+ },
+ {
+  "id": "chemistry__carbon__4",
+  "prompt": "Textbook diagram for a Nigerian JAMB chemistry lesson. PICTURE: A side view of the laboratory preparation of carbon(II) oxide on a white background. LEFT: a round-bottomed flask, clamped, holding colourless methanoic acid, warmed by a small blue Bunsen flame under a gauze on a tripod; a dropping funnel with a tap passes through the bung, holding concentrated tetraoxosulphate(VI) acid. A delivery tube starts in the bung above the liquid, runs RIGHT, goes down into a trough of water and ends inside the beehive shelf hole. On the shelf stands an UPSIDE-DOWN gas jar: closed rounded base at the TOP, open mouth at the BOTTOM below the water, colourless gas filling its top half and water its lower half. LABELS (exactly these 5): \"methanoic acid\" -> line ends on the liquid in the flask; \"conc. H₂SO₄\" -> line ends on the liquid in the dropping funnel; \"gentle heat\" -> line ends on the Bunsen flame; \"inverted gas jar\" -> line ends on the closed base at the top of the jar; \"CO collected over water\" -> line ends on the gas at the top of the jar. FACTS THE PICTURE MUST OBEY: - The gas jar is upside down: its closed base is at the top and its open mouth is below the trough's water surface, resting on the beehive shelf. - Gas collects at the top of the jar, above the water inside it. - The delivery tube starts above the liquid in the flask and ends under the jar mouth. - There is no wash bottle and no second jar. AVOID: The earlier painting drew the collecting jar standing open at the top instead of inverted in the water, so this version states the closed base is up and the mouth is under water. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "methanoic acid",
+   "conc. H₂SO₄",
+   "gentle heat",
+   "inverted gas jar",
+   "CO collected over water"
+  ],
+  "facts": [
+   "The gas jar is upside down: its closed base is at the top and its open mouth is below the trough's water surface, resting on the beehive shelf.",
+   "Gas collects at the top of the jar, above the water inside it.",
+   "The delivery tube starts above the liquid in the flask and ends under the jar mouth.",
+   "There is no wash bottle and no second jar."
+  ]
+ },
+ {
+  "id": "chemistry__carbon__6",
+  "prompt": "Textbook diagram for a Nigerian JAMB chemistry lesson. PICTURE: A cut-away side view of one tall steel cylindrical furnace filled with glowing orange-red coke, its top sealed by a closed domed steel lid with no chimney or opening. At the bottom left, two inlet pipes with valves enter the furnace, one above the other, each with one arrow pointing into the furnace. Near the top on the RIGHT side, one outlet pipe leaves the furnace wall and splits into two branches, upper and lower, each with one arrow pointing away from the furnace. LABELS (exactly these 5): \"red-hot coke\" -> line ends on the glowing coke inside the furnace; \"air in\" -> line ends on the upper inlet pipe; \"steam in\" -> line ends on the lower inlet pipe; \"producer gas: CO, N₂\" -> line ends on the upper outlet branch; \"water gas: CO, H₂\" -> line ends on the lower outlet branch. FACTS THE PICTURE MUST OBEY: - The furnace top is a closed dome; there is no chimney, stack or open pipe on top. - Gas leaves only through the one side outlet pipe, which splits into exactly two branches. - There are exactly 4 arrows: 2 pointing into the furnace at the bottom left, 2 pointing away along the outlet branches. - There are exactly two inlet pipes and one outlet pipe. AVOID: The earlier painting added an open-ended stack on top of the furnace, which would vent CO to the air, so the top is now a closed dome and the outlet leaves from the side. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "red-hot coke",
+   "air in",
+   "steam in",
+   "producer gas: CO, N₂",
+   "water gas: CO, H₂"
+  ],
+  "facts": [
+   "The furnace top is a closed dome; there is no chimney, stack or open pipe on top.",
+   "Gas leaves only through the one side outlet pipe, which splits into exactly two branches.",
+   "There are exactly 4 arrows: 2 pointing into the furnace at the bottom left, 2 pointing away along the outlet branches.",
+   "There are exactly two inlet pipes and one outlet pipe."
+  ]
+ }
+]
