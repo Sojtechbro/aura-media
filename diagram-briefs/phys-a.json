@@ -1,0 +1,1122 @@
+[
+ {
+  "id": "physics__measurements-units__2",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two identical glass measuring cylinders standing side by side on a bench, seen from the front, each with a few faint unnumbered graduation lines. LEFT cylinder: plain water only. RIGHT cylinder: the same water with a grey stone hanging on a thin thread, fully under the water, and the water level clearly higher than in the left cylinder. A side-view eye on the right is drawn level with the bottom of the curved water surface in the right cylinder. LABELS (exactly these 5): \"V₁ = 40 cm³\" -> line ends on the water surface in the LEFT cylinder; \"V₂ = 65 cm³\" -> line ends on the water surface in the RIGHT cylinder; \"stone on thread\" -> line ends on the stone under water in the right cylinder; \"read bottom of meniscus\" -> line ends on the lowest middle point of the curved water surface in the right cylinder; \"stone volume = 25 cm³\" -> line ends on the gap between the two water levels, placed between the cylinders with a bracket. FACTS THE PICTURE MUST OBEY: - The stone is completely under water and hangs from the thread; it is not floating at the top. - The right water level is higher than the left one; the two cylinders are the same size. - The water surface in each cylinder curves DOWN in the middle (concave), and the eye is level with that lowest point. - There are no numbers painted on the cylinders; numbers appear only in the labels. AVOID: The most likely mistake is painting the stone floating or only half under water, or the water surface bulging upward; the stone must be fully covered and water curves down in the middle. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "V₁ = 40 cm³",
+   "V₂ = 65 cm³",
+   "stone on thread",
+   "read bottom of meniscus",
+   "stone volume = 25 cm³"
+  ],
+  "facts": [
+   "The stone is completely under water and hangs from the thread; it is not floating at the top.",
+   "The right water level is higher than the left one; the two cylinders are the same size.",
+   "The water surface in each cylinder curves DOWN in the middle (concave), and the eye is level with that lowest point.",
+   "There are no numbers painted on the cylinders; numbers appear only in the labels."
+  ]
+ },
+ {
+  "id": "physics__measurements-units__7",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two identical round dartboards side by side, seen straight on, each with a red bullseye and plain coloured rings (no numbers). LEFT board: exactly 4 darts stuck in a tight cluster, touching one another, in the upper-right ring far from the bullseye. RIGHT board: exactly 4 darts spread out evenly around the bullseye, one above, one below, one left and one right of it, none in the bullseye. LABELS (exactly these 5): \"true value\" -> line ends on the bullseye of the LEFT board; \"precise, not accurate\" -> line ends on the tight cluster of 4 darts on the left board; \"systematic error\" -> line ends on the left board as a whole, placed under it; \"accurate, not precise\" -> line ends on the scattered darts on the right board; \"random error\" -> line ends on the right board as a whole, placed under it. FACTS THE PICTURE MUST OBEY: - Each board has exactly 4 darts. - On the left board the 4 darts are close together but all well away from the bullseye. - On the right board the 4 darts are far apart but evenly placed around the bullseye, so their average position is the centre. - No dart is in either bullseye. AVOID: The most likely mistake is swapping the two boards; the tight but off-centre group is precise not accurate (systematic error), and the scatter around the centre is accurate not precise (random error). STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "true value",
+   "precise, not accurate",
+   "systematic error",
+   "accurate, not precise",
+   "random error"
+  ],
+  "facts": [
+   "Each board has exactly 4 darts.",
+   "On the left board the 4 darts are close together but all well away from the bullseye.",
+   "On the right board the 4 darts are far apart but evenly placed around the bullseye, so their average position is the centre.",
+   "No dart is in either bullseye."
+  ]
+ },
+ {
+  "id": "physics__scalars-vectors__2",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: One clean vector diagram on white. From a point O at the lower left, a long arrow points horizontally to the right and a shorter arrow points up and to the right at 60° above it. Dashed lines complete a parallelogram: one dashed line from the tip of the long arrow parallel to the short arrow, and one dashed line from the tip of the short arrow parallel to the long arrow. A bold arrow runs from O to the far corner where the dashed lines meet. LABELS (exactly these 5): \"O\" -> line ends on the common starting point of all three arrows; \"5 N\" -> line ends on the long horizontal arrow; \"3 N\" -> line ends on the shorter slanted arrow; \"60°\" -> line ends on the angle at O between the 5 N and 3 N arrows; \"R = 7 N\" -> line ends on the bold diagonal arrow from O to the far corner. FACTS THE PICTURE MUST OBEY: - All three solid arrows start at O (tail to tail); the 3 N arrow is three-fifths the length of the 5 N arrow. - The resultant R is the LONG diagonal, from O to the opposite corner, with its arrowhead at that far corner. - R lies between the two forces, closer to the 5 N arrow (about 22° above it), and is longer than either force. - The two sides not drawn as forces are dashed and have no arrowheads. AVOID: The most likely mistake is drawing the resultant as the short diagonal joining the two arrow tips; the resultant is the long diagonal starting at O. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "O",
+   "5 N",
+   "3 N",
+   "60°",
+   "R = 7 N"
+  ],
+  "facts": [
+   "All three solid arrows start at O (tail to tail); the 3 N arrow is three-fifths the length of the 5 N arrow.",
+   "The resultant R is the LONG diagonal, from O to the opposite corner, with its arrowhead at that far corner.",
+   "R lies between the two forces, closer to the 5 N arrow (about 22° above it), and is longer than either force.",
+   "The two sides not drawn as forces are dashed and have no arrowheads."
+  ]
+ },
+ {
+  "id": "physics__motion__1",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two side-by-side panels. LEFT (contact force): a boy's hand pushing a wooden box to the right along a floor; an arrow from the hand side of the box points right, and a short arrow along the bottom edge of the box, where it touches the floor, points left. RIGHT (field force): a ripe mango falling from a mango tree branch, in mid-air with clear empty space between it and the ground; one arrow from the centre of the mango points straight down. LABELS (exactly these 5): \"push\" -> line ends on the right-pointing arrow on the box at the hand; \"friction\" -> line ends on the left-pointing arrow along the bottom of the box; \"contact force\" -> line ends on the place where the hand touches the box; \"weight (gravity)\" -> line ends on the downward arrow on the mango; \"field force\" -> line ends on the falling mango. FACTS THE PICTURE MUST OBEY: - The push arrow points right and the friction arrow points left, opposite to the push. - Friction acts along the floor surface, at the bottom of the box, not from the box's top. - The mango is not touching the tree or the ground; its weight arrow points straight down from its centre. - There are exactly 3 arrows in the whole picture. AVOID: The most likely mistake is drawing friction pointing the same way as the push; friction always opposes the motion, so it points left while the box is pushed right. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "push",
+   "friction",
+   "contact force",
+   "weight (gravity)",
+   "field force"
+  ],
+  "facts": [
+   "The push arrow points right and the friction arrow points left, opposite to the push.",
+   "Friction acts along the floor surface, at the bottom of the box, not from the box's top.",
+   "The mango is not touching the tree or the ground; its weight arrow points straight down from its centre.",
+   "There are exactly 3 arrows in the whole picture."
+  ]
+ },
+ {
+  "id": "physics__motion__6",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: A football kicked from point O on flat ground on the left, following one smooth symmetric arch (parabola) that lands on the same ground level on the right. At O a solid velocity arrow points up and to the right along the start of the path, with a dashed horizontal arrow and a dashed vertical arrow from O showing its two parts. At the top of the arch the ball has only one horizontal arrow pointing right. A double-headed arrow along the ground spans from O to the landing point, and a dashed vertical line drops from the top to the ground. LABELS (exactly these 6): \"u\" -> line ends on the solid slanted velocity arrow at O; \"u cos θ\" -> line ends on the dashed horizontal arrow at O; \"u sin θ\" -> line ends on the dashed vertical arrow at O; \"max height H\" -> line ends on the dashed vertical line from the top of the arch to the ground; \"vertical velocity = 0\" -> line ends on the ball at the top of the arch; \"range R\" -> line ends on the double-headed arrow along the ground. FACTS THE PICTURE MUST OBEY: - The path is one smooth, symmetric, rounded arch; it is not pointed at the top and it lands at the same level it started. - At the top the ball has only a horizontal arrow, the same length as the dashed horizontal arrow at O (horizontal velocity stays constant). - The dashed horizontal arrow at O points right along the ground and the dashed vertical arrow points straight up. - The range arrow lies on the ground from O to the landing point. AVOID: The most likely mistake is giving the ball a vertical arrow or zero velocity at the top; at maximum height only the vertical velocity is zero and the ball still moves horizontally at u cos θ. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "u",
+   "u cos θ",
+   "u sin θ",
+   "max height H",
+   "vertical velocity = 0",
+   "range R"
+  ],
+  "facts": [
+   "The path is one smooth, symmetric, rounded arch; it is not pointed at the top and it lands at the same level it started.",
+   "At the top the ball has only a horizontal arrow, the same length as the dashed horizontal arrow at O (horizontal velocity stays constant).",
+   "The dashed horizontal arrow at O points right along the ground and the dashed vertical arrow points straight up.",
+   "The range arrow lies on the ground from O to the landing point."
+  ]
+ },
+ {
+  "id": "physics__motion__11",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: A simple pendulum hanging from a clamp on a retort stand, seen from the front. One string from a single pivot; the bob is shown at three positions on one arc: the left extreme (faint), the centre directly below the pivot (solid), and the right extreme (faint). A dashed vertical line runs from the pivot through the centre bob, and a horizontal double-headed arrow runs from the centre bob to the right extreme bob. LABELS (exactly these 4): \"v = 0, P.E. maximum\" -> line ends on the faint bob at the LEFT extreme; \"v maximum, K.E. maximum\" -> line ends on the solid bob at the centre; \"equilibrium position\" -> line ends on the dashed vertical line below the pivot; \"amplitude A\" -> line ends on the horizontal double-headed arrow from the centre bob to the right extreme bob. FACTS THE PICTURE MUST OBEY: - All three bobs hang on strings of the same length from the same single pivot, so they lie on one circular arc. - The centre bob is directly below the pivot and is the lowest of the three; the two extremes are at equal heights, the same angle either side. - The amplitude arrow runs from the centre (equilibrium) position to one extreme, not from extreme to extreme. AVOID: The most likely mistake is painting the strings at different lengths or the centre bob higher than the extremes; all bobs swing on one arc and the centre is the lowest point. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "v = 0, P.E. maximum",
+   "v maximum, K.E. maximum",
+   "equilibrium position",
+   "amplitude A"
+  ],
+  "facts": [
+   "All three bobs hang on strings of the same length from the same single pivot, so they lie on one circular arc.",
+   "The centre bob is directly below the pivot and is the lowest of the three; the two extremes are at equal heights, the same angle either side.",
+   "The amplitude arrow runs from the centre (equilibrium) position to one extreme, not from extreme to extreme."
+  ]
+ },
+ {
+  "id": "physics__simple-harmonic-moti__4",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: A child's swing-style pendulum: one string from a fixed pivot at top centre, with the bob shown at three positions on one arc: left extreme (faint), lowest point directly below the pivot (solid), right extreme (faint). A dashed horizontal line passes through both extreme bobs, and a vertical double-headed arrow measures from that dashed line down to the level of the lowest bob. The lowest bob has one horizontal arrow pointing right along the arc. LABELS (exactly these 4): \"P.E. max, K.E. = 0\" -> line ends on the faint bob at the LEFT extreme; \"K.E. max, P.E. min\" -> line ends on the solid bob at the lowest point; \"h\" -> line ends on the vertical double-headed arrow between the dashed line and the lowest bob; \"v max = √(2gh)\" -> line ends on the horizontal arrow on the lowest bob. FACTS THE PICTURE MUST OBEY: - Both extreme bobs are at the same height, on the dashed line; the lowest bob is directly under the pivot. - The velocity arrow at the lowest point is horizontal (tangent to the arc), not along the string. - There are no velocity arrows at the extremes, because the bob is momentarily at rest there. - All three bobs are on one arc with the same string length. AVOID: The most likely mistake is drawing velocity arrows at the extremes or pointing the centre arrow along the string; the bob is at rest at the extremes and moves horizontally at the lowest point. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "P.E. max, K.E. = 0",
+   "K.E. max, P.E. min",
+   "h",
+   "v max = √(2gh)"
+  ],
+  "facts": [
+   "Both extreme bobs are at the same height, on the dashed line; the lowest bob is directly under the pivot.",
+   "The velocity arrow at the lowest point is horizontal (tangent to the arc), not along the string.",
+   "There are no velocity arrows at the extremes, because the bob is momentarily at rest there.",
+   "All three bobs are on one arc with the same string length."
+  ]
+ },
+ {
+  "id": "physics__gravitational-field__2",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two side-by-side panels. LEFT: the Earth as a blue-green circle with its centre O marked; a radius line runs from O straight up to a small ball resting on the surface at the top, and one arrow on the ball points down towards O. RIGHT: a tall sealed glass tube with the air pumped out, containing a feather and a coin falling side by side at exactly the same height, halfway down the tube. LABELS (exactly these 5): \"R = 6.4 × 10⁶ m\" -> line ends on the radius line from O to the surface; \"mg = GMm/R²\" -> line ends on the arrow on the ball pointing towards the Earth's centre; \"vacuum\" -> line ends on the empty inside of the glass tube; \"feather\" -> line ends on the feather in the tube; \"coin\" -> line ends on the coin in the tube. FACTS THE PICTURE MUST OBEY: - The weight arrow on the ball points towards the centre of the Earth, along the radius. - The feather and the coin are level with each other: in a vacuum they fall with the same acceleration g. - The tube is sealed at both ends with no air inside. - There is exactly one ball on the Earth and one arrow on it. AVOID: The most likely mistake is painting the feather lagging above the coin; with no air in the tube both fall together, because g does not depend on mass. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "R = 6.4 × 10⁶ m",
+   "mg = GMm/R²",
+   "vacuum",
+   "feather",
+   "coin"
+  ],
+  "facts": [
+   "The weight arrow on the ball points towards the centre of the Earth, along the radius.",
+   "The feather and the coin are level with each other: in a vacuum they fall with the same acceleration g.",
+   "The tube is sealed at both ends with no air inside.",
+   "There is exactly one ball on the Earth and one arrow on it."
+  ]
+ },
+ {
+  "id": "physics__gravitational-field__7",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: The top part of the Earth as a large curved surface at the bottom of the picture, with space above. Three balls are launched from the same single point on the surface, all at the same slant up and to the right. Ball 1 follows a low arch that falls back to the surface close by; ball 2 follows a higher, wider arch that also falls back to the surface further along; ball 3 follows an open curve that rises steeply away from the Earth and leaves the top edge of the picture. LABELS (exactly these 5): \"v < vₑ\" -> line ends on the low returning path of ball 1; \"faster, still returns\" -> line ends on the higher returning path of ball 2; \"v ≥ vₑ = 11.2 km/s\" -> line ends on the escaping path of ball 3; \"never returns\" -> line ends on the arrowhead where path 3 leaves the picture; \"Earth\" -> line ends on the curved surface of the Earth. FACTS THE PICTURE MUST OBEY: - All three paths start from the same point on the Earth's surface. - Paths 1 and 2 come back down to the surface; path 3 does not come back and ends in an arrowhead pointing away from the Earth. - Path 3 is an open curve that keeps moving away; it does not loop round the Earth. - Exactly three balls and three paths. AVOID: The most likely mistake is drawing the fastest ball circling the Earth in a closed orbit; escape velocity means it moves away to infinity and never comes back. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "v < vₑ",
+   "faster, still returns",
+   "v ≥ vₑ = 11.2 km/s",
+   "never returns",
+   "Earth"
+  ],
+  "facts": [
+   "All three paths start from the same point on the Earth's surface.",
+   "Paths 1 and 2 come back down to the surface; path 3 does not come back and ends in an arrowhead pointing away from the Earth.",
+   "Path 3 is an open curve that keeps moving away; it does not loop round the Earth.",
+   "Exactly three balls and three paths."
+  ]
+ },
+ {
+  "id": "physics__equilibrium-of-force__2",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: One clean force diagram on white. From a point O in the middle, one arrow points horizontally right and a much shorter arrow points straight up. Dashed lines complete a rectangle from their tips. A bold blue arrow runs from O to the far (upper-right) corner of the rectangle. A bold red arrow of the same length starts at O and points down and to the left, exactly in line with the blue arrow. LABELS (exactly these 5): \"24 N\" -> line ends on the horizontal right-pointing arrow; \"7 N\" -> line ends on the short upward arrow; \"Resultant R = 25 N\" -> line ends on the bold blue arrow to the upper-right corner; \"16.3°\" -> line ends on the small angle at O between the blue arrow and the 24 N arrow; \"Equilibrant E = 25 N\" -> line ends on the bold red arrow pointing down-left. FACTS THE PICTURE MUST OBEY: - The 7 N arrow is less than a third as long as the 24 N arrow, and they are at exactly 90°. - The resultant runs from O to the far corner of the dashed rectangle, at a shallow angle just above the 24 N arrow. - The equilibrant has the same length as the resultant and lies on the same straight line, pointing the opposite way (down-left). - All four solid arrows start at O. AVOID: The most likely mistake is drawing the equilibrant on a different line or pointing the same way as the resultant; it is equal in size, exactly opposite, along the same line through O. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "24 N",
+   "7 N",
+   "Resultant R = 25 N",
+   "16.3°",
+   "Equilibrant E = 25 N"
+  ],
+  "facts": [
+   "The 7 N arrow is less than a third as long as the 24 N arrow, and they are at exactly 90°.",
+   "The resultant runs from O to the far corner of the dashed rectangle, at a shallow angle just above the 24 N arrow.",
+   "The equilibrant has the same length as the resultant and lies on the same straight line, pointing the opposite way (down-left).",
+   "All four solid arrows start at O."
+  ]
+ },
+ {
+  "id": "physics__equilibrium-of-force__7",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: A side view of a horizontal wooden plank resting on two triangular supports, one under each end; end A on the left, end B on the right. A man stands on the plank one third of the way from A. Two upward arrows start at the supports under A and B; two downward arrows start on the plank, one under the man and one at the exact middle of the plank. LABELS (exactly these 6): \"R_A = 500 N\" -> line ends on the upward arrow at the left support A; \"R_B = 300 N\" -> line ends on the upward arrow at the right support B; \"man 600 N\" -> line ends on the downward arrow under the man, 2 m from A; \"weight 200 N\" -> line ends on the downward arrow at the centre of the plank; \"2 m\" -> line ends on a dimension line from end A to the man's arrow; \"6 m\" -> line ends on a dimension line along the full plank from A to B. FACTS THE PICTURE MUST OBEY: - The man is nearer A (one third of the way along), and the plank's weight arrow is at the exact middle. - R_A is longer than R_B, because the support nearer the man pushes up harder; total up (800 N) equals total down (800 N). - The two reaction arrows point up from the supports; the two load arrows point straight down. - Exactly four force arrows. AVOID: The most likely mistake is putting the man nearer B or making R_B the larger reaction; the man is 2 m from A, so the reaction at A is the larger one. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "R_A = 500 N",
+   "R_B = 300 N",
+   "man 600 N",
+   "weight 200 N",
+   "2 m",
+   "6 m"
+  ],
+  "facts": [
+   "The man is nearer A (one third of the way along), and the plank's weight arrow is at the exact middle.",
+   "R_A is longer than R_B, because the support nearer the man pushes up harder; total up (800 N) equals total down (800 N).",
+   "The two reaction arrows point up from the supports; the two load arrows point straight down.",
+   "Exactly four force arrows."
+  ]
+ },
+ {
+  "id": "physics__work-energy-power__2",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: A mango tree on the left; beside it, the same mango is shown at three positions on one vertical line as it falls: at the branch (top), exactly halfway down, and just above the ground. A vertical double-headed arrow on the right spans from the ground to the top mango. The top mango has no arrow; the middle mango has a medium downward arrow; the bottom mango has a long downward arrow. LABELS (exactly these 5): \"all P.E. (mgh)\" -> line ends on the mango at the top, on the branch; \"half P.E., half K.E.\" -> line ends on the mango halfway down; \"all K.E. (½mv²)\" -> line ends on the mango just above the ground; \"h\" -> line ends on the vertical double-headed arrow from the ground to the top mango; \"v = √(2gh)\" -> line ends on the long downward arrow on the bottom mango. FACTS THE PICTURE MUST OBEY: - The mango falls straight down; all three positions are on one vertical line. - The downward velocity arrows grow as it falls: none at the top, medium halfway, longest at the bottom. - The middle mango is at exactly half the height of the top one. - Exactly three mangoes in the falling line. AVOID: The most likely mistake is making the velocity arrows the same length or shrinking as the mango falls; P.E. turns into K.E., so the mango speeds up all the way down. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "all P.E. (mgh)",
+   "half P.E., half K.E.",
+   "all K.E. (½mv²)",
+   "h",
+   "v = √(2gh)"
+  ],
+  "facts": [
+   "The mango falls straight down; all three positions are on one vertical line.",
+   "The downward velocity arrows grow as it falls: none at the top, medium halfway, longest at the bottom.",
+   "The middle mango is at exactly half the height of the top one.",
+   "Exactly three mangoes in the falling line."
+  ]
+ },
+ {
+  "id": "physics__work-energy-power__7",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: A cross-section: green Nigerian land at the bottom with a gas flare stack on the right, a shaded grey-blue band of atmosphere across the middle, the Sun in the top-left corner and dark space at the top. Two straight yellow arrows go from the Sun down through the band to the ground. Three wavy red arrows rise from the ground: one passes up through the band into space, two turn back down at the band towards the ground. Smoke from the flare rises into the band. LABELS (exactly these 5): \"short-wave sunlight\" -> line ends on the straight yellow arrows; \"greenhouse gases (CO₂, CH₄)\" -> line ends on the shaded atmospheric band; \"infrared from earth\" -> line ends on a wavy red arrow rising from the ground; \"heat trapped\" -> line ends on a red arrow turning back down at the band; \"gas flare\" -> line ends on the flare stack with its flame and smoke. FACTS THE PICTURE MUST OBEY: - The yellow sunlight arrows are straight and pass right through the band to the ground; they are not turned back. - The red infrared arrows are wavy and start at the ground going up; one escapes to space and two are sent back down. - Exactly 2 yellow arrows and 3 red arrows. - The flare smoke rises into the greenhouse-gas band. AVOID: The most likely mistake is showing the incoming sunlight bouncing off the gas layer; sunlight passes through, and it is the outgoing infrared from the warm ground that is trapped. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "short-wave sunlight",
+   "greenhouse gases (CO₂, CH₄)",
+   "infrared from earth",
+   "heat trapped",
+   "gas flare"
+  ],
+  "facts": [
+   "The yellow sunlight arrows are straight and pass right through the band to the ground; they are not turned back.",
+   "The red infrared arrows are wavy and start at the ground going up; one escapes to space and two are sent back down.",
+   "Exactly 2 yellow arrows and 3 red arrows.",
+   "The flare smoke rises into the greenhouse-gas band."
+  ]
+ },
+ {
+  "id": "physics__friction__0",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two side-by-side panels. LEFT: a magnified close-up of where two surfaces meet, both edges drawn as jagged tiny hills and valleys that interlock. RIGHT: a rectangular wooden block on a level floor with exactly four arrows: one straight down from the block's centre, one straight up from the middle of the block's bottom face, one on its left side pointing right, and one along the bottom edge where the block touches the floor pointing left. LABELS (exactly these 5): \"irregularities interlock\" -> line ends on the jagged interlocking edges in the left panel; \"Weight mg\" -> line ends on the downward arrow from the block's centre; \"Normal reaction R\" -> line ends on the upward arrow from the bottom of the block; \"Applied force P\" -> line ends on the right-pointing arrow; \"Friction F\" -> line ends on the left-pointing arrow along the floor contact. FACTS THE PICTURE MUST OBEY: - Friction points LEFT, opposite to the applied force P, and lies along the surface of contact. - The normal reaction is perpendicular to the floor (straight up) and the same length as the weight arrow. - The weight arrow points straight down from the block's centre. - Exactly four arrows on the block. AVOID: The most likely mistake is drawing friction pointing the same way as the applied force; friction opposes the attempted motion, so it points left when P points right. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "irregularities interlock",
+   "Weight mg",
+   "Normal reaction R",
+   "Applied force P",
+   "Friction F"
+  ],
+  "facts": [
+   "Friction points LEFT, opposite to the applied force P, and lies along the surface of contact.",
+   "The normal reaction is perpendicular to the floor (straight up) and the same length as the weight arrow.",
+   "The weight arrow points straight down from the block's centre.",
+   "Exactly four arrows on the block."
+  ]
+ },
+ {
+  "id": "physics__friction__5",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two side-by-side panels with the same wooden crate on a concrete floor and a right-pointing push arrow on its left side. LEFT: the crate sits flat on the floor, its whole bottom touching it, with a long left-pointing arrow at the contact. RIGHT: the crate rests on exactly 3 round wooden log rollers lying across under it, with a short left-pointing arrow where a roller touches the floor and small curved arrows on the rollers showing they turn. LABELS (exactly these 4): \"sliding: large friction\" -> line ends on the long left arrow at the crate-floor contact in the left panel; \"rollers\" -> line ends on the round logs under the crate in the right panel; \"rolling: small friction\" -> line ends on the short left arrow where a roller touches the floor; \"push\" -> line ends on the right-pointing arrow on the crate in the left panel. FACTS THE PICTURE MUST OBEY: - The rollers are round cylinders lying on their sides, parallel to each other, at right angles to the push; exactly 3 rollers. - The friction arrow in the left panel is clearly longer than the one in the right panel; both point left, opposite to the push. - In the right panel the crate touches only the tops of the rollers, not the floor. - The curved arrows show the rollers turning clockwise as the crate moves right. AVOID: The most likely mistake is drawing the rollers as square blocks or standing on end, which would slide instead of roll; they must be round logs lying across, changing sliding into rolling. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "sliding: large friction",
+   "rollers",
+   "rolling: small friction",
+   "push"
+  ],
+  "facts": [
+   "The rollers are round cylinders lying on their sides, parallel to each other, at right angles to the push; exactly 3 rollers.",
+   "The friction arrow in the left panel is clearly longer than the one in the right panel; both point left, opposite to the push.",
+   "In the right panel the crate touches only the tops of the rollers, not the floor.",
+   "The curved arrows show the rollers turning clockwise as the crate moves right."
+  ]
+ },
+ {
+  "id": "physics__simple-machines__1",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: A side view of a long iron crowbar (lever) resting on a small stone pivot on the ground. The short end on the left is under a large boulder; the long end on the right is pushed down by a hand. The pivot is close to the boulder: the right arm is four times as long as the left arm. A dashed arc at the right end shows it moving down a long way; a small dashed arc at the left end shows the boulder rising a little. LABELS (exactly these 6): \"effort E = 200 N\" -> line ends on the downward arrow at the hand on the long right end; \"load L = 600 N\" -> line ends on the boulder on the short left end; \"pivot\" -> line ends on the small stone under the bar near the boulder; \"effort moves 8 cm\" -> line ends on the long dashed arc at the right end; \"load rises 2 cm\" -> line ends on the short dashed arc at the left end; \"MA = 3, VR = 4\" -> line ends on a small note beside the bar, above the pivot. FACTS THE PICTURE MUST OBEY: - The pivot is much nearer the load: effort arm 4 parts, load arm 1 part. - The effort arrow points down at the right end; the boulder end moves up. - The effort's dashed arc is four times longer than the load's dashed arc. - MA (3) is less than VR (4) because some work is wasted; efficiency 75%. AVOID: The most likely mistake is putting the pivot in the middle or nearer the hand; the pivot must be close to the boulder so a small effort moving far lifts a big load a short way. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "effort E = 200 N",
+   "load L = 600 N",
+   "pivot",
+   "effort moves 8 cm",
+   "load rises 2 cm",
+   "MA = 3, VR = 4"
+  ],
+  "facts": [
+   "The pivot is much nearer the load: effort arm 4 parts, load arm 1 part.",
+   "The effort arrow points down at the right end; the boulder end moves up.",
+   "The effort's dashed arc is four times longer than the load's dashed arc.",
+   "MA (3) is less than VR (4) because some work is wasted; efficiency 75%."
+  ]
+ },
+ {
+  "id": "physics__simple-machines__6",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: A side view of a car screw jack under the edge of a car. A vertical threaded steel screw rises from the jack's base to a pad touching the car's underside. A straight horizontal tommy bar sticks out from the top of the jack to the right, with a hand gripping its far end. A dotted horizontal circle, centred on the screw, passes through the hand to show its path. A small double-headed arrow sits between two neighbouring threads on the screw. LABELS (exactly these 5): \"pitch p\" -> line ends on the small double-headed arrow between two neighbouring threads; \"tommy bar length r\" -> line ends on the tommy bar from the screw axis to the hand; \"effort moves 2πr\" -> line ends on the dotted circle traced by the hand; \"load rises p\" -> line ends on an upward arrow at the pad under the car; \"VR = 2πr / p\" -> line ends on a small note beside the jack base. FACTS THE PICTURE MUST OBEY: - The pitch arrow runs along the screw's length (vertical), between one thread crest and the very next crest, not across the screw's width. - The tommy bar is horizontal and at right angles to the vertical screw; r is measured from the screw's axis to the hand. - The dotted circle is horizontal and centred on the screw axis. - The load arrow at the car points straight up. AVOID: The most likely mistake is marking the pitch across the screw's width or across several threads; pitch is the distance between two neighbouring threads along the screw. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "pitch p",
+   "tommy bar length r",
+   "effort moves 2πr",
+   "load rises p",
+   "VR = 2πr / p"
+  ],
+  "facts": [
+   "The pitch arrow runs along the screw's length (vertical), between one thread crest and the very next crest, not across the screw's width.",
+   "The tommy bar is horizontal and at right angles to the vertical screw; r is measured from the screw's axis to the hand.",
+   "The dotted circle is horizontal and centred on the screw axis.",
+   "The load arrow at the car points straight up."
+  ]
+ },
+ {
+  "id": "physics__elasticity__3",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: A long thin steel wire hangs vertically from a fixed clamp at the ceiling, with a slotted mass hanging at its lower end and a downward arrow under the mass. A short dashed horizontal tick marks where the wire's lower end was before loading; the stretched end is a little below it. To the right, a circular magnified callout shows the wire's round cross-section with one radius line drawn. LABELS (exactly these 5): \"original length L\" -> line ends on a long bracket from the clamp down to the dashed tick; \"extension e\" -> line ends on a short bracket from the dashed tick to the stretched end; \"F\" -> line ends on the downward arrow under the mass; \"area A = πr²\" -> line ends on the circular cross-section in the callout; \"fixed support\" -> line ends on the clamp at the ceiling. FACTS THE PICTURE MUST OBEY: - The L bracket stops at the dashed tick (the original end); the e bracket starts there and is much shorter than L. - The force arrow points straight down along the wire. - The callout shows a solid filled circle (the wire's end face), with its radius r drawn from centre to edge. - Stress = F/A and strain = e/L; strain has no unit. AVOID: The most likely mistake is drawing the length bracket to include the extension, or making the extension almost as long as the wire; L is the unstretched length and e is a small extra bit at the bottom. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "original length L",
+   "extension e",
+   "F",
+   "area A = πr²",
+   "fixed support"
+  ],
+  "facts": [
+   "The L bracket stops at the dashed tick (the original end); the e bracket starts there and is much shorter than L.",
+   "The force arrow points straight down along the wire.",
+   "The callout shows a solid filled circle (the wire's end face), with its radius r drawn from centre to edge.",
+   "Stress = F/A and strain = e/L; strain has no unit."
+  ]
+ },
+ {
+  "id": "physics__pressure-liquids-at__1",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two side-by-side panels with the same tin can. LEFT: the can, open at the top, sits on a lit gas stove with a little water boiling inside and steam rising out of its open mouth. RIGHT: the same can, now off the stove and tightly capped, with cold water poured over it from a jug; its sides are crushed inward. Exactly 4 short arrows outside the crushed can point inward at it, one from each side, top and bottom. LABELS (exactly these 5): \"steam drives out air\" -> line ends on the steam rising from the open mouth in the left panel; \"cap closed\" -> line ends on the cap on the can in the right panel; \"cold water\" -> line ends on the water pouring from the jug onto the can; \"atmospheric pressure\" -> line ends on one of the inward-pointing arrows; \"low pressure inside\" -> line ends on the inside of the crushed can. FACTS THE PICTURE MUST OBEY: - In the left panel the can is open and has no cap; in the right panel it is capped and off the flame. - All 4 arrows point INTO the can from outside. - The crushed can is dented inward, not bulging or burst open. - The steam inside condenses, so the inside pressure is lower than the outside air pressure. AVOID: The most likely mistake is drawing the can bulging or bursting outward with arrows pointing out; the can is crushed inward because the air outside pushes harder. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "steam drives out air",
+   "cap closed",
+   "cold water",
+   "atmospheric pressure",
+   "low pressure inside"
+  ],
+  "facts": [
+   "In the left panel the can is open and has no cap; in the right panel it is capped and off the flame.",
+   "All 4 arrows point INTO the can from outside.",
+   "The crushed can is dented inward, not bulging or burst open.",
+   "The steam inside condenses, so the inside pressure is lower than the outside air pressure."
+  ]
+ },
+ {
+  "id": "physics__pressure-liquids-at__6",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: A row of three identical small glass density bottles standing on a bench, each with the same ground-glass stopper that has a thin vertical hole down its middle. LEFT bottle: empty and dry. MIDDLE bottle: completely full of clear water. RIGHT bottle: completely full of a yellow liquid (kerosene). A magnified callout shows one stopper's fine hole. LABELS (exactly these 5): \"empty: m₁\" -> line ends on the left, empty bottle; \"full of water: m₂\" -> line ends on the middle bottle of clear water; \"full of liquid: m₃\" -> line ends on the right bottle of yellow liquid; \"fine bore: excess escapes\" -> line ends on the thin hole in the stopper in the callout; \"RD = (m₃ − m₁)/(m₂ − m₁)\" -> line ends on a small note under the row of bottles. FACTS THE PICTURE MUST OBEY: - All three bottles are exactly the same size and shape, so they hold the same volume. - The middle and right bottles are filled right to the top of the stopper's bore, with no air gap. - Each stopper has one thin vertical hole through its centre. - Exactly three bottles. AVOID: The most likely mistake is painting bottles of different sizes or only partly filled; the method works because each bottle holds the same fixed volume, full to the top of the stopper. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "empty: m₁",
+   "full of water: m₂",
+   "full of liquid: m₃",
+   "fine bore: excess escapes",
+   "RD = (m₃ − m₁)/(m₂ − m₁)"
+  ],
+  "facts": [
+   "All three bottles are exactly the same size and shape, so they hold the same volume.",
+   "The middle and right bottles are filled right to the top of the stopper's bore, with no air gap.",
+   "Each stopper has one thin vertical hole through its centre.",
+   "Exactly three bottles."
+  ]
+ },
+ {
+  "id": "physics__temperature-thermal__2",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two side-by-side panels. LEFT: a glass funnel in a retort stand filled with crushed melting ice, a thermometer standing in it with its bulb buried deep in the ice, and water dripping from the funnel stem into a beaker. RIGHT: a flask of boiling water on a burner, closed by a cork with a thermometer through it; the thermometer bulb is in the steam a little ABOVE the water surface, and a side tube near the top lets steam out. LABELS (exactly these 5): \"pure melting ice\" -> line ends on the crushed ice in the funnel; \"lower fixed point 0 °C\" -> line ends on the top of the mercury thread in the left thermometer; \"bulb in steam\" -> line ends on the thermometer bulb above the boiling water; \"steam out\" -> line ends on the side tube near the top of the flask; \"upper fixed point 100 °C\" -> line ends on the top of the mercury thread in the right thermometer. FACTS THE PICTURE MUST OBEY: - In the right panel the thermometer bulb does NOT touch the water; it sits in the steam just above the surface. - In the left panel the bulb is completely surrounded by ice, and melt water drips out of the funnel into the beaker. - The right thermometer's mercury thread is much longer than the left one's. - The thermometers have no painted numbers; values appear only in the labels. AVOID: The most likely mistake is dipping the thermometer bulb into the boiling water; for the steam point the bulb must be in the steam above the water, because impurities in the water raise its boiling point. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "pure melting ice",
+   "lower fixed point 0 °C",
+   "bulb in steam",
+   "steam out",
+   "upper fixed point 100 °C"
+  ],
+  "facts": [
+   "In the right panel the thermometer bulb does NOT touch the water; it sits in the steam just above the surface.",
+   "In the left panel the bulb is completely surrounded by ice, and melt water drips out of the funnel into the beaker.",
+   "The right thermometer's mercury thread is much longer than the left one's.",
+   "The thermometers have no painted numbers; values appear only in the labels."
+  ]
+ },
+ {
+  "id": "physics__temperature-thermal__7",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: A round-bottomed glass flask full of red liquid, closed by a cork with one long narrow glass tube rising straight up from it, standing on a tripod over a Bunsen flame. On the narrow tube there are three short horizontal marks: A in the middle, B a little below A, and C well above A, with the liquid now standing at C. A bracket beside the tube spans from A up to C. LABELS (exactly these 5): \"A: original level\" -> line ends on the middle mark on the tube; \"B: falls first\" -> line ends on the mark a little below A; \"C: final level\" -> line ends on the top mark, where the liquid now stands; \"apparent expansion\" -> line ends on the bracket from A to C; \"glass expands first\" -> line ends on the wall of the flask. FACTS THE PICTURE MUST OBEY: - Order on the tube from bottom to top: B, then A, then C. - B is only slightly below A; C is well above A. - The bracket for apparent expansion runs from A to C, not from B to C. - The flask is completely full of liquid up into the tube, with no air gap. AVOID: The most likely mistake is placing mark B above A; the level first falls a little below A because the glass expands before the liquid does, then rises to C. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "A: original level",
+   "B: falls first",
+   "C: final level",
+   "apparent expansion",
+   "glass expands first"
+  ],
+  "facts": [
+   "Order on the tube from bottom to top: B, then A, then C.",
+   "B is only slightly below A; C is well above A.",
+   "The bracket for apparent expansion runs from A to C, not from B to C.",
+   "The flask is completely full of liquid up into the tube, with no air gap."
+  ]
+ },
+ {
+  "id": "physics__gas-laws__3",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two side-by-side panels. LEFT: a round flask of dry air fully under water in a beaker on a tripod over a burner, with a thermometer in the water; a narrow tube from the flask leads to a U-tube of mercury. The left limb has a marked fixed line with the mercury at it; the right limb's mercury stands higher, and a double-headed arrow shows the difference. RIGHT: a plain sketch graph with pressure P up the side and temperature θ in °C along the bottom: a straight rising line, solid where measured, with a dashed extension going down to the left that meets the θ axis well to the left of the origin. LABELS (exactly these 6): \"air at constant volume\" -> line ends on the flask under water; \"fixed mark\" -> line ends on the line on the left limb where the mercury stands; \"h\" -> line ends on the double-headed arrow between the two mercury levels; \"P\" -> line ends on the vertical axis of the graph; \"θ (°C)\" -> line ends on the horizontal axis of the graph; \"−273 °C\" -> line ends on the point where the dashed extension meets the θ axis. FACTS THE PICTURE MUST OBEY: - The mercury in the left limb is exactly at the fixed mark (that keeps the volume constant); the right limb is higher by h. - The graph line is straight and slopes upward to the right; its dashed extension meets the θ axis to the LEFT of the origin, not at the origin. - The graph has no numbered ticks or grid; only the labels carry values. - The flask is completely under the water in the bath. AVOID: The most likely mistake is drawing the pressure–temperature line through the origin; on a °C axis it cuts the temperature axis at −273 °C, not at 0 °C. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "air at constant volume",
+   "fixed mark",
+   "h",
+   "P",
+   "θ (°C)",
+   "−273 °C"
+  ],
+  "facts": [
+   "The mercury in the left limb is exactly at the fixed mark (that keeps the volume constant); the right limb is higher by h.",
+   "The graph line is straight and slopes upward to the right; its dashed extension meets the θ axis to the LEFT of the origin, not at the origin.",
+   "The graph has no numbered ticks or grid; only the labels carry values.",
+   "The flask is completely under the water in the bath."
+  ]
+ },
+ {
+  "id": "physics__quantity-of-heat__0",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two side-by-side panels. LEFT: a small cup of steaming tea next to a large plastic bucket of warm water, each with a thermometer standing in it; the tea's thermometer has a longer red thread than the bucket's. RIGHT: a glowing red-hot metal block placed touching a blue-grey cold metal block on a bench, with one thick red arrow running from the hot block into the cold block. LABELS (exactly these 6): \"tea at 90 °C\" -> line ends on the thermometer in the cup of tea; \"bucket at 40 °C\" -> line ends on the thermometer in the bucket; \"more heat energy\" -> line ends on the water in the large bucket; \"hot block\" -> line ends on the red-hot block; \"cold block\" -> line ends on the blue-grey block; \"heat flows hot → cold\" -> line ends on the thick red arrow between the blocks. FACTS THE PICTURE MUST OBEY: - The cup is much smaller than the bucket; the cup has the higher temperature, the bucket holds more heat. - The tea thermometer's thread is longer than the bucket thermometer's thread. - The red arrow points FROM the hot block TO the cold block; the blocks touch. - There is exactly one arrow in the picture. AVOID: The most likely mistake is pointing the heat arrow from the cold block to the hot one; heat always flows from the higher temperature to the lower temperature. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "tea at 90 °C",
+   "bucket at 40 °C",
+   "more heat energy",
+   "hot block",
+   "cold block",
+   "heat flows hot → cold"
+  ],
+  "facts": [
+   "The cup is much smaller than the bucket; the cup has the higher temperature, the bucket holds more heat.",
+   "The tea thermometer's thread is longer than the bucket thermometer's thread.",
+   "The red arrow points FROM the hot block TO the cold block; the blocks touch.",
+   "There is exactly one arrow in the picture."
+  ]
+ },
+ {
+  "id": "physics__quantity-of-heat__5",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: One plain sketch graph on white with temperature up the side and time along the bottom, no numbers or grid. A smooth curve starts high at the top left, falls steeply at first, then more and more gently, levelling off just above a dashed horizontal line near the bottom. A steep short tangent touches the curve near its start and a gentle short tangent touches it near its end. A vertical double-headed arrow joins the curve to the dashed line partway along. LABELS (exactly these 6): \"temperature θ\" -> line ends on the vertical axis; \"time t\" -> line ends on the horizontal axis; \"room temperature θs\" -> line ends on the dashed horizontal line; \"large excess: fast cooling\" -> line ends on the steep tangent near the start of the curve; \"small excess: slow cooling\" -> line ends on the gentle tangent near the end of the curve; \"excess (θ − θs)\" -> line ends on the vertical double-headed arrow between curve and dashed line. FACTS THE PICTURE MUST OBEY: - The curve falls steeply first and then flattens; it is curved, not a straight line. - The curve approaches the dashed room-temperature line but never touches or crosses below it. - The excess arrow is vertical and runs from the curve down to the dashed line, not to the time axis. - No numbers or tick marks on either axis. AVOID: The most likely mistake is letting the curve drop to the time axis or below room temperature; a cooling body only approaches room temperature and never goes colder than its surroundings. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "temperature θ",
+   "time t",
+   "room temperature θs",
+   "large excess: fast cooling",
+   "small excess: slow cooling",
+   "excess (θ − θs)"
+  ],
+  "facts": [
+   "The curve falls steeply first and then flattens; it is curved, not a straight line.",
+   "The curve approaches the dashed room-temperature line but never touches or crosses below it.",
+   "The excess arrow is vertical and runs from the curve down to the dashed line, not to the time axis.",
+   "No numbers or tick marks on either axis."
+  ]
+ },
+ {
+  "id": "physics__change-of-state-vapo__4",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two side-by-side panels. LEFT: a shallow open bowl of water on a table, no flame, with a thermometer in it and a breeze arrow blowing across the top; exactly 3 small arrows leave from the water's top surface going up, and the water has no bubbles. RIGHT: a cooking pot of water on a gas flame with a thermometer in it; bubbles form at the bottom and all through the water, growing as they rise and bursting at the surface. LABELS (exactly these 5): \"evaporation: surface only\" -> line ends on the small arrows leaving the bowl's surface; \"breeze\" -> line ends on the arrow blowing across the bowl; \"any temperature (30 °C)\" -> line ends on the thermometer in the bowl; \"boiling: bubbles throughout\" -> line ends on the bubbles inside the pot; \"fixed point (100 °C)\" -> line ends on the thermometer in the pot. FACTS THE PICTURE MUST OBEY: - The bowl has no flame and no bubbles; vapour leaves only from its top surface. - In the pot, bubbles appear deep inside the water, including at the bottom, not only at the surface. - The pot's thermometer thread is much longer than the bowl's. - Exactly 3 small arrows leave the bowl's surface. AVOID: The most likely mistake is painting bubbles in the evaporating bowl; evaporation happens only at the surface with no bubbles, while bubbles throughout the liquid mean boiling. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "evaporation: surface only",
+   "breeze",
+   "any temperature (30 °C)",
+   "boiling: bubbles throughout",
+   "fixed point (100 °C)"
+  ],
+  "facts": [
+   "The bowl has no flame and no bubbles; vapour leaves only from its top surface.",
+   "In the pot, bubbles appear deep inside the water, including at the bottom, not only at the surface.",
+   "The pot's thermometer thread is much longer than the bowl's.",
+   "Exactly 3 small arrows leave the bowl's surface."
+  ]
+ },
+ {
+  "id": "physics__change-of-state-vapo__9",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two identical tall glass tubes standing upright side by side, closed at the top, with their open lower ends dipping into one shared trough of mercury. LEFT tube: a tall silver mercury column with an empty clear space above it at the top. RIGHT tube: a shorter mercury column, with a thin layer of water floating on top of the mercury and a clear space above it. A bracket at the top on the right side spans from the top of the left mercury column level down to the top of the right mercury column. LABELS (exactly these 6): \"Torricelli vacuum\" -> line ends on the empty space at the top of the left tube; \"H = 760 mm\" -> line ends on a vertical arrow from the trough's mercury surface to the top of the left column; \"water layer\" -> line ends on the thin water layer on the right mercury column; \"saturated vapour\" -> line ends on the space above the water layer in the right tube; \"h = 728 mm\" -> line ends on a vertical arrow from the trough's mercury surface to the top of the right column; \"S.V.P. = H − h = 32 mmHg\" -> line ends on the bracket between the two mercury tops. FACTS THE PICTURE MUST OBEY: - The right mercury column is shorter than the left one; both stand in the same trough. - The water layer floats ON TOP of the mercury in the right tube, because water is less dense than mercury. - Both heights are measured from the mercury surface in the trough to the top of each column. - Both tubes are vertical and the same width. AVOID: The most likely mistake is making the right column taller or putting the water at the bottom of the tube; the vapour pushes the mercury down, and the water floats on the mercury. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "Torricelli vacuum",
+   "H = 760 mm",
+   "water layer",
+   "saturated vapour",
+   "h = 728 mm",
+   "S.V.P. = H − h = 32 mmHg"
+  ],
+  "facts": [
+   "The right mercury column is shorter than the left one; both stand in the same trough.",
+   "The water layer floats ON TOP of the mercury in the right tube, because water is less dense than mercury.",
+   "Both heights are measured from the mercury surface in the trough to the top of each column.",
+   "Both tubes are vertical and the same width."
+  ]
+ },
+ {
+  "id": "physics__kinetic-theory__1",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: One single row of three equal square boxes (one picture, read left to right). LEFT box: many equal circles packed in neat touching rows filling the box. MIDDLE box: equal circles touching but jumbled, filling only the bottom half of the box with a flat top surface. RIGHT box: exactly 4 equal circles far apart across the whole box, each with one straight arrow in a different direction. A long arrow under the row points right. LABELS (exactly these 4): \"solid: vibrate in place\" -> line ends on the neat rows of circles in the left box; \"liquid: slide past\" -> line ends on the jumbled circles in the middle box; \"gas: fast, random\" -> line ends on the widely spaced circles in the right box; \"spacing increases\" -> line ends on the long arrow under the boxes. FACTS THE PICTURE MUST OBEY: - All circles in all three boxes are the same size: the molecules do not change size, only their spacing and motion. - The gas box has exactly 4 circles spread over the whole box, each with a straight arrow; the liquid fills only the bottom of its box. - The solid circles sit in a regular grid touching each other; the liquid circles touch but are not in rows. - The arrow under the boxes points from solid towards gas. AVOID: The most likely mistake is drawing smaller or larger particles in different states; the molecules are identical, and only their spacing and movement change from solid to liquid to gas. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "solid: vibrate in place",
+   "liquid: slide past",
+   "gas: fast, random",
+   "spacing increases"
+  ],
+  "facts": [
+   "All circles in all three boxes are the same size: the molecules do not change size, only their spacing and motion.",
+   "The gas box has exactly 4 circles spread over the whole box, each with a straight arrow; the liquid fills only the bottom of its box.",
+   "The solid circles sit in a regular grid touching each other; the liquid circles touch but are not in rows.",
+   "The arrow under the boxes points from solid towards gas."
+  ]
+ },
+ {
+  "id": "physics__kinetic-theory__6",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two side-by-side panels. LEFT: a wide dish of water with three vertical glass tubes of clearly different widths dipped in it; water rises inside each tube above the outside water level, lowest in the widest tube and highest in the narrowest. RIGHT: a dish of mercury with one narrow glass tube dipped in it; the mercury inside the tube stands BELOW the outside mercury level. LABELS (exactly these 5): \"narrower tube, higher rise\" -> line ends on the water column in the narrowest tube; \"h\" -> line ends on a vertical double-headed arrow from the outside water level to the meniscus in the narrowest tube; \"concave meniscus\" -> line ends on the top water surface in the widest tube; \"mercury: capillary fall\" -> line ends on the mercury level inside the tube in the right panel; \"convex meniscus\" -> line ends on the curved top of the mercury inside the tube. FACTS THE PICTURE MUST OBEY: - The narrowest tube has the highest water rise, the widest tube the lowest; all three rise above the outside level. - Water surfaces in the tubes curve DOWN in the middle (concave); the mercury surface in the tube bulges UP (convex). - The mercury inside the tube is lower than the mercury outside. - Exactly three tubes in the water dish and one in the mercury dish. AVOID: The most likely mistake is giving the widest tube the highest rise or showing mercury rising; the rise is greatest in the narrowest tube and mercury is depressed below the outside level. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "narrower tube, higher rise",
+   "h",
+   "concave meniscus",
+   "mercury: capillary fall",
+   "convex meniscus"
+  ],
+  "facts": [
+   "The narrowest tube has the highest water rise, the widest tube the lowest; all three rise above the outside level.",
+   "Water surfaces in the tubes curve DOWN in the middle (concave); the mercury surface in the tube bulges UP (convex).",
+   "The mercury inside the tube is lower than the mercury outside.",
+   "Exactly three tubes in the water dish and one in the mercury dish."
+  ]
+ },
+ {
+  "id": "physics__heat-transfer__1",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: A side view of a rectangular metal tank of boiling water on a flame, steam rising. Exactly four horizontal rods of equal length and thickness stick out from one side wall at four different heights. Each rod is coated with wax; the wax has melted (shown darker and glossy) from the tank wall outward, for a long distance on the top rod, less on the second, less again on the third, and hardly at all on the bottom rod. LABELS (exactly these 6): \"copper\" -> line ends on the top rod; \"aluminium\" -> line ends on the second rod; \"iron\" -> line ends on the third rod; \"glass\" -> line ends on the bottom rod; \"melted wax\" -> line ends on the darker melted part on the copper rod; \"boiling water\" -> line ends on the water in the tank. FACTS THE PICTURE MUST OBEY: - The melted part of every rod starts at the tank wall and extends outward; the free outer ends are still unmelted. - Melted lengths decrease from top to bottom: copper longest, then aluminium, then iron, glass almost none. - All four rods are the same length and thickness and pass through the same tank wall. - Exactly four rods. AVOID: The most likely mistake is melting the wax from the rods' outer free ends or in the wrong order; heat is conducted outward from the hot tank, so the wax melts farthest along copper and least along glass. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "copper",
+   "aluminium",
+   "iron",
+   "glass",
+   "melted wax",
+   "boiling water"
+  ],
+  "facts": [
+   "The melted part of every rod starts at the tank wall and extends outward; the free outer ends are still unmelted.",
+   "Melted lengths decrease from top to bottom: copper longest, then aluminium, then iron, glass almost none.",
+   "All four rods are the same length and thickness and pass through the same tank wall.",
+   "Exactly four rods."
+  ]
+ },
+ {
+  "id": "physics__heat-transfer__6",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: A wide scene: a bright yellow Sun on the left edge, the curved edge of the Earth with a small person standing on it on the right edge, and a broad black empty region of space between them with nothing in it. Exactly 3 parallel red wavy arrows run straight from the Sun across the black space to the Earth. LABELS (exactly these 5): \"Sun\" -> line ends on the yellow Sun; \"space (vacuum): no particles\" -> line ends on the empty black region between Sun and Earth; \"infrared radiation\" -> line ends on the middle red wavy arrow; \"3 × 10⁸ m/s\" -> line ends on the arrowhead of the top red arrow; \"Earth\" -> line ends on the curved Earth surface. FACTS THE PICTURE MUST OBEY: - All 3 arrows point FROM the Sun TO the Earth and travel in straight lines (wavy but not bending off course). - The space between Sun and Earth is completely empty: no air, clouds, smoke or particles. - Exactly 3 arrows. - No convection loops or rising currents are drawn. AVOID: The most likely mistake is filling the space with air, clouds or particles; radiation needs no medium and crosses a vacuum. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "Sun",
+   "space (vacuum): no particles",
+   "infrared radiation",
+   "3 × 10⁸ m/s",
+   "Earth"
+  ],
+  "facts": [
+   "All 3 arrows point FROM the Sun TO the Earth and travel in straight lines (wavy but not bending off course).",
+   "The space between Sun and Earth is completely empty: no air, clouds, smoke or particles.",
+   "Exactly 3 arrows.",
+   "No convection loops or rising currents are drawn."
+  ]
+ },
+ {
+  "id": "physics__waves__1",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: One plain sketch graph on white: displacement up the side, distance along the bottom, with the horizontal axis through the middle as the rest line. A smooth sine wave showing exactly two full wavelengths (2 crests and 2 troughs) runs along the axis. A horizontal double-headed arrow joins the first crest to the second crest; a vertical arrow runs from the axis up to a crest; a vertical double-headed arrow runs from a crest down to the level of the next trough. LABELS (exactly these 5): \"displacement y\" -> line ends on the vertical axis; \"distance x\" -> line ends on the horizontal axis; \"wavelength λ\" -> line ends on the horizontal arrow from crest to next crest; \"amplitude A\" -> line ends on the vertical arrow from the axis up to a crest; \"crest to trough = 2A\" -> line ends on the vertical double-headed arrow from crest to trough. FACTS THE PICTURE MUST OBEY: - The wave is symmetric about the horizontal axis: crests are as high above it as troughs are below it. - The amplitude arrow starts on the axis (rest position) and ends at a crest; it is half the crest-to-trough arrow. - The wavelength arrow spans from one crest to the very next crest. - No numbers or tick marks on the axes; exactly 2 crests and 2 troughs. AVOID: The most likely mistake is marking the amplitude from trough to crest; amplitude is measured from the rest line to a crest, and crest to trough is 2A. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "displacement y",
+   "distance x",
+   "wavelength λ",
+   "amplitude A",
+   "crest to trough = 2A"
+  ],
+  "facts": [
+   "The wave is symmetric about the horizontal axis: crests are as high above it as troughs are below it.",
+   "The amplitude arrow starts on the axis (rest position) and ends at a crest; it is half the crest-to-trough arrow.",
+   "The wavelength arrow spans from one crest to the very next crest.",
+   "No numbers or tick marks on the axes; exactly 2 crests and 2 troughs."
+  ]
+ },
+ {
+  "id": "physics__waves__6",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two horizontal slinky springs, one above the other, each held at its left end by a hand, with a plain right-pointing travel arrow above each. TOP: the hand moves up and down (vertical double arrow at the hand) and the slinky forms a wavy shape with exactly 2 crests and 2 troughs. BOTTOM: the hand pushes and pulls along the spring (horizontal double arrow at the hand); the slinky stays straight, with exactly 2 regions of tightly bunched coils and 2 regions of widely spread coils, alternating. LABELS (exactly these 6): \"crest\" -> line ends on the first high point of the top slinky; \"trough\" -> line ends on the first low point of the top slinky; \"vibration ⟂ to travel\" -> line ends on a short vertical double arrow on one coil of the top slinky; \"compression\" -> line ends on the first bunched region of the bottom slinky; \"rarefaction\" -> line ends on the first spread-out region of the bottom slinky; \"vibration ∥ to travel\" -> line ends on a short horizontal double arrow on one coil of the bottom slinky. FACTS THE PICTURE MUST OBEY: - Both travel arrows point right, away from the hands. - The top hand's double arrow is vertical; the bottom hand's double arrow is horizontal, along the spring. - The bottom slinky stays in a straight line: no crests or troughs, only bunched and spread coils. - Exactly 2 crests and 2 troughs on top; exactly 2 compressions and 2 rarefactions below. AVOID: The most likely mistake is giving the longitudinal slinky an up-and-down wavy shape; in a longitudinal wave the coils move back and forth along the spring, so it stays straight with bunched and spread regions. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "crest",
+   "trough",
+   "vibration ⟂ to travel",
+   "compression",
+   "rarefaction",
+   "vibration ∥ to travel"
+  ],
+  "facts": [
+   "Both travel arrows point right, away from the hands.",
+   "The top hand's double arrow is vertical; the bottom hand's double arrow is horizontal, along the spring.",
+   "The bottom slinky stays in a straight line: no crests or troughs, only bunched and spread coils.",
+   "Exactly 2 crests and 2 troughs on top; exactly 2 compressions and 2 rarefactions below."
+  ]
+ },
+ {
+  "id": "physics__waves__11",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two side-by-side panels, each with three thin wave strips stacked vertically: a blue wave on top, an orange wave in the middle, and a thick black result wave at the bottom. All waves have the same wavelength and exactly 2 crests across the strip. LEFT: blue and orange crests line up exactly above each other, and the black result has crests in the same places, twice as tall. RIGHT: each blue crest sits exactly above an orange trough, and the black result is a flat straight line. LABELS (exactly these 4): \"crest on crest\" -> line ends on a blue crest and the orange crest directly below it in the left panel; \"constructive\" -> line ends on the tall black result wave in the left panel; \"crest on trough\" -> line ends on a blue crest and the orange trough directly below it in the right panel; \"destructive\" -> line ends on the flat black line in the right panel. FACTS THE PICTURE MUST OBEY: - In each panel the blue and orange waves have equal size (amplitude) and equal wavelength. - Left result: same wavelength, crests in the same positions, amplitude doubled. - Right result: a completely flat line, because equal crests and troughs cancel. - No numbers or grid. AVOID: The most likely mistake is misaligning the waves or drawing a small leftover wave in the destructive panel; crest sits exactly on crest on the left, crest exactly on trough on the right, and the right result is flat. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "crest on crest",
+   "constructive",
+   "crest on trough",
+   "destructive"
+  ],
+  "facts": [
+   "In each panel the blue and orange waves have equal size (amplitude) and equal wavelength.",
+   "Left result: same wavelength, crests in the same positions, amplitude doubled.",
+   "Right result: a completely flat line, because equal crests and troughs cancel.",
+   "No numbers or grid."
+  ]
+ },
+ {
+  "id": "physics__sound-waves__2",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: A side view of a Nigerian boy standing on flat open ground on the left, facing a tall, wide rock face on the right, with his hands cupped round his mouth. A solid horizontal arrow runs from the boy to the rock face; just below it, a dashed horizontal arrow runs from the rock face back to the boy. Under both, a double-headed arrow on the ground spans from the boy to the foot of the rock face. LABELS (exactly these 5): \"original sound\" -> line ends on the solid arrow pointing towards the rock; \"echo\" -> line ends on the dashed arrow pointing back to the boy; \"d = 136 m\" -> line ends on the double-headed arrow on the ground; \"total path = 2d\" -> line ends on the pair of arrows, as a bracket beside them; \"large hard reflector\" -> line ends on the rock face. FACTS THE PICTURE MUST OBEY: - The solid arrow points right, from the boy to the rock; the dashed echo arrow points left, from the rock back to the boy. - d is the distance from the boy to the rock face only (one way); the sound travels 2d in total. - The rock face is tall, wide and vertical. - Exactly two sound arrows. AVOID: The most likely mistake is pointing both arrows the same way; the sound goes to the rock and the echo comes back, so the total path is twice the distance. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "original sound",
+   "echo",
+   "d = 136 m",
+   "total path = 2d",
+   "large hard reflector"
+  ],
+  "facts": [
+   "The solid arrow points right, from the boy to the rock; the dashed echo arrow points left, from the rock back to the boy.",
+   "d is the distance from the boy to the rock face only (one way); the sound travels 2d in total.",
+   "The rock face is tall, wide and vertical.",
+   "Exactly two sound arrows."
+  ]
+ },
+ {
+  "id": "physics__sound-waves__7",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two identical horizontal wires stretched between two wooden bridges, one above the other, the same length. TOP wire: one loop, drawn as a solid curve and its dashed mirror image meeting at the two bridges. BOTTOM wire: two equal loops, with the curves meeting at the two bridges and again exactly at the middle of the wire. LABELS (exactly these 6): \"fundamental: L = λ/2\" -> line ends on the single loop on the top wire; \"1st overtone: L = λ\" -> line ends on the two loops on the bottom wire; \"node N\" -> line ends on the crossing point at the middle of the bottom wire; \"antinode A\" -> line ends on the widest part of the top loop; \"bridge\" -> line ends on the left bridge of the top wire; \"L\" -> line ends on a double-headed arrow between the two bridges under the bottom wire. FACTS THE PICTURE MUST OBEY: - Both ends of each wire, at the bridges, are nodes: the loops pinch to zero there. - Top wire: exactly 1 loop; bottom wire: exactly 2 equal loops with a node exactly halfway. - Each loop is a solid curve with a matching dashed curve on the other side of the wire, meeting at the nodes. - The two wires are the same length. AVOID: The most likely mistake is drawing a travelling sine wave whose ends do not sit at the bridges; the fixed ends are always nodes, and the loops pinch to zero at each bridge. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "fundamental: L = λ/2",
+   "1st overtone: L = λ",
+   "node N",
+   "antinode A",
+   "bridge",
+   "L"
+  ],
+  "facts": [
+   "Both ends of each wire, at the bridges, are nodes: the loops pinch to zero there.",
+   "Top wire: exactly 1 loop; bottom wire: exactly 2 equal loops with a node exactly halfway.",
+   "Each loop is a solid curve with a matching dashed curve on the other side of the wire, meeting at the nodes.",
+   "The two wires are the same length."
+  ]
+ },
+ {
+  "id": "physics__light-energy__2",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two side-by-side panels with the same bench set-up: a lit candle on the left, three upright cardboards each with one small hole at the same height, and an eye on the right. LEFT: the three holes are in a straight line and a dashed straight line runs from the flame through all three holes to the eye. RIGHT: the middle cardboard is shifted sideways so its hole is out of line, and the dashed line from the flame stops at the middle card. LABELS (exactly these 5): \"candle flame\" -> line ends on the flame in the left panel; \"holes in line\" -> line ends on the hole in the middle card of the left panel; \"flame seen\" -> line ends on the eye in the left panel; \"middle card shifted\" -> line ends on the shifted middle card in the right panel; \"flame not seen\" -> line ends on the eye in the right panel. FACTS THE PICTURE MUST OBEY: - Exactly 3 cardboards in each panel. - In the left panel the dashed light line is one straight line through all three holes. - In the right panel the light line ends at the shifted middle card and does not bend round it. - The candle and eye are at the same height as the holes. AVOID: The most likely mistake is drawing light bending round the shifted card to the eye; light travels in straight lines, so when the holes are out of line the flame is not seen. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "candle flame",
+   "holes in line",
+   "flame seen",
+   "middle card shifted",
+   "flame not seen"
+  ],
+  "facts": [
+   "Exactly 3 cardboards in each panel.",
+   "In the left panel the dashed light line is one straight line through all three holes.",
+   "In the right panel the light line ends at the shifted middle card and does not bend round it.",
+   "The candle and eye are at the same height as the holes."
+  ]
+ },
+ {
+  "id": "physics__reflection-of-light__0",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: A flat plane mirror drawn as a thick horizontal line with short diagonal hatch marks on its underside (the back). At its centre, point O, a dashed vertical line rises at 90° to the mirror. One straight ray with an arrowhead comes down from the upper left to O; a second straight ray with an arrowhead leaves O going up to the upper right, mirror-symmetric about the dashed line. LABELS (exactly these 6): \"incident ray\" -> line ends on the ray coming down from the upper left; \"reflected ray\" -> line ends on the ray going up to the upper right; \"normal\" -> line ends on the dashed vertical line; \"point of incidence O\" -> line ends on the point where the rays meet the mirror; \"i\" -> line ends on the angle between the incident ray and the dashed normal; \"r\" -> line ends on the angle between the reflected ray and the dashed normal. FACTS THE PICTURE MUST OBEY: - Angles i and r are measured from the dashed normal, not from the mirror surface, and are equal. - The incident arrowhead points towards O; the reflected arrowhead points away from O. - The normal is exactly perpendicular to the mirror at O. - The hatch marks are on the underside (back) of the mirror, on the side away from the rays. AVOID: The most likely mistake is marking the angles between the rays and the mirror surface; the angles of incidence and reflection are measured from the normal. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "incident ray",
+   "reflected ray",
+   "normal",
+   "point of incidence O",
+   "i",
+   "r"
+  ],
+  "facts": [
+   "Angles i and r are measured from the dashed normal, not from the mirror surface, and are equal.",
+   "The incident arrowhead points towards O; the reflected arrowhead points away from O.",
+   "The normal is exactly perpendicular to the mirror at O.",
+   "The hatch marks are on the underside (back) of the mirror, on the side away from the rays."
+  ]
+ },
+ {
+  "id": "physics__reflection-of-light__5",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: One concave mirror ray diagram. A horizontal principal axis runs across; a concave mirror stands upright on the right, its hollow side facing left. Points C and F lie on the axis to the left of the mirror, with F halfway between C and the mirror's pole P. An upright object arrow stands on the axis to the LEFT of C. Two solid rays leave the object's tip: one parallel to the axis, which reflects back through F; one through F, which reflects back parallel to the axis. They cross below the axis between C and F, where a small upside-down image arrow stands on the axis. LABELS (exactly these 5): \"C\" -> line ends on the centre of curvature on the axis; \"F\" -> line ends on the principal focus on the axis; \"P\" -> line ends on the pole, where the axis meets the mirror; \"object\" -> line ends on the upright arrow beyond C; \"real, inverted, diminished\" -> line ends on the small upside-down image arrow between C and F. FACTS THE PICTURE MUST OBEY: - F is exactly halfway between C and P. - Ray arrowheads point towards the mirror on the way in and away from it after reflection; all rays are solid (real). - The image is between C and F, below the axis, upside down and smaller than the object. - Exactly two rays. AVOID: The most likely mistake is drawing the image upright or beyond C; for an object beyond C the reflected rays cross between C and F to give a real, inverted, smaller image. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "C",
+   "F",
+   "P",
+   "object",
+   "real, inverted, diminished"
+  ],
+  "facts": [
+   "F is exactly halfway between C and P.",
+   "Ray arrowheads point towards the mirror on the way in and away from it after reflection; all rays are solid (real).",
+   "The image is between C and F, below the axis, upside down and smaller than the object.",
+   "Exactly two rays."
+  ]
+ },
+ {
+  "id": "physics__refraction-of-light__1",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two stacked horizontal layers: pale blue water on top and pale grey glass below, separated by a straight horizontal boundary. A dashed vertical normal crosses the boundary at point O. One straight ray with an arrowhead comes down through the water from the upper left to O and continues into the glass towards the lower right, bending slightly towards the normal at O. LABELS (exactly these 6): \"water n = 4/3\" -> line ends on the top layer; \"glass n = 3/2\" -> line ends on the bottom layer; \"normal\" -> line ends on the dashed vertical line; \"30°\" -> line ends on the angle between the ray in the water and the normal; \"26.4°\" -> line ends on the angle between the ray in the glass and the normal; \"n₁ sin θ₁ = n₂ sin θ₂\" -> line ends on a small note beside the diagram. FACTS THE PICTURE MUST OBEY: - The ray bends slightly TOWARDS the normal as it enters the glass, because glass is optically denser than water. - Both angles are measured from the dashed normal; the glass angle is a little smaller than the water angle. - The ray continues on the far side of the normal (lower right); it is one unbroken ray with arrowheads pointing downward. - No reflected ray is drawn. AVOID: The most likely mistake is bending the ray away from the normal in the glass; going from water into denser glass, the ray bends towards the normal (30° becomes 26.4°). STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "water n = 4/3",
+   "glass n = 3/2",
+   "normal",
+   "30°",
+   "26.4°",
+   "n₁ sin θ₁ = n₂ sin θ₂"
+  ],
+  "facts": [
+   "The ray bends slightly TOWARDS the normal as it enters the glass, because glass is optically denser than water.",
+   "Both angles are measured from the dashed normal; the glass angle is a little smaller than the water angle.",
+   "The ray continues on the far side of the normal (lower right); it is one unbroken ray with arrowheads pointing downward.",
+   "No reflected ray is drawn."
+  ]
+ },
+ {
+  "id": "physics__refraction-of-light__6",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: A triangular glass prism seen face-on, apex at the top, flat base at the bottom. One straight ray comes from the lower left, rising, and hits the left face; inside the prism it runs horizontally, parallel to the base; it leaves the right face going down to the right. A dashed normal is drawn at each face where the ray crosses. The incident ray is continued straight on past the left face as a dashed line, and the angle between this dashed line and the emergent ray is marked on the right. LABELS (exactly these 5): \"refracting angle A\" -> line ends on the angle at the apex of the prism; \"normal\" -> line ends on the dashed normal at the left face; \"ray parallel to base\" -> line ends on the horizontal ray inside the prism; \"D (deviation)\" -> line ends on the angle between the dashed extension and the emergent ray; \"base\" -> line ends on the bottom face of the prism. FACTS THE PICTURE MUST OBEY: - Entering glass the ray bends towards the normal; leaving glass it bends away from the normal. - The emergent ray is turned towards the BASE of the prism (downward), not towards the apex. - At minimum deviation the path is symmetric: the ray inside is parallel to the base and the angles at the two faces are equal. - One single ray with arrowheads pointing in the direction of travel (left to right). AVOID: The most likely mistake is bending the emergent ray up towards the apex; a prism always deviates the ray towards its base. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "refracting angle A",
+   "normal",
+   "ray parallel to base",
+   "D (deviation)",
+   "base"
+  ],
+  "facts": [
+   "Entering glass the ray bends towards the normal; leaving glass it bends away from the normal.",
+   "The emergent ray is turned towards the BASE of the prism (downward), not towards the apex.",
+   "At minimum deviation the path is symmetric: the ray inside is parallel to the base and the angles at the two faces are equal.",
+   "One single ray with arrowheads pointing in the direction of travel (left to right)."
+  ]
+ },
+ {
+  "id": "physics__optical-instruments__2",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two side-by-side panels, each a simple side cross-section of the same human eye facing left (round eyeball, cornea at the front left, lens just behind it, retina lining the back). LEFT: exactly 3 parallel rays come from the far left, pass through a THIN lens and meet at one point on the retina. RIGHT: exactly 3 rays spread out from a small object close to the eye, pass through a FAT (thicker, more curved) lens and meet at one point on the retina. LABELS (exactly these 5): \"distant object: parallel rays\" -> line ends on the parallel rays in the left panel; \"thin lens, muscles relaxed\" -> line ends on the thin lens in the left panel; \"near object\" -> line ends on the small object close to the eye in the right panel; \"fat lens, muscles contracted\" -> line ends on the thick lens in the right panel; \"retina\" -> line ends on the back lining of the eye in the left panel. FACTS THE PICTURE MUST OBEY: - In BOTH panels the rays meet exactly on the retina, not in front of it or behind it. - The eyeball is the same size in both panels: the lens-to-retina distance does not change; only the lens thickness changes. - The left lens is visibly thinner than the right lens. - Exactly 3 rays in each panel, travelling left to right. AVOID: The most likely mistake is changing the eyeball size or letting the rays meet in front of or behind the retina; in accommodation only the lens thickness changes and the image always falls on the retina. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "distant object: parallel rays",
+   "thin lens, muscles relaxed",
+   "near object",
+   "fat lens, muscles contracted",
+   "retina"
+  ],
+  "facts": [
+   "In BOTH panels the rays meet exactly on the retina, not in front of it or behind it.",
+   "The eyeball is the same size in both panels: the lens-to-retina distance does not change; only the lens thickness changes.",
+   "The left lens is visibly thinner than the right lens.",
+   "Exactly 3 rays in each panel, travelling left to right."
+  ]
+ },
+ {
+  "id": "physics__optical-instruments__7",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: An astronomical telescope ray diagram on a horizontal principal axis. A large converging objective lens on the left and a smaller converging eyepiece on the right, both upright and centred on the axis. Exactly 3 parallel rays from a distant star arrive from the upper left, slanting slightly downward, pass through the objective and meet at one point below the axis in the plane where the two focal points coincide; from there they spread to the eyepiece and leave it as 3 parallel rays slanting upward to the right, more steeply, towards an eye. LABELS (exactly these 6): \"objective (long f)\" -> line ends on the large left lens; \"eyepiece (short f)\" -> line ends on the small right lens; \"fₒ\" -> line ends on a dimension line from the objective to the meeting point plane; \"fₑ\" -> line ends on a dimension line from the meeting point plane to the eyepiece; \"real inverted image\" -> line ends on a small downward arrow at the meeting point below the axis; \"final image at infinity\" -> line ends on the parallel rays leaving the eyepiece. FACTS THE PICTURE MUST OBEY: - The lenses are separated by fₒ + fₑ, with fₒ much longer than fₑ. - The 3 rays cross at a single point below the axis, in the shared focal plane between the lenses. - After the eyepiece the rays are parallel to each other (they do not meet again) and slant upward more steeply than they came in. - All rays are solid with arrowheads pointing left to right. AVOID: The most likely mistake is making the rays converge to a point after the eyepiece; in normal adjustment they leave the eyepiece parallel, so the final image is at infinity. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "objective (long f)",
+   "eyepiece (short f)",
+   "fₒ",
+   "fₑ",
+   "real inverted image",
+   "final image at infinity"
+  ],
+  "facts": [
+   "The lenses are separated by fₒ + fₑ, with fₒ much longer than fₑ.",
+   "The 3 rays cross at a single point below the axis, in the shared focal plane between the lenses.",
+   "After the eyepiece the rays are parallel to each other (they do not meet again) and slant upward more steeply than they came in.",
+   "All rays are solid with arrowheads pointing left to right."
+  ]
+ },
+ {
+  "id": "physics__dispersion-em-spectr__3",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two side-by-side panels, each with a lamp on the left shining down onto the same red Ankara wrapper lying on a table, and an eye on the right. LEFT: a white light beam hits the wrapper; one red arrow bounces from the wrapper up to the eye; the wrapper looks bright red. RIGHT: a blue light beam hits the wrapper; no arrow leaves the wrapper; the wrapper looks black. LABELS (exactly these 5): \"white light\" -> line ends on the white beam in the left panel; \"red reflected\" -> line ends on the red arrow going to the eye in the left panel; \"other colours absorbed\" -> line ends on the spot where the white beam meets the wrapper; \"blue light\" -> line ends on the blue beam in the right panel; \"all absorbed: looks black\" -> line ends on the dark wrapper in the right panel. FACTS THE PICTURE MUST OBEY: - In the left panel only ONE arrow goes to the eye, and it is red. - In the right panel no arrow of any colour goes from the wrapper to the eye. - Under blue light the red wrapper looks black, not blue or purple. - The wrapper is the same object in both panels. AVOID: The most likely mistake is painting the wrapper blue or purple under blue light; a red object reflects only red, so in blue light it reflects nothing and looks black. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "white light",
+   "red reflected",
+   "other colours absorbed",
+   "blue light",
+   "all absorbed: looks black"
+  ],
+  "facts": [
+   "In the left panel only ONE arrow goes to the eye, and it is red.",
+   "In the right panel no arrow of any colour goes from the wrapper to the eye.",
+   "Under blue light the red wrapper looks black, not blue or purple.",
+   "The wrapper is the same object in both panels."
+  ]
+ },
+ {
+  "id": "physics__electrostatics__0",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two side-by-side panels showing the same simple atom. Each has a central nucleus with exactly 3 red circles marked + and 3 grey plain circles, and one circular orbit around it. LEFT: exactly 3 small blue dots marked − sit on the orbit. RIGHT: exactly 2 blue − dots sit on the orbit, and a third blue − dot is outside the orbit moving away along an arrow. LABELS (exactly these 5): \"proton (+)\" -> line ends on a red + circle in the left nucleus; \"neutron\" -> line ends on a grey circle in the left nucleus; \"electron (−)\" -> line ends on a blue dot on the left orbit; \"neutral atom\" -> line ends on the whole left atom; \"lost electron: positive ion\" -> line ends on the escaping electron and its arrow in the right panel. FACTS THE PICTURE MUST OBEY: - Both nuclei are identical: 3 protons and 3 neutrons; the nucleus does not change. - Left: 3 electrons on the orbit (equal to 3 protons, so neutral). Right: 2 on the orbit, 1 leaving. - The arrow on the escaping electron points away from the atom. - Only electrons move during charging. AVOID: The most likely mistake is removing a proton or changing the nucleus to make the ion; only an electron leaves, and losing it makes the atom positive. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "proton (+)",
+   "neutron",
+   "electron (−)",
+   "neutral atom",
+   "lost electron: positive ion"
+  ],
+  "facts": [
+   "Both nuclei are identical: 3 protons and 3 neutrons; the nucleus does not change.",
+   "Left: 3 electrons on the orbit (equal to 3 protons, so neutral). Right: 2 on the orbit, 1 leaving.",
+   "The arrow on the escaping electron points away from the atom.",
+   "Only electrons move during charging."
+  ]
+ },
+ {
+  "id": "physics__electrostatics__5",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two side-by-side panels of electric field lines with arrowheads. LEFT: a red + charge and a blue − charge side by side; exactly 3 lines leave the + charge and enter the − charge: one straight line between them, one curving above, one curving below. RIGHT: two red + charges side by side; each has exactly 4 lines coming out and bending away from the other charge, leaving an empty spot exactly midway between them. LABELS (exactly these 4): \"lines leave +\" -> line ends on the line leaving the + charge in the left panel; \"lines enter −\" -> line ends on the arrowhead where a line reaches the − charge; \"neutral point X (E = 0)\" -> line ends on the empty spot midway between the two + charges; \"like charges: lines repel\" -> line ends on a line bending away between the two + charges. FACTS THE PICTURE MUST OBEY: - Every arrowhead points away from a + charge and towards a − charge. - Field lines never cross each other. - In the right panel no line passes through the midpoint X; the lines bend away from each other there. - The two + charges in the right panel are the same size, so X is exactly midway. AVOID: The most likely mistake is drawing arrows pointing into a + charge; electric field lines always point away from positive charges and into negative ones. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "lines leave +",
+   "lines enter −",
+   "neutral point X (E = 0)",
+   "like charges: lines repel"
+  ],
+  "facts": [
+   "Every arrowhead points away from a + charge and towards a − charge.",
+   "Field lines never cross each other.",
+   "In the right panel no line passes through the midpoint X; the lines bend away from each other there.",
+   "The two + charges in the right panel are the same size, so X is exactly midway."
+  ]
+ },
+ {
+  "id": "physics__capacitors__1",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: One plain sketch graph on white with charge Q up the side and p.d. V along the bottom, no numbers or grid. Two straight lines start from the origin: one steep and one less steep. A small right-angled triangle sits under the steep line, with a horizontal side and a vertical side. LABELS (exactly these 5): \"Q (charge)\" -> line ends on the vertical axis; \"V (p.d.)\" -> line ends on the horizontal axis; \"C₁: larger capacitance\" -> line ends on the steeper line; \"C₂: smaller capacitance\" -> line ends on the less steep line; \"gradient = ΔQ/ΔV = C\" -> line ends on the small triangle on the steeper line. FACTS THE PICTURE MUST OBEY: - Both lines are straight and pass through the origin (Q is proportional to V). - The steeper line is the LARGER capacitance, because it stores more charge for each volt. - The triangle's vertical side is ΔQ and its horizontal side is ΔV. - No numbers or ticks on either axis. AVOID: The most likely mistake is labelling the less steep line as the larger capacitance; on a Q–V graph the gradient is C, so the steeper line has more capacitance. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "Q (charge)",
+   "V (p.d.)",
+   "C₁: larger capacitance",
+   "C₂: smaller capacitance",
+   "gradient = ΔQ/ΔV = C"
+  ],
+  "facts": [
+   "Both lines are straight and pass through the origin (Q is proportional to V).",
+   "The steeper line is the LARGER capacitance, because it stores more charge for each volt.",
+   "The triangle's vertical side is ΔQ and its horizontal side is ΔV.",
+   "No numbers or ticks on either axis."
+  ]
+ },
+ {
+  "id": "physics__capacitors__6",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: One plain sketch graph on white with p.d. V up the side and charge Q along the bottom, no numbers or grid. A straight line rises from the origin to an end point marked with a dot. The triangle between this line and the Q axis (below the line) is shaded. A dashed horizontal line crosses at half the end point's height. LABELS (exactly these 5): \"V (p.d.)\" -> line ends on the vertical axis; \"Q (charge)\" -> line ends on the horizontal axis; \"(Q, V)\" -> line ends on the end point dot of the line; \"area = ½QV = energy\" -> line ends on the shaded triangle under the line; \"average p.d. = V/2\" -> line ends on the dashed horizontal line. FACTS THE PICTURE MUST OBEY: - The shaded region is the triangle under the line, down to the Q axis; it is not the full rectangle. - The line is straight from the origin to (Q, V). - The dashed line is at exactly half the height of the end point. - No numbers or ticks on the axes. AVOID: The most likely mistake is shading the whole rectangle QV; the energy stored is only the triangle under the line, ½QV, because the p.d. rises steadily from zero. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "V (p.d.)",
+   "Q (charge)",
+   "(Q, V)",
+   "area = ½QV = energy",
+   "average p.d. = V/2"
+  ],
+  "facts": [
+   "The shaded region is the triangle under the line, down to the Q axis; it is not the full rectangle.",
+   "The line is straight from the origin to (Q, V).",
+   "The dashed line is at exactly half the height of the end point.",
+   "No numbers or ticks on the axes."
+  ]
+ },
+ {
+  "id": "physics__cells-current-electr__4",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: A clean circuit diagram with standard symbols, one closed rectangular loop. On the left side, a dashed box contains a single cell symbol (long thin plate on top = +, short thick plate below = −) in series with a small resistor. Along the top and right of the loop are an ammeter (circle with A) and an external resistor, all in series. A voltmeter (circle with V) sits outside the dashed box, its two leads joined to the two terminals of the dashed box, in parallel with it. Small current arrows point round the loop. LABELS (exactly these 6): \"emf E\" -> line ends on the cell symbol inside the dashed box; \"internal resistance r\" -> line ends on the small resistor inside the dashed box; \"external resistor R\" -> line ends on the resistor on the right side of the loop; \"ammeter (series)\" -> line ends on the circle marked A in the loop; \"voltmeter: terminal p.d.\" -> line ends on the circle marked V across the dashed box; \"E = V + Ir\" -> line ends on a small note under the circuit. FACTS THE PICTURE MUST OBEY: - The voltmeter is connected across (in parallel with) the cell's two terminals, not in the main loop; the ammeter is in series in the main loop. - Current arrows leave the + (long plate) terminal and go round the external circuit to the − terminal. - The internal resistance r is inside the dashed cell box; R is outside it. - The loop is closed with no gaps. AVOID: The most likely mistake is putting the voltmeter in series in the main loop; it must be connected across the cell's terminals in parallel, while the ammeter is in series. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "emf E",
+   "internal resistance r",
+   "external resistor R",
+   "ammeter (series)",
+   "voltmeter: terminal p.d.",
+   "E = V + Ir"
+  ],
+  "facts": [
+   "The voltmeter is connected across (in parallel with) the cell's two terminals, not in the main loop; the ammeter is in series in the main loop.",
+   "Current arrows leave the + (long plate) terminal and go round the external circuit to the − terminal.",
+   "The internal resistance r is inside the dashed cell box; R is outside it.",
+   "The loop is closed with no gaps."
+  ]
+ },
+ {
+  "id": "physics__cells-current-electr__9",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: A metre bridge seen from above on a wooden board. A plain metre rule (no numbers painted) runs along the bottom, with a uniform wire stretched above it between thick copper strips at its left and right ends. A top copper strip has two gaps: the left gap holds a resistor, the right gap holds a resistance box. A cell and key are connected across the two ends of the wire. A galvanometer is joined from the middle copper strip (between the two gaps) down to a jockey touching the wire to the left of centre. LABELS (exactly these 6): \"X (unknown)\" -> line ends on the resistor in the left gap; \"R = 6 Ω\" -> line ends on the resistance box in the right gap; \"G\" -> line ends on the galvanometer; \"jockey\" -> line ends on the point touching the wire; \"l₁ = 40 cm\" -> line ends on a dimension line from the wire's left end to the jockey; \"l₂ = 60 cm\" -> line ends on a dimension line from the jockey to the wire's right end. FACTS THE PICTURE MUST OBEY: - The jockey touches the bare wire (not the copper strip), 40% of the way from the left end. - l₁ is measured from the LEFT end, on the same side as X, so X/R = 40/60 and X = 4 Ω. - The galvanometer joins the middle strip between the two gaps to the jockey. - The cell and key are connected across the two ends of the wire, not through the galvanometer. AVOID: The most likely mistake is placing the jockey right of centre or measuring l₁ from the right end; l₁ is measured from the end on X's side, and here the balance point is at 40 cm. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "X (unknown)",
+   "R = 6 Ω",
+   "G",
+   "jockey",
+   "l₁ = 40 cm",
+   "l₂ = 60 cm"
+  ],
+  "facts": [
+   "The jockey touches the bare wire (not the copper strip), 40% of the way from the left end.",
+   "l₁ is measured from the LEFT end, on the same side as X, so X/R = 40/60 and X = 4 Ω.",
+   "The galvanometer joins the middle strip between the two gaps to the jockey.",
+   "The cell and key are connected across the two ends of the wire, not through the galvanometer."
+  ]
+ },
+ {
+  "id": "physics__electrical-energy-po__2",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: A plain wall in a Nigerian home with a prepaid electricity meter mounted on it (a box with a small digital screen and keypad). Below it, three appliances stand in a row, each plugged into a wall socket: a pressing iron on the left, a standing fan in the middle, and a flat-screen TV on the right. LABELS (exactly these 5): \"prepaid meter: counts kWh\" -> line ends on the meter's screen; \"iron: 1 kW × 2.5 h\" -> line ends on the pressing iron; \"fan: 0.08 kW × 10 h\" -> line ends on the standing fan; \"TV: 0.12 kW × 6 h\" -> line ends on the TV; \"1 kWh = 3.6 × 10⁶ J\" -> line ends on a small note beside the meter. FACTS THE PICTURE MUST OBEY: - The meter measures energy in kWh (units), not power in kW. - Exactly three appliances, each plugged into a socket. - The screen shows a plain digital display with no extra text; numbers appear only in the labels. - Energy used (kWh) = power in kW × time in hours: iron 2.5 kWh, fan 0.8 kWh, TV 0.72 kWh. AVOID: The most likely mistake is labelling the meter in kW; a meter counts energy in kilowatt-hours, which is power in kW multiplied by time in hours. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "prepaid meter: counts kWh",
+   "iron: 1 kW × 2.5 h",
+   "fan: 0.08 kW × 10 h",
+   "TV: 0.12 kW × 6 h",
+   "1 kWh = 3.6 × 10⁶ J"
+  ],
+  "facts": [
+   "The meter measures energy in kWh (units), not power in kW.",
+   "Exactly three appliances, each plugged into a socket.",
+   "The screen shows a plain digital display with no extra text; numbers appear only in the labels.",
+   "Energy used (kWh) = power in kW × time in hours: iron 2.5 kWh, fan 0.8 kWh, TV 0.72 kWh."
+  ]
+ },
+ {
+  "id": "physics__magnets-magnetic-fie__0",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two side-by-side panels. LEFT: a red-and-silver bar magnet lying on white paper with iron filings clustered thickly at both ends and only a few near the middle. RIGHT: the same kind of bar magnet broken into exactly 3 pieces lying in a row with small gaps between them; each piece is marked N on its left end and S on its right end. LABELS (exactly these 5): \"N pole\" -> line ends on the left end of the whole magnet in the left panel; \"S pole\" -> line ends on the right end of the whole magnet in the left panel; \"filings cluster at poles\" -> line ends on the thick bunch of filings at the left end; \"few filings at middle\" -> line ends on the middle of the magnet in the left panel; \"each piece: N and S\" -> line ends on the middle broken piece in the right panel. FACTS THE PICTURE MUST OBEY: - Every broken piece has both an N end and an S end; no piece has only one pole. - All pieces point the same way: N on the left, S on the right, so across each gap an S faces an N. - Filings are thickest at the two ends and sparse at the centre. - Exactly 3 broken pieces. AVOID: The most likely mistake is giving a broken piece only an N or only an S; poles always come in pairs, so each piece is a complete magnet with its own N and S. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "N pole",
+   "S pole",
+   "filings cluster at poles",
+   "few filings at middle",
+   "each piece: N and S"
+  ],
+  "facts": [
+   "Every broken piece has both an N end and an S end; no piece has only one pole.",
+   "All pieces point the same way: N on the left, S on the right, so across each gap an S faces an N.",
+   "Filings are thickest at the two ends and sparse at the centre.",
+   "Exactly 3 broken pieces."
+  ]
+ },
+ {
+  "id": "physics__magnets-magnetic-fie__5",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two side-by-side panels, each with exactly 4 parallel, evenly spaced horizontal arrows pointing right (a uniform magnetic field) and one flat square wire coil in the middle. LEFT: the coil stands facing the field squarely, its flat face across the arrows; a dashed arrow from its centre (its normal) points right, parallel to the field. RIGHT: the same coil is tilted; its dashed normal arrow is tilted at an angle to the field arrows, and the angle between the dashed normal and a field arrow is marked. LABELS (exactly these 5): \"B\" -> line ends on the top field arrow in the left panel; \"normal n\" -> line ends on the dashed arrow from the left coil; \"Φ = BA (maximum)\" -> line ends on the left coil; \"θ\" -> line ends on the angle between the dashed normal and the field in the right panel; \"Φ = BA cos θ\" -> line ends on the tilted coil in the right panel. FACTS THE PICTURE MUST OBEY: - θ is measured between the field direction and the NORMAL (the dashed line perpendicular to the coil's face), not between the field and the coil's surface. - The normal is always at 90° to the coil's flat face. - The field arrows are straight, parallel, equally spaced and all point right; exactly 4 in each panel. - The two coils are the same size. AVOID: The most likely mistake is marking θ between the coil's surface and the field; in Φ = BA cos θ the angle is measured from the normal to the coil. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "B",
+   "normal n",
+   "Φ = BA (maximum)",
+   "θ",
+   "Φ = BA cos θ"
+  ],
+  "facts": [
+   "θ is measured between the field direction and the NORMAL (the dashed line perpendicular to the coil's face), not between the field and the coil's surface.",
+   "The normal is always at 90° to the coil's flat face.",
+   "The field arrows are straight, parallel, equally spaced and all point right; exactly 4 in each panel.",
+   "The two coils are the same size."
+  ]
+ },
+ {
+  "id": "physics__magnets-magnetic-fie__10",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: One compass card seen from above, with a centre point. A thin line labelled from the centre runs straight up the page to the top (true north). A second line from the centre is turned a small angle clockwise (to the right) of the first, and the compass needle lies along it. A third line from the centre goes up and to the right, clockwise from both, towards a road. Small arcs mark the angles at the centre. LABELS (exactly these 6): \"True North (TN)\" -> line ends on the line straight up the page; \"Magnetic North (MN)\" -> line ends on the line along the compass needle; \"declination 8° E\" -> line ends on the small arc between TN and MN; \"road\" -> line ends on the third line; \"magnetic bearing 50°\" -> line ends on the arc from MN clockwise to the road line; \"true bearing 58°\" -> line ends on the larger arc from TN clockwise to the road line. FACTS THE PICTURE MUST OBEY: - Magnetic North is to the RIGHT (east, clockwise) of True North, by a small angle. - Both bearings are measured clockwise from their north lines to the road line. - The true bearing arc is larger than the magnetic bearing arc: true = magnetic + east declination. - The compass needle lies along the Magnetic North line. AVOID: The most likely mistake is drawing Magnetic North to the left (west) of True North; with 8° east declination it lies 8° clockwise of True North, so the true bearing is 50° + 8° = 58°. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "True North (TN)",
+   "Magnetic North (MN)",
+   "declination 8° E",
+   "road",
+   "magnetic bearing 50°",
+   "true bearing 58°"
+  ],
+  "facts": [
+   "Magnetic North is to the RIGHT (east, clockwise) of True North, by a small angle.",
+   "Both bearings are measured clockwise from their north lines to the road line.",
+   "The true bearing arc is larger than the magnetic bearing arc: true = magnetic + east declination.",
+   "The compass needle lies along the Magnetic North line."
+  ]
+ },
+ {
+  "id": "physics__force-on-conductor__4",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: A front-view labelled drawing of an electric bell. A U-shaped soft-iron core wound with copper wire coils sits in the middle. A flat soft-iron armature stands upright in front of both poles, fixed at its lower end to a flat steel spring; a hammer is on its top end, beside a round metal gong. A contact screw touches a springy strip on the armature. A battery and a push switch complete one series loop through the coils, the armature spring and the contact screw. LABELS (exactly these 6): \"electromagnet\" -> line ends on the coils on the U-shaped core; \"soft-iron armature\" -> line ends on the upright armature in front of the poles; \"contact screw\" -> line ends on the screw touching the armature's springy strip; \"hammer\" -> line ends on the knob at the top of the armature; \"gong\" -> line ends on the round metal bell; \"push switch\" -> line ends on the push button in the circuit. FACTS THE PICTURE MUST OBEY: - At rest the contact screw TOUCHES the armature's strip, so the circuit is complete when the switch is pressed. - The circuit is a single closed loop: battery, push switch, coils, armature spring, contact screw, back to battery. - The armature sits in front of both ends of the U-core, and the hammer is right next to the gong. - When current flows the armature is pulled towards the electromagnet, the hammer hits the gong and the contact breaks. AVOID: The most likely mistake is leaving a gap between the contact screw and the armature at rest; they must touch so the circuit makes and breaks as the armature moves. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "electromagnet",
+   "soft-iron armature",
+   "contact screw",
+   "hammer",
+   "gong",
+   "push switch"
+  ],
+  "facts": [
+   "At rest the contact screw TOUCHES the armature's strip, so the circuit is complete when the switch is pressed.",
+   "The circuit is a single closed loop: battery, push switch, coils, armature spring, contact screw, back to battery.",
+   "The armature sits in front of both ends of the U-core, and the hammer is right next to the gong.",
+   "When current flows the armature is pulled towards the electromagnet, the hammer hits the gong and the contact breaks."
+  ]
+ },
+ {
+  "id": "physics__force-on-conductor__9",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: A clean circuit diagram with standard symbols. A battery (long plate = +) and a bulb form one closed loop. Above the bulb, a dashed box contains a galvanometer (circle with G) joined in series with a long rectangular resistor. The two ends of the dashed box are wired to the two sides of the bulb, so the box is in parallel with the bulb. A small arrow shows current through the galvanometer and resistor. LABELS (exactly these 5): \"galvanometer G\" -> line ends on the circle marked G in the dashed box; \"multiplier R_m (high)\" -> line ends on the long rectangular resistor in the dashed box; \"voltmeter (in parallel)\" -> line ends on the dashed box; \"bulb\" -> line ends on the bulb in the main loop; \"V = I_g(R_g + R_m)\" -> line ends on a small note beside the dashed box. FACTS THE PICTURE MUST OBEY: - Inside the dashed box the galvanometer and the multiplier are in SERIES: one after the other on a single path. - The dashed box is connected across the bulb, in parallel with it, not in the main loop. - The battery-and-bulb loop is closed with no gaps. - Exactly one resistor inside the dashed box. AVOID: The most likely mistake is drawing the high resistor in parallel with the galvanometer (that would be an ammeter shunt); for a voltmeter the multiplier is in series with G. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "galvanometer G",
+   "multiplier R_m (high)",
+   "voltmeter (in parallel)",
+   "bulb",
+   "V = I_g(R_g + R_m)"
+  ],
+  "facts": [
+   "Inside the dashed box the galvanometer and the multiplier are in SERIES: one after the other on a single path.",
+   "The dashed box is connected across the bulb, in parallel with it, not in the main loop.",
+   "The battery-and-bulb loop is closed with no gaps.",
+   "Exactly one resistor inside the dashed box."
+  ]
+ },
+ {
+  "id": "physics__electromagnetic-indu__4",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two side-by-side panels. LEFT: a simple d.c. generator: a rectangular wire coil turning between a curved N magnet pole on the left and a curved S pole on the right. The coil's two ends join the two halves of ONE metal ring that is split into two halves with two small gaps; two carbon brushes press on opposite halves, and wires from the brushes go to an external resistor with one current arrow. RIGHT: a plain sketch graph of emf against time showing exactly 4 identical rounded humps, all above the time axis, each dropping to touch the axis before the next one. LABELS (exactly these 5): \"coil\" -> line ends on the rectangular wire coil; \"split-ring commutator\" -> line ends on the split ring on the coil's axle; \"carbon brush\" -> line ends on one of the two brushes; \"current one way\" -> line ends on the current arrow at the external resistor; \"pulsating d.c.\" -> line ends on the row of humps on the graph. FACTS THE PICTURE MUST OBEY: - There is ONE ring cut into two halves (not two separate whole rings); the two brushes touch opposite halves. - Every hump on the graph is above the time axis; none dips below it. - Exactly 4 humps, all the same height, each touching zero between humps. - The graph has no numbers or ticks. AVOID: The most likely mistake is drawing two separate slip rings or humps below the axis; a d.c. generator uses one split ring, so its output stays on one side of zero. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "coil",
+   "split-ring commutator",
+   "carbon brush",
+   "current one way",
+   "pulsating d.c."
+  ],
+  "facts": [
+   "There is ONE ring cut into two halves (not two separate whole rings); the two brushes touch opposite halves.",
+   "Every hump on the graph is above the time axis; none dips below it.",
+   "Exactly 4 humps, all the same height, each touching zero between humps.",
+   "The graph has no numbers or ticks."
+  ]
+ },
+ {
+  "id": "physics__electromagnetic-indu__9",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two side-by-side panels, each a 3D view of an iron block with exactly 3 straight vertical arrows passing up through it (the changing magnetic field). LEFT: a solid block; one large flat oval current loop is drawn on its top face, going round the arrows. RIGHT: the same-sized block made of 4 thin vertical sheets standing side by side, parallel to the arrows and separated by thin dark layers; each sheet's narrow top face has its own tiny thin loop. LABELS (exactly these 4): \"changing B\" -> line ends on the middle vertical arrow in the left panel; \"solid: large eddy currents\" -> line ends on the large oval loop on the solid block; \"laminated: small eddy currents\" -> line ends on a tiny loop on one sheet in the right panel; \"insulating varnish\" -> line ends on a thin dark layer between two sheets. FACTS THE PICTURE MUST OBEY: - The eddy current loops lie flat on the top faces, at right angles to the vertical field arrows. - The sheets stand vertically, along the field direction, so the dark insulating layers cut across the path of the large loop. - Exactly 4 sheets in the laminated block, each with one small loop; exactly 3 field arrows per panel. - Both blocks are the same overall size. AVOID: The most likely mistake is drawing one big loop running through the laminated block across the varnish layers; insulation confines each current to its own thin sheet, so only tiny loops remain. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "changing B",
+   "solid: large eddy currents",
+   "laminated: small eddy currents",
+   "insulating varnish"
+  ],
+  "facts": [
+   "The eddy current loops lie flat on the top faces, at right angles to the vertical field arrows.",
+   "The sheets stand vertically, along the field direction, so the dark insulating layers cut across the path of the large loop.",
+   "Exactly 4 sheets in the laminated block, each with one small loop; exactly 3 field arrows per panel.",
+   "Both blocks are the same overall size."
+  ]
+ },
+ {
+  "id": "physics__ac-circuits__4",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two side-by-side panels. LEFT: a simple closed circuit with standard symbols: an a.c. source (circle with ~) joined to a coil drawn as a row of 4 loops. RIGHT: a plain sketch graph against time with a horizontal time axis: a blue voltage sine wave and a red current sine wave of the same period; the blue wave reaches each peak a quarter of a cycle to the LEFT of (earlier than) the red wave's peak. A short horizontal double arrow joins a blue peak to the next red peak. LABELS (exactly these 6): \"a.c. source\" -> line ends on the circle with ~; \"inductor L\" -> line ends on the coil symbol; \"V\" -> line ends on the blue voltage wave; \"I\" -> line ends on the red current wave; \"V leads I by 90°\" -> line ends on the double arrow between a blue peak and the next red peak; \"X_L = 2πfL\" -> line ends on a small note under the circuit. FACTS THE PICTURE MUST OBEY: - Time runs left to right; the blue V peak comes first and the red I peak comes a quarter cycle later. - Where V is at a peak, I is at zero (crossing the axis). - Both waves have exactly the same period (2 full cycles each); no numbers on the axes. - The circuit is a closed loop of the source and the coil only. AVOID: The most likely mistake is drawing the current peaking before the voltage (that is a capacitor); in an inductor the voltage leads and the current lags by a quarter cycle. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "a.c. source",
+   "inductor L",
+   "V",
+   "I",
+   "V leads I by 90°",
+   "X_L = 2πfL"
+  ],
+  "facts": [
+   "Time runs left to right; the blue V peak comes first and the red I peak comes a quarter cycle later.",
+   "Where V is at a peak, I is at zero (crossing the axis).",
+   "Both waves have exactly the same period (2 full cycles each); no numbers on the axes.",
+   "The circuit is a closed loop of the source and the coil only."
+  ]
+ },
+ {
+  "id": "physics__conduction-liquids-g__0",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two side-by-side panels, each a closed circuit with standard symbols: a battery (long plate = +), a small bulb and two carbon rods dipping into a beaker of liquid. LEFT: salt solution; the bulb glows; exactly 3 small circles marked + drift towards the rod wired to the battery's − terminal and exactly 3 circles marked − drift towards the rod wired to the + terminal. RIGHT: sugar solution; the bulb is dark; the liquid contains only plain uncharged circles that do not move. LABELS (exactly these 6): \"salt solution (electrolyte)\" -> line ends on the liquid in the left beaker; \"bulb lights\" -> line ends on the glowing bulb in the left panel; \"cations (+)\" -> line ends on a + circle moving to the negative rod; \"anions (−)\" -> line ends on a − circle moving to the positive rod; \"sugar solution: no ions\" -> line ends on the liquid in the right beaker; \"bulb off\" -> line ends on the dark bulb in the right panel. FACTS THE PICTURE MUST OBEY: - + ions move towards the rod connected to the battery's NEGATIVE terminal; − ions move towards the rod connected to the POSITIVE terminal. - The right beaker has no + or − signs, only neutral molecules, and its bulb is dark. - Both circuits are complete loops; the only difference is the liquid. - Exactly 3 cations and 3 anions in the left beaker. AVOID: The most likely mistake is sending the ions to the wrong rods; positive ions are attracted to the rod joined to the negative terminal and negative ions to the positive one. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "salt solution (electrolyte)",
+   "bulb lights",
+   "cations (+)",
+   "anions (−)",
+   "sugar solution: no ions",
+   "bulb off"
+  ],
+  "facts": [
+   "+ ions move towards the rod connected to the battery's NEGATIVE terminal; − ions move towards the rod connected to the POSITIVE terminal.",
+   "The right beaker has no + or − signs, only neutral molecules, and its bulb is dark.",
+   "Both circuits are complete loops; the only difference is the liquid.",
+   "Exactly 3 cations and 3 anions in the left beaker."
+  ]
+ },
+ {
+  "id": "physics__conduction-liquids-g__5",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: Two identical long horizontal glass discharge tubes, one above the other, each with a metal disc electrode at each end wired to the same high-voltage supply, and a side tube on top leading to a vacuum pump. TOP tube: full of air at normal pressure, completely dark inside, no spark. BOTTOM tube: most of the air pumped out; a soft pink-orange glow fills the tube from end to end. LABELS (exactly these 6): \"cathode (−)\" -> line ends on the left electrode of the top tube; \"anode (+)\" -> line ends on the right electrode of the top tube; \"to vacuum pump\" -> line ends on the side tube on the top tube; \"EHT supply ≈ 10 kV\" -> line ends on the high-voltage supply box; \"76 cmHg: no discharge\" -> line ends on the dark inside of the top tube; \"≈ 1 mmHg: glow fills tube\" -> line ends on the glowing inside of the bottom tube. FACTS THE PICTURE MUST OBEY: - The tube at normal pressure is dark; only the low-pressure tube glows. - The cathode is wired to the supply's negative terminal and the anode to its positive terminal. - Both tubes are sealed glass with the same electrodes and the same supply; only the pressure differs. - Exactly two tubes. AVOID: The most likely mistake is making the tube at normal pressure glow; a gas conducts easily only at low pressure and high voltage, so the full-pressure tube stays dark. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "cathode (−)",
+   "anode (+)",
+   "to vacuum pump",
+   "EHT supply ≈ 10 kV",
+   "76 cmHg: no discharge",
+   "≈ 1 mmHg: glow fills tube"
+  ],
+  "facts": [
+   "The tube at normal pressure is dark; only the low-pressure tube glows.",
+   "The cathode is wired to the supply's negative terminal and the anode to its positive terminal.",
+   "Both tubes are sealed glass with the same electrodes and the same supply; only the pressure differs.",
+   "Exactly two tubes."
+  ]
+ },
+ {
+  "id": "physics__modern-physics__3",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: A side view of a cathode ray tube: a long sealed glass funnel lying horizontally, narrow neck on the left, wide flat screen on the right. In the neck, a glowing heated filament and cathode at the far left, then a short metal cylinder with a hole (the anode). A thin straight beam of electrons goes from the cathode through the anode hole, passes between one horizontal pair of plates (above and below the beam), then one vertical pair of plates (either side of the beam), and makes a bright green spot on the screen. LABELS (exactly these 6): \"hot cathode: thermionic emission\" -> line ends on the glowing cathode at the left end; \"accelerating anode (+)\" -> line ends on the metal cylinder with a hole; \"Y-plates\" -> line ends on the horizontal pair of plates above and below the beam; \"X-plates\" -> line ends on the vertical pair of plates either side of the beam; \"fluorescent screen\" -> line ends on the bright spot on the wide end; \"vacuum\" -> line ends on the empty inside of the glass funnel. FACTS THE PICTURE MUST OBEY: - The electron beam starts at the hot cathode in the narrow neck and travels in a straight line to the screen at the wide end. - The Y-plates come first (nearer the cathode), then the X-plates. - The anode is positive and has a hole the beam passes through. - The tube is sealed with no air inside. AVOID: The most likely mistake is starting the beam at the screen end; electrons boil off the hot cathode in the narrow neck and are accelerated towards the screen at the wide end. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "hot cathode: thermionic emission",
+   "accelerating anode (+)",
+   "Y-plates",
+   "X-plates",
+   "fluorescent screen",
+   "vacuum"
+  ],
+  "facts": [
+   "The electron beam starts at the hot cathode in the narrow neck and travels in a straight line to the screen at the wide end.",
+   "The Y-plates come first (nearer the cathode), then the X-plates.",
+   "The anode is positive and has a hole the beam passes through.",
+   "The tube is sealed with no air inside."
+  ]
+ },
+ {
+  "id": "physics__modern-physics__8",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: A simple two-pan balance. LEFT pan: 2 red balls (protons) and 2 grey balls (neutrons) lying separately, not touching. RIGHT pan: the same 2 red and 2 grey balls stuck tightly together as one small helium nucleus, with a yellow burst of energy rays drawn just beside it. The left pan hangs LOWER than the right pan, and the beam tilts down to the left. LABELS (exactly these 6): \"proton\" -> line ends on a red ball on the left pan; \"neutron\" -> line ends on a grey ball on the left pan; \"separate nucleons: more mass\" -> line ends on the left pan; \"helium nucleus: less mass\" -> line ends on the joined cluster on the right pan; \"mass defect Δm = 0.0304 u\" -> line ends on a bracket showing the height difference between the pans; \"ΔE = Δmc² ≈ 28.3 MeV\" -> line ends on the yellow energy burst. FACTS THE PICTURE MUST OBEY: - Each pan holds exactly 2 red and 2 grey balls. - The pan with the separate nucleons is lower (heavier); the pan with the joined nucleus is higher (lighter). - The missing mass appears as energy released when the nucleus forms (the burst is beside the nucleus, on the right). - The beam tilts down on the left. AVOID: The most likely mistake is making the helium nucleus the heavier side; the separate nucleons have more mass, and the missing mass is released as binding energy. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "proton",
+   "neutron",
+   "separate nucleons: more mass",
+   "helium nucleus: less mass",
+   "mass defect Δm = 0.0304 u",
+   "ΔE = Δmc² ≈ 28.3 MeV"
+  ],
+  "facts": [
+   "Each pan holds exactly 2 red and 2 grey balls.",
+   "The pan with the separate nucleons is lower (heavier); the pan with the joined nucleus is higher (lighter).",
+   "The missing mass appears as energy released when the nucleus forms (the burst is beside the nucleus, on the right).",
+   "The beam tilts down on the left."
+  ]
+ },
+ {
+  "id": "physics__electronics__1",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: A flat 2-D sketch of a pure silicon crystal: one central circle marked Si joined to exactly 4 neighbouring circles marked Si, one above, one below, one left and one right (a plus shape of 5 atoms). Each joining line carries 2 small dots (a shared pair of electrons), except the bond to the right-hand atom, which has 1 dot and 1 small empty circle. Just outside that broken bond, a single dot is moving away along a dashed arrow, and a small red heat symbol sits beside the broken bond. LABELS (exactly these 5): \"silicon atom (Si)\" -> line ends on the central circle; \"covalent bond (shared pair)\" -> line ends on the 2 dots on the upper bond; \"hole (+)\" -> line ends on the small empty circle in the right-hand bond; \"free electron (−)\" -> line ends on the escaping dot at the end of the dashed arrow; \"heat breaks bond\" -> line ends on the red heat symbol. FACTS THE PICTURE MUST OBEY: - Exactly 5 Si atoms: the centre one bonded to 4 neighbours. - Every bond has 2 electron dots except the broken one, which has 1 dot and 1 empty circle (the hole). - The hole is in a bond, not in place of an atom; all 5 atoms are still present. - Exactly one free electron, moving away from the broken bond. AVOID: The most likely mistake is drawing the hole as a missing atom or an extra electron; a hole is the empty place left in a bond when heat frees one electron. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "silicon atom (Si)",
+   "covalent bond (shared pair)",
+   "hole (+)",
+   "free electron (−)",
+   "heat breaks bond"
+  ],
+  "facts": [
+   "Exactly 5 Si atoms: the centre one bonded to 4 neighbours.",
+   "Every bond has 2 electron dots except the broken one, which has 1 dot and 1 empty circle (the hole).",
+   "The hole is in a bond, not in place of an atom; all 5 atoms are still present.",
+   "Exactly one free electron, moving away from the broken bond."
+  ]
+ },
+ {
+  "id": "physics__electronics__6",
+  "prompt": "Textbook diagram for a Nigerian JAMB physics lesson. PICTURE: A clean common-emitter amplifier circuit with standard symbols. An npn transistor sits in the centre, its emitter arrow pointing out, down to a bottom line. A top line is the supply. A resistor runs from the collector up to the top line, and a second resistor runs from the base up to the top line. On the left, a small sine wave feeds the base through a capacitor; on the right, the output is taken from the collector through a capacitor and drawn as a much larger sine wave that is upside down compared with the input. LABELS (exactly these 6): \"npn transistor\" -> line ends on the transistor symbol; \"input (small)\" -> line ends on the small sine wave on the left; \"output (large, inverted)\" -> line ends on the large sine wave on the right; \"R_C (load)\" -> line ends on the resistor from collector to the top line; \"+V_CC\" -> line ends on the top supply line; \"common (0 V)\" -> line ends on the bottom line joined to the emitter. FACTS THE PICTURE MUST OBEY: - The emitter arrow points OUT of the transistor, towards the bottom common line (npn). - The output wave is larger and 180° out of phase: where the input has a crest, the output has a trough. - R_C connects the collector to +V_CC; the bias resistor connects the base to +V_CC; the emitter goes to the common line. - Both waves show exactly one full cycle. AVOID: The most likely mistake is drawing the output wave the same way up as the input; in a common-emitter amplifier the output is inverted (180° out of phase) as well as larger. STRICT RULES (a teacher will reject the picture for any one of these): 1) Exactly the labels listed below, each appearing ONCE, spelled character for character as given, in crisp dark sans-serif text on the plain background (never on top of the drawing). 2) Every label has ONE thin dark leader line that ENDS ON the part named for it, touching that part; never on empty space, never on a neighbouring part, never forked. 3) No other text anywhere: no title, no extra labels, no numbers or symbols unless they are in a label, no watermark, no signature. 4) Every count must be right (legs, cells, chambers, petals, bones, electrons, items). 5) Draw no arrows unless the facts ask for them, and every arrow points the stated way. 6) Add nothing that is not described: no extra organs, apparatus, panels or decorations. 7) One clear picture (two side-by-side panels at most), generous white space around it for the labels. Style: rich painted textbook illustration, soft shading and gradients, natural colours, plain white background, 4:3 landscape.",
+  "labels": [
+   "npn transistor",
+   "input (small)",
+   "output (large, inverted)",
+   "R_C (load)",
+   "+V_CC",
+   "common (0 V)"
+  ],
+  "facts": [
+   "The emitter arrow points OUT of the transistor, towards the bottom common line (npn).",
+   "The output wave is larger and 180° out of phase: where the input has a crest, the output has a trough.",
+   "R_C connects the collector to +V_CC; the bias resistor connects the base to +V_CC; the emitter goes to the common line.",
+   "Both waves show exactly one full cycle."
+  ]
+ }
+]
